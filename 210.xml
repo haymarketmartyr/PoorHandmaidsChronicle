@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Title</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <p>
+            <lb/><date when="1918-01-06">Die hl. dreikönige</date><note type="annotation">The Feast of the Epiphany, celebrated on January 6 that marks the end of the Christmas season</note> brachten uns eine Postulantin<note type="annotation"> A woman seeking admission to a religious community before becoming a novice.</note>
+            <lb/><rs type="person" ref="#liederer_clara" rendition="cursive">Clara Liederer</rs> dieselbe freute sich so, daß sie im Kloster war, schien
+            <lb/>so glücklich und zufrieden. Schon am Abend des <date when="1918-02-01" rendition="cursive">1 Feb</date>. wurde ihre Ruhe
+            <lb/>gestört, ihr Vater, welcher ein abgefallener Katholik ist, rief sie <foreign xml:lang="english" rendition="cursive">per Telephone</foreign>
+            <lb/>als sie zu ihm sprach, sagte er ihr, sie müsse heim kommen, sie antwortete 
+            <lb/>sie wünschte hier zu bleiben und würde nicht kommen. Das genügte
+            <lb/>jedoch dem gottvergessenen Vater nicht. Am folgenden Morgen, dem 
+            <lb/><date when="1918-02-02">Feste <hi rendition="latin">Maria</hi> Lichtmeß</date><note type="annotation">The Feast of the Candlemas, celebrated annually on February 2</note> kommt er selbst, und fordert sie auf mit heim zu 
+            <lb/>kommen. Sie hatte jedoch die Anweisung erhalten, mit ihrem Vater zum
+            <lb/>hochw. Pater <hi rendition="cursive"><rs type="person" ref="#trost_paulinus">Paulinus</rs> <foreign xml:lang="english">Spiritual</foreign></hi> und Kaplan dieses Hauses zu gehen,
+            <lb/>damit Sr. Hochwürden zuerst mit dem Vater sprechen, denkend, daß der
+            <lb/>Vater seine Meinung vielleicht ändern würde. Doch das Gegentheil geschah. 
+            <lb/>Der Vater war so aufgebracht, als die <rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> nicht mit wollte, daß er zu 
+            <lb/>einem Advokaten ging. Nun schellte es nach ein Uhr am <foreign xml:lang="english" rendition="cursive">Telephone</foreign>. Der
+            <lb/>Advokat <rs type="person" ref="#hogan_h" rendition="cursive">Mr. H. Hogan</rs> war es, und ließ sagen, <rs type="person" ref="#liederer_clara" rendition="cursive">Clara Liederer</rs> möchte um
+            <lb/>2 Uhr in seine <foreign xml:lang="english" rendition="cursive">Office</foreign> sein, es solle aber eine Schwester mitkommen. Dies geschah.
+            <lb/>Der Vater kam etwas später. Er wurde gleich in das Zimmer geführt wo die 
+            <lb/><rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> war. Als er sie in der Postulantin Kleidung da sitzen sah, sprang er auf
+            <lb/>sie zu, und befahl ihr, sofort das Zeug abzulegen. <rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> antwortet ganz gelassen,
+            <lb/><foreign xml:lang="english" rendition="cursive">Wait Pappa, we will see what he say’s</foreign>, sie meinte damit den Advokat. Einmal 
+            <lb/>wurde er so heftig, daß er zitterte und auf die <rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> lossprang, die Schw.
+            <lb/>hielt ihn jedoch zurück, und frug ihn ob er auf deutsch sprechen könne, welches  
+            <lb/>er bejahte, und dann sein Gespräch auf was anderes hinlenkte.    
+         </p>
+         <p>
+            <lb/>Als nun der Advokat kam, da wurde er wieder ganz aufgeregt, beschimpfte
+            <lb/>die Genossenschaft, das die Schwestern solch schöne Mädchen fortstehlen u.s.w.
+            <lb/><rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> sagte ihm, er hätte doch nichts dagegen gehabt, als ihre 16 jährige Schwester 
+            <lb/>geheiratet sei, da sagte er, daß hätte er auch nicht, er gebe auch jetzt nichts um sie,
+            <lb/>aber sie müsse mit heim, lebendig oder tot. Nun sagte der Advokat zum Vater,
+            <lb/>warum er ihr nicht ihr Glück hier haben lasse, zu Hause würde sie ja doch nicht
+            <lb/>zufrieden fühlen. Alles half nichts. <rs type="person" ref="#liederer_clara" rendition="cursive">Clara</rs> muß heim. Wo es nicht anders ging,
+            <lb/>sagte dann der Advokat, sie solle dann doch lieber heim gehen, u. wenn sie 18
+            <lb/>Jahre alt wäre, könne sie ja wieder kommen. Dann wollte die Schwester mit der
+         </p>
+      </body>
+  </text>
+</TEI>
