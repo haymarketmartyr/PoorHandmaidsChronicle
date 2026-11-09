@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Title</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <p> <date>when="1922">1922</date>
+           <lb/> Die liebe, Ehrwürdige Mutter <rs type = "person" ref="#Tabitha">Tabitha</rs> und Schwester <rs type = "person" ref="#Catharina"> Catharina</rs> reisen 
+            <lb/>dieses Jahr öfter  nach<rs type = "place" ref="#Retreat_St_Amalia"> Retreat “St. Amalia”</rs>, um den Fortschritt des Baues 
+            <lb/>zu sehen und auch verschiedene Anordnungen zu treffen; auch nach <rs type="place" ref="East_Chicago">East Chicago</rs> 
+            <lb/> betreffs der Hochschule, welche dort errichtet werden soll. Mr. Gaul ist auch für 
+            <lb/>dieses Gebäude der Baumeister. Derselbe hatte einen Plan ausgefertigt wie die 
+            <lb/>gute, ehrw. Schwester <rs type="person" ref="#Gonzaga">Gonzaga</rs> den Bau gerne aufgerichtet haben wollte, doch wir 
+            <lb/> müssen uns hier nach den Finanzen strecken, und kann deshalb nicht so groß 
+            <lb/>gebaut werden, weil alles Geld für dieses Gebäude geliehen werden muß. 
+            <lb/> Es wurde demnach von den Mitgliedern der Corporation beschlossen, nur 
+            <lb/>halb so groß zu bauen. Schw. Gonzaga hätte gerne gesehen, daß das Gebäude 
+            <lb/>bis September fertig wäre, doch wegen Mangel an Fracht= Transportation ging es nicht. 
+            <lb/>Somit errichtete der Contractor für den Winter eine kleine Halle, worin Schule 
+            <lb/>gehalten wird, er hofft, das das neue Gebäude gegen Ende des Jahres unter 
+            <lb/>Dach zu haben. 
+            <lb/>Als die liebe, Ehrw. Mutter Tabitha in Begleitung von der lieben, Ehrw. 
+            <lb/>Schwester Catharina am Charsamstag  dem Hochwürdigsten Bischof der Schwestern 
+            <lb/>Ostergrüße entrichteten,  gab Sr. Bischöflichen Gnaden denselben zwei Altarsteine 
+            <lb/>für unsere neue Mutterhaus=Kapelle. 
+            
+         </p>
+      </body>
+  </text>
+</TEI>
