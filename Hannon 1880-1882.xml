@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Title</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Information about the source</p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <tagsDecl>
+                <rendition xml:id="cursive"/>
+            </tagsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="coelestina">
+                        <persName>Coelestina</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <pb n="58"/>
+            <p>
+                <date when="1880">1880</date>
+                <lb/>Mit dem 8ten <hi rendition="#cursive">Januar</hi> nahm Schwester <rs type="person" ref="#coelestina" rendition="#cursive">Cölestinen’s</rs>
+                <lb/>leidender Zustand, zu dessen Linderung dieselbe sich ungefähr zwei 
+                <lb/>Monate hier im Provinzial=Mutterhause befunden, einen bedenk= 
+                <lb/>lichen Charackter an, welcher dermaßen sich verschlimmerte, daß
+                <lb/>sie in Folge dessen den 20. <hi rendition="#cursive">Jan</hi>. Morgens sechs Uhr ganz ruhig
+                <lb/>und ergeben dem Herrn entschlief. Die Beerdigung fand darauf
+                <lb/>den 22. dess. Mt. statt und zwar wurde die Einsegnung der Leiche
+                <lb/>in unserer Kapelle hierselbst vorgenommen, deßgleichen auch das
+            Seelenamt auf möglichst feierliche Weise in derselben abgehalten.
+            Nach beendigtem Gottesdienste, an welchem sich viele Bewohner
+            Fort Wayn’s, besonders die Herren des früheren Comites hie=
+            sigen Hauses, betheiligt hatten, wurde die Leiche nach dem Gottes=
+            acker gebracht und neben den beiden schon früher verstorbenen 
+            Mitschwestern beigesetzt.
+            Den 2ten April  reiste unsere Ehrw. Prov. = Oberin, Mutter Prudentia 
+            nach Chicago um daselbst widerum die nöthigen Vorkehrungen zur
+            Abhaltung von Exercitien zu treffen, welche darauf mit dem 3ten
+            desselben Monates begannen und mit dem 11ten April endigten.
+            Die geistlichen Uebungen wurden auch dieses Mal vom Hochwürdigen 
+            P. Essinger, zur Zeit Rector, geleitet und nahmen 35 Schwestern
+            daran Theil. Am Schlusse derselben erneuerten 5 Schwestern die
+            hl. Gelübde.
+            Mit dem 4ten Juni verließ Schwester Angues, welche 
+            im Jahre 1875 in hiesigem Provinzial= Mutterhause das Ordens=
+            kleid erhalten, widerum aus freiem Entschlusse die Genossen=
+            schaft, obwohl ihre Gelübde noch nicht abgelaufen waren. Die
+            Ursache ihres Austrittes war einzig, daß dieselbe sich bedeu=
+            tende, der Genossenschaft anstößige Fehler zu Schulden kommen 
+            </p>
+        </body>
+    </text>
+</TEI>
+
