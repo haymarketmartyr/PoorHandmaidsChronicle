@@ -15,11 +15,23 @@
             <p>Information about the source</p>
          </sourceDesc>
       </fileDesc>
+     
+     <encodingDesc>
+        <projectDesc>
+           <p>This was created for CJ Jones's class, etc</p>
+        </projectDesc>
+        <tagsDecl partial="true">
+           <rendition xml:id="cursive" scheme="css" selector="foreign p q"> font-style: italic;text-align: center;
+              This is where the text puts the word(s) in an English-Style cursive</rendition>
+        </tagsDecl>
+     </encodingDesc>
+     
   </teiHeader>
   <text>
       <body>
+       <pb n="269"/>
          <p> <date>when="1922">1922</date>
-           <lb/> Die liebe, Ehrwürdige Mutter <rs type = "person" ref="#Tabitha">Tabitha</rs> und Schwester <rs type = "person" ref="#Catharina"> Catharina</rs> reisen 
+           Die liebe, Ehrwürdige Mutter <rs type = "person" ref="#Tabitha">Tabitha</rs> und Schwester <rs type = "person" ref="#Catharina"> Catharina</rs> reisen 
             <lb/>dieses Jahr öfter  nach<rs type = "place" ref="#Retreat_St_Amalia"> Retreat “St. Amalia”</rs>, um den Fortschritt des Baues 
             <lb/>zu sehen und auch verschiedene Anordnungen zu treffen; auch nach <rs type="place" ref="East_Chicago">East Chicago</rs> 
             <lb/> betreffs der Hochschule, welche dort errichtet werden soll. Mr. Gaul ist auch für 
@@ -28,17 +40,21 @@
             <lb/> müssen uns hier nach den Finanzen strecken, und kann deshalb nicht so groß 
             <lb/>gebaut werden, weil alles Geld für dieses Gebäude geliehen werden muß. 
             <lb/> Es wurde demnach von den Mitgliedern der Corporation beschlossen, nur 
-            <lb/>halb so groß zu bauen. Schw. Gonzaga hätte gerne gesehen, daß das Gebäude 
+            <lb/>halb so groß zu bauen. Schw. <rs type = "person" ref="#Gonzaga">Gonzaga</rs> hätte gerne gesehen, daß das Gebäude 
             <lb/>bis September fertig wäre, doch wegen Mangel an Fracht= Transportation ging es nicht. 
             <lb/>Somit errichtete der Contractor für den Winter eine kleine Halle, worin Schule 
             <lb/>gehalten wird, er hofft, das das neue Gebäude gegen Ende des Jahres unter 
             <lb/>Dach zu haben. 
+         </p>
+         <pb/>
+         <p>
             <lb/>Als die liebe, Ehrw. Mutter Tabitha in Begleitung von der lieben, Ehrw. 
             <lb/>Schwester Catharina am Charsamstag  dem Hochwürdigsten Bischof der Schwestern 
             <lb/>Ostergrüße entrichteten,  gab Sr. Bischöflichen Gnaden denselben zwei Altarsteine 
             <lb/>für unsere neue Mutterhaus=Kapelle. 
             
          </p>
+        
       </body>
   </text>
 </TEI>
