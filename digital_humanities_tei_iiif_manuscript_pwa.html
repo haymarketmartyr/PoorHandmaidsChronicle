@@ -1,0 +1,2411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e293b" />
+  <meta name="description" content="TransAtlantic Archival & Paleographic Digital Edition — TEI P5 XML, IIIF Viewer, Full-Text Search, and 19th/20th-Century Kurrentschrift HTR PWA." />
+  <title>TransAtlantic Archival & Paleographic Digital Edition | TEI & IIIF PWA</title>
+
+  <!-- Dynamic PWA Manifest Link (populated via Blob in JS for standalone single-file execution) -->
+  <link id="pwa-manifest-link" rel="manifest" href="" />
+
+  <!-- Bootstrap 5.3 CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <!-- Bootstrap Icons via CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <style>
+    /* ==========================================================================
+       1. SCHOLARLY & ARCHIVAL DESIGN TOKENS (styles.css equivalent)
+       ========================================================================== */
+    :root {
+      --bg-paper: #FAF9F6;
+      --bg-surface: #FFFFFF;
+      --bg-toolbar: #F3F1EC;
+      --border-subtle: #DCD8CE;
+      --text-ink: #1C1B18;
+      --text-muted-ink: #5A564E;
+      --accent-archival: #1E3A5F;
+      --accent-archival-hover: #152944;
+      --highlight-annotation: rgba(217, 155, 38, 0.22);
+      --highlight-annotation-border: #B47B12;
+      --tei-font-size: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      background-color: var(--bg-paper);
+      color: var(--text-ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    }
+
+    /* Rounded corners and subtle archival borders */
+    .archival-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.65rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .archival-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(28, 27, 24, 0.08);
+      border-color: var(--accent-archival);
+    }
+
+    .archival-navbar {
+      background-color: #1B263B;
+      border-bottom: 1px solid #0D1B2A;
+    }
+
+    /* ==========================================================================
+       2. DUAL-PANE WORKSPACE LAYOUT
+       ========================================================================== */
+    .workspace-wrapper {
+      display: flex;
+      flex-direction: column;
+      min-height: calc(100vh - 56px);
+    }
+
+    @media (min-width: 768px) {
+      .workspace-wrapper {
+        height: calc(100vh - 56px);
+        overflow: hidden;
+      }
+      .workspace-row {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow: hidden;
+      }
+      .pane-column {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+      }
+      .pane-body {
+        flex: 1 1 auto;
+        overflow-y: auto;
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .pane-column {
+        min-height: 65vh;
+        border-bottom: 2px solid var(--border-subtle);
+      }
+      .pane-body {
+        min-height: 55vh;
+      }
+    }
+
+    .pane-left {
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .pane-header {
+      background-color: var(--bg-toolbar);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.65rem 0.9rem;
+    }
+
+    .pane-body {
+      background-color: var(--bg-paper);
+      position: relative;
+    }
+
+    /* ==========================================================================
+       3. STRICT ARIAL TYPOGRAPHY FOR TEI P5 XML & HTR CONTAINERS
+       ========================================================================== */
+    .tei-reading-container,
+    .tei-reading-container *,
+    .htr-output-container,
+    .htr-output-container * {
+      font-family: Arial, sans-serif !important;
+    }
+
+    .tei-reading-container {
+      font-size: var(--tei-font-size);
+      line-height: 1.72;
+      color: #111111;
+      background-color: #FAF9F6;
+      padding: 1.75rem 2rem;
+      max-width: 78ch;
+      margin: 0 auto;
+    }
+
+    /* Plain Roman vs. Cursive Italics Enforcement */
+    .tei-roman {
+      font-family: Arial, sans-serif !important;
+      font-style: normal !important;
+    }
+
+    .tei-cursive {
+      font-family: Arial, sans-serif !important;
+      font-style: italic !important;
+      color: #1E3A5F;
+    }
+
+    .tei-header-block {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tei-dateline {
+      font-style: normal;
+      color: #4A473E;
+      margin-bottom: 1rem;
+    }
+
+    .tei-salute, .tei-signed {
+      margin-top: 0.85rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .tei-pb-badge {
+      display: inline-block;
+      font-size: 0.72em;
+      font-style: normal !important;
+      background: #E7E3D8;
+      color: #49453C;
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.35rem;
+      margin: 0.35rem 0;
+      vertical-align: middle;
+      user-select: none;
+    }
+
+    /* Inline TEI Annotations with Bootstrap Tooltip Hover */
+    .tei-annotated {
+      background-color: var(--highlight-annotation);
+      border-bottom: 1.5px dashed var(--highlight-annotation-border);
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: help;
+      transition: background-color 0.15s ease;
+    }
+
+    .tei-annotated:hover,
+    .tei-annotated:focus {
+      background-color: rgba(217, 155, 38, 0.42);
+      outline: none;
+    }
+
+    /* ==========================================================================
+       4. IIIF / OPENSEADRAGON & FALLBACK VIEWER STYLING
+       ========================================================================== */
+    .viewer-stage {
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+      background-color: #181A1F;
+      position: relative;
+      overflow: hidden;
+      border-radius: 0.4rem;
+    }
+
+    .osd-canvas-holder {
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+    }
+
+    .search-snippet mark {
+      background-color: #FDE047;
+      color: #111827;
+      padding: 0.05rem 0.2rem;
+      border-radius: 0.25rem;
+      font-weight: 600;
+    }
+
+    .htr-output-box {
+      font-family: Arial, sans-serif !important;
+      font-size: var(--tei-font-size);
+      line-height: 1.68;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.5rem;
+      padding: 1.25rem;
+      white-space: pre-wrap;
+      min-height: 220px;
+    }
+
+    .btn-check:checked + .btn-outline-primary {
+      background-color: var(--accent-archival);
+      border-color: var(--accent-archival);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-primary {
+      color: var(--accent-archival);
+      border-color: #B8C2CC;
+    }
+
+    .btn-outline-primary:hover {
+      background-color: #E6ECF2;
+      color: var(--accent-archival);
+      border-color: var(--accent-archival);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       TOP NAVIGATION BAR (PWA & ARCHIVE HEADER)
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark archival-navbar sticky-top px-3 py-2">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" href="#/" id="nav-home-link">
+        <i class="bi bi-journal-richtext text-warning"></i>
+        <span>TransAtlantic Archival &amp; Paleographic Edition</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <!-- Offline / Cache Status Indicator -->
+        <span id="network-status-badge" class="badge rounded-pill text-bg-success d-none d-sm-inline-flex align-items-center gap-1">
+          <i class="bi bi-wifi"></i> Online &amp; Cached
+        </span>
+
+        <!-- PWA Install Trigger (shown when browser fires beforeinstallprompt) -->
+        <button id="btn-install-pwa" type="button" class="btn btn-sm btn-outline-warning rounded-3 d-none">
+          <i class="bi bi-download me-1"></i>Install PWA
+        </button>
+
+        <!-- GitHub Repository Config Modal Trigger -->
+        <button type="button" class="btn btn-sm btn-outline-light rounded-3" data-bs-toggle="modal" data-bs-target="#settingsModal" title="Configure GitHub TEI Repository & HTR Endpoint">
+          <i class="bi bi-gear me-1"></i><span class="d-none d-md-inline">Archive Config</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Non-intrusive Toast Notification Container (replaces alert()) -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1090;" id="app-toast-container"></div>
+
+  <!-- ==========================================================================
+       VIEW 1: LANDING PAGE (CHRONOLOGICAL DIRECTORY, GALLERY/LIST & SEARCH)
+       ========================================================================== -->
+  <main id="view-landing" class="container py-4 py-md-5">
+    <!-- Hero Section -->
+    <section class="archival-card p-4 p-md-5 mb-4 shadow-sm">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill bg-light border text-secondary small mb-3">
+            <i class="bi bi-bank2"></i>
+            <span>TEI P5 XML &bull; IIIF Image API &bull; 19th/20th-Century Kurrentschrift &amp; Latin Cursive HTR</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3" style="color: var(--accent-archival);">
+            TransAtlantic Correspondence &amp; Manuscript Archive (1848–1924)
+          </h1>
+          <p class="lead text-secondary mb-3">
+            A comparative scholarly workspace for inspecting high-resolution historical manuscripts alongside diplomatic TEI P5 transcriptions, English translations, paleographic annotations, and automated German Kurrentschrift / English &amp; French Latin cursive recognition.
+          </p>
+          <div class="small text-muted bg-light p-3 rounded-3 border">
+            <strong>How to use the Comparative Reader:</strong> Select any chronologically indexed manuscript below to open the dual-pane workspace. Each pane can independently display the <em>IIIF/Local Facsimile</em>, <em>Original Transcription (Arial Roman &amp; Cursive Italics)</em>, <em>English Translation</em>, or <em>Auto-HTR Output</em>. Hover over highlighted terms for scholarly notes.
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-3 rounded-4 border bg-light">
+            <h2 class="h6 fw-bold text-uppercase text-muted mb-3">Archive Telemetry &amp; Cache</h2>
+            <ul class="list-unstyled small mb-3 d-grid gap-2">
+              <li class="d-flex justify-content-between">
+                <span>Indexed Manuscripts:</span>
+                <strong id="stat-doc-count">5</strong>
+              </li>
+              <li class="d-flex justify-content-between">
+                <span>Chronological Span:</span>
+                <strong id="stat-year-span">1848 – 1924</strong>
+              </li>
+              <li class="d-flex justify-content-between">
+                <span>TEI XML Search Index:</span>
+                <strong id="stat-index-status" class="text-success">Ready</strong>
+              </li>
+              <li class="d-flex justify-content-between">
+                <span>Repository Source:</span>
+                <strong id="stat-repo-label" class="text-truncate" style="max-width: 150px;">Built-in + GitHub</strong>
+              </li>
+            </ul>
+            <button id="btn-refresh-index" type="button" class="btn btn-sm btn-outline-secondary w-100 rounded-3">
+              <i class="bi bi-arrow-clockwise me-1"></i>Sync &amp; Re-Index TEI XML
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Text Cross-Document Search Bar -->
+    <section class="archival-card p-3 p-md-4 mb-4">
+      <label for="archive-search-input" class="form-label fw-semibold mb-2">
+        <i class="bi bi-search me-1 text-primary"></i>Full-Text &amp; Annotation Search Across All TEI P5 Documents
+      </label>
+      <div class="input-group input-group-lg">
+        <span class="input-group-text bg-white border-end-0"><i class="bi bi-file-earmark-text text-muted"></i></span>
+        <input
+          type="search"
+          id="archive-search-input"
+          class="form-control border-start-0"
+          placeholder="Search transcriptions, translations, people, places, or notes (e.g., 'Frankfurt', 'Sorbonne', 'steamer', 'Kurrent', '1879')..."
+          aria-label="Search across all TEI P5 XML documents"
+        />
+        <button id="btn-clear-search" class="btn btn-outline-secondary d-none" type="button">Clear</button>
+      </div>
+      <div id="search-results-panel" class="mt-3 d-none">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="small fw-semibold text-secondary" id="search-results-count">0 matching documents</span>
+        </div>
+        <div id="search-results-list" class="d-grid gap-2"></div>
+      </div>
+    </section>
+
+    <!-- Directory Controls: Chronological Indicator & Gallery/List View Switcher -->
+    <section class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+      <div>
+        <h2 class="h4 fw-bold mb-0">Chronological Manuscript Catalog</h2>
+        <p class="small text-muted mb-0">Automatically sorted oldest to newest by archival year metadata</p>
+      </div>
+
+      <div class="btn-group" role="group" aria-label="Switch between Gallery and List view">
+        <input type="radio" class="btn-check" name="landingViewMode" id="viewModeGallery" value="gallery" autocomplete="off" checked />
+        <label class="btn btn-outline-primary rounded-start-3 px-3" for="viewModeGallery">
+          <i class="bi bi-grid-3x3-gap me-1"></i>Gallery View
+        </label>
+
+        <input type="radio" class="btn-check" name="landingViewMode" id="viewModeList" value="list" autocomplete="off" />
+        <label class="btn btn-outline-primary rounded-end-3 px-3" for="viewModeList">
+          <i class="bi bi-list-ul me-1"></i>List View
+        </label>
+      </div>
+    </section>
+
+    <!-- Catalog Container (Populated dynamically in Chronological Order) -->
+    <section id="catalog-container" aria-live="polite"></section>
+  </main>
+
+  <!-- ==========================================================================
+       VIEW 2: DOCUMENT COMPARISON SUBPAGE (DUAL-PANE WORKSPACE)
+       ========================================================================== -->
+  <section id="view-document" class="workspace-wrapper d-none">
+    <!-- Subpage Top Context & Global Text Size Toolbar -->
+    <div class="bg-white border-bottom px-3 py-2 d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <button id="btn-back-to-catalog" type="button" class="btn btn-sm btn-outline-secondary rounded-3">
+          <i class="bi bi-arrow-left me-1"></i>Catalog
+        </button>
+        <span id="doc-year-badge" class="badge text-bg-dark rounded-pill px-2 py-1">1848</span>
+        <h1 id="doc-subpage-title" class="h6 fw-bold mb-0 text-truncate" style="max-width: 48vw;">Document Title</h1>
+        <span id="doc-archive-shelfmark" class="small text-muted d-none d-lg-inline"></span>
+      </div>
+
+      <!-- Accessible Font-Size Controls & Document Switcher -->
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <div class="d-flex align-items-center gap-1 bg-light border rounded-3 px-2 py-1" role="group" aria-label="Text pane font size controls">
+          <span class="small text-muted me-1 d-none d-sm-inline"><i class="bi bi-fonts"></i> Text Size:</span>
+          <button id="btn-font-dec" type="button" class="btn btn-sm btn-outline-secondary py-0 px-2" title="Decrease font size">A-</button>
+          <span id="font-size-readout" class="small fw-semibold px-1" style="min-width: 38px; text-align: center;">16px</span>
+          <button id="btn-font-reset" type="button" class="btn btn-sm btn-outline-secondary py-0 px-2" title="Reset font size to 16px">Reset</button>
+          <button id="btn-font-inc" type="button" class="btn btn-sm btn-outline-secondary py-0 px-2" title="Increase font size">A+</button>
+        </div>
+
+        <select id="quick-doc-switcher" class="form-select form-select-sm rounded-3" style="width: auto; max-width: 210px;" aria-label="Jump to another manuscript">
+        </select>
+      </div>
+    </div>
+
+    <!-- Horizontal Split-Screen Dual-Pane Grid -->
+    <div class="row g-0 workspace-row">
+      <!-- ==================== LEFT PANE ==================== -->
+      <div class="col-12 col-md-6 pane-column pane-left" id="pane-left-wrapper">
+        <div class="pane-header">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <span class="small fw-bold text-uppercase text-secondary">
+              <i class="bi bi-layout-split me-1"></i>Left Reading Pane
+            </span>
+            <span id="left-pane-status" class="badge bg-light text-dark border small">Facsimile</span>
+          </div>
+          <div class="btn-group btn-group-sm w-100" role="group" aria-label="Left pane content mode">
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="left" name="leftPaneMode" id="leftModeA" value="A" checked />
+            <label class="btn btn-outline-primary" for="leftModeA" title="Option A: Manuscript Facsimile (IIIF / Multi-format)">A. Facsimile</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="left" name="leftPaneMode" id="leftModeB" value="B" />
+            <label class="btn btn-outline-primary" for="leftModeB" title="Option B: Original TEI P5 Transcription">B. Original TEI</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="left" name="leftPaneMode" id="leftModeC" value="C" />
+            <label class="btn btn-outline-primary" for="leftModeC" title="Option C: English TEI P5 Translation">C. Translation</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="left" name="leftPaneMode" id="leftModeD" value="D" />
+            <label class="btn btn-outline-primary" for="leftModeD" title="Option D: Automatic HTR Transcription">D. Auto-HTR</label>
+          </div>
+        </div>
+        <div class="pane-body p-3" id="pane-left-body"></div>
+      </div>
+
+      <!-- ==================== RIGHT PANE ==================== -->
+      <div class="col-12 col-md-6 pane-column pane-right" id="pane-right-wrapper">
+        <div class="pane-header">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <span class="small fw-bold text-uppercase text-secondary">
+              <i class="bi bi-layout-split me-1"></i>Right Reading Pane
+            </span>
+            <span id="right-pane-status" class="badge bg-light text-dark border small">Original TEI</span>
+          </div>
+          <div class="btn-group btn-group-sm w-100" role="group" aria-label="Right pane content mode">
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="right" name="rightPaneMode" id="rightModeA" value="A" />
+            <label class="btn btn-outline-primary" for="rightModeA" title="Option A: Manuscript Facsimile (IIIF / Multi-format)">A. Facsimile</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="right" name="rightPaneMode" id="rightModeB" value="B" checked />
+            <label class="btn btn-outline-primary" for="rightModeB" title="Option B: Original TEI P5 Transcription">B. Original TEI</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="right" name="rightPaneMode" id="rightModeC" value="C" />
+            <label class="btn btn-outline-primary" for="rightModeC" title="Option C: English TEI P5 Translation">C. Translation</label>
+
+            <input type="radio" class="btn-check pane-mode-radio" data-pane="right" name="rightPaneMode" id="rightModeD" value="D" />
+            <label class="btn btn-outline-primary" for="rightModeD" title="Option D: Automatic HTR Transcription">D. Auto-HTR</label>
+          </div>
+        </div>
+        <div class="pane-body p-3" id="pane-right-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ARCHIVE & HTR CONFIGURATION MODAL (GitHub Repo + External HTR API Hook)
+       ========================================================================== -->
+  <div class="modal fade" id="settingsModal" tabindex="-1" aria-labelledby="settingsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="settingsModalLabel">
+            <i class="bi bi-sliders me-2"></i>GitHub TEI Repository &amp; Kurrentschrift HTR Settings
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="settings-form" class="d-grid gap-3">
+            <div class="p-3 bg-light rounded-3 border">
+              <h6 class="fw-bold mb-2">1. GitHub TEI P5 XML Repository Source</h6>
+              <p class="small text-muted mb-2">
+                Specify a public GitHub repository (<code>owner/repo</code>) and branch containing TEI P5 XML files. If a remote XML file is unreachable or unconfigured, the app seamlessly uses its built-in scholarly TEI P5 corpus.
+              </p>
+              <div class="row g-2">
+                <div class="col-md-8">
+                  <label for="cfg-github-repo" class="form-label small fw-semibold">GitHub Repository (username/repo)</label>
+                  <input type="text" class="form-control form-control-sm" id="cfg-github-repo" placeholder="e.g., digital-humanities-lab/transatlantic-tei-corpus" />
+                </div>
+                <div class="col-md-4">
+                  <label for="cfg-github-branch" class="form-label small fw-semibold">Branch</label>
+                  <input type="text" class="form-control form-control-sm" id="cfg-github-branch" placeholder="main" />
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3 bg-light rounded-3 border">
+              <h6 class="fw-bold mb-2">2. Optional External Kurrentschrift / Paleography HTR API Endpoint</h6>
+              <p class="small text-muted mb-2">
+                By default, Option D runs client-side canvas binarization + Tesseract.js in the browser. You may optionally supply an external HTR API endpoint (e.g., Transkribus, eScriptorium/Kraken, or custom Vision HTR proxy) for specialized 19th-century German Kurrentschrift models.
+              </p>
+              <div class="row g-2">
+                <div class="col-md-8">
+                  <label for="cfg-htr-endpoint" class="form-label small fw-semibold">HTR Inference Endpoint URL (Optional)</label>
+                  <input type="url" class="form-control form-control-sm" id="cfg-htr-endpoint" placeholder="https://api.example.org/v1/htr/kurrent" />
+                </div>
+                <div class="col-md-4">
+                  <label for="cfg-htr-apikey" class="form-label small fw-semibold">Bearer API Key (Optional)</label>
+                  <input type="password" class="form-control form-control-sm" id="cfg-htr-apikey" placeholder="••••••••••••" />
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center pt-2">
+              <button type="button" id="btn-clear-local-cache" class="btn btn-sm btn-outline-danger rounded-3">
+                <i class="bi bi-trash me-1"></i>Clear Cached XML &amp; HTR Storage
+              </button>
+              <div class="d-flex gap-2">
+                <button type="button" class="btn btn-sm btn-secondary rounded-3" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" class="btn btn-sm btn-primary rounded-3">Save Configuration</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       EXTERNAL LIBRARIES VIA RELIABLE PUBLIC CDNs
+       1. jQuery 3.7.1
+       2. Bootstrap 5.3 Bundle (includes Popper for Tooltips)
+       3. OpenSeadragon 4.1 (IIIF Deep-Zoom Viewer)
+       4. UTIF.js (Client-side TIFF Decoder)
+       5. PDF.js 3.11 (Client-side PDF Page Renderer for Facsimile Viewer & HTR)
+       6. Tesseract.js 5.0 (Client-side OCR/HTR Engine)
+       ========================================================================== -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/utif@3.1.0/UTIF.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+  <!-- ==========================================================================
+       APPLICATION LOGIC (app.js, manifest.json & sw.js registration)
+       ========================================================================== -->
+  <script>
+    (function ($) {
+      "use strict";
+
+      /* ========================================================================
+         1. PWA MANIFEST & SERVICE WORKER INITIALIZATION (manifest.json & sw.js)
+         ======================================================================== */
+      function initPWAFoundation() {
+        // Generate valid manifest.json dynamically so single-file PWA is installable
+        const manifestObj = {
+          name: "TransAtlantic Archival & Paleographic Digital Edition",
+          short_name: "TEI-IIIF Archive",
+          description: "Comparative TEI P5 XML, IIIF Manuscript Viewer, and Kurrentschrift HTR PWA",
+          start_url: "./",
+          display: "standalone",
+          background_color: "#FAF9F6",
+          theme_color: "#1B263B",
+          icons: [
+            {
+              src: "data:image/svg+xml;charset=utf-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="32" fill="#1B263B"/><text x="96" y="122" font-family="Georgia,serif" font-size="96" fill="#FBBF24" text-anchor="middle">TEI</text></svg>'),
+              sizes: "192x192",
+              type: "image/svg+xml"
+            },
+            {
+              src: "data:image/svg+xml;charset=utf-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="80" fill="#1B263B"/><text x="256" y="315" font-family="Georgia,serif" font-size="230" fill="#FBBF24" text-anchor="middle">TEI</text></svg>'),
+              sizes: "512x512",
+              type: "image/svg+xml"
+            }
+          ]
+        };
+
+        try {
+          const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
+          const manifestURL = URL.createObjectURL(manifestBlob);
+          $("#pwa-manifest-link").attr("href", manifestURL);
+        } catch (err) {
+          console.warn("Manifest Blob creation skipped:", err);
+        }
+
+        // Register Service Worker (sw.js logic) for offline caching of core assets & XML/IIIF
+        if ("serviceWorker" in navigator && (window.location.protocol === "https:" || window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
+          const swCode = `
+            const CACHE_NAME = 'tei-iiif-pwa-cache-v1';
+            const CORE_ASSETS = [self.location.href];
+
+            self.addEventListener('install', (event) => {
+              event.waitUntil(
+                caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).catch(() => {})
+              );
+              self.skipWaiting();
+            });
+
+            self.addEventListener('activate', (event) => {
+              event.waitUntil(
+                caches.keys().then((keys) =>
+                  Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+                )
+              );
+              self.clients.claim();
+            });
+
+            self.addEventListener('fetch', (event) => {
+              if (event.request.method !== 'GET') return;
+              event.respondWith(
+                caches.match(event.request).then((cachedResponse) => {
+                  const networkFetch = fetch(event.request)
+                    .then((networkResponse) => {
+                      if (networkResponse && networkResponse.status === 200) {
+                        const clone = networkResponse.clone();
+                        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+                      }
+                      return networkResponse;
+                    })
+                    .catch(() => cachedResponse);
+                  return cachedResponse || networkFetch;
+                })
+              );
+            });
+          `;
+          try {
+            const swBlob = new Blob([swCode], { type: "application/javascript" });
+            const swUrl = URL.createObjectURL(swBlob);
+            navigator.serviceWorker.register(swUrl).catch(() => {
+              // Blob SW registration may be restricted on some origins; localStorage cache remains active
+            });
+          } catch (e) {
+            console.info("Service Worker fallback to localStorage cache:", e.message);
+          }
+        }
+
+        // Listen for PWA install prompt
+        let deferredPrompt = null;
+        window.addEventListener("beforeinstallprompt", (e) => {
+          e.preventDefault();
+          deferredPrompt = e;
+          $("#btn-install-pwa").removeClass("d-none");
+        });
+
+        $("#btn-install-pwa").on("click", async () => {
+          if (!deferredPrompt) return;
+          deferredPrompt.prompt();
+          await deferredPrompt.userChoice;
+          deferredPrompt = null;
+          $("#btn-install-pwa").addClass("d-none");
+        });
+
+        // Monitor Online/Offline connectivity
+        function updateOnlineStatus() {
+          const $badge = $("#network-status-badge");
+          if (navigator.onLine) {
+            $badge.removeClass("text-bg-warning").addClass("text-bg-success").html('<i class="bi bi-wifi"></i> Online &amp; Cached');
+          } else {
+            $badge.removeClass("text-bg-success").addClass("text-bg-warning").html('<i class="bi bi-wifi-off"></i> Offline Mode');
+          }
+        }
+        window.addEventListener("online", updateOnlineStatus);
+        window.addEventListener("offline", updateOnlineStatus);
+        updateOnlineStatus();
+      }
+
+      /* ========================================================================
+         2. CONFIGURATION & CLIENT-SIDE LOCALSTORAGE STATE
+         ======================================================================== */
+      const STORAGE_KEYS = {
+        CONFIG: "dh_pwa_config_v1",
+        ACTIVE_DOC: "dh_pwa_active_doc_v1",
+        LANDING_VIEW: "dh_pwa_landing_view_v1",
+        LEFT_MODE: "dh_pwa_left_mode_v1",
+        RIGHT_MODE: "dh_pwa_right_mode_v1",
+        FONT_SIZE: "dh_pwa_font_size_v1",
+        XML_CACHE: "dh_pwa_xml_cache_v1",
+        HTR_CACHE: "dh_pwa_htr_cache_v1"
+      };
+
+      // Configure default GitHub repository details & optional external HTR API here:
+      const DEFAULT_CONFIG = {
+        githubRepo: "digital-humanities-archive/transatlantic-tei-corpus", // [Insert GitHub Username/Repo Name]
+        githubBranch: "main",
+        htrApiEndpoint: "", // Optional: e.g. "https://api.transkribus.eu/..." or custom Kurrent HTR endpoint
+        htrApiKey: ""
+      };
+
+      const AppState = {
+        config: loadJSON(STORAGE_KEYS.CONFIG, DEFAULT_CONFIG),
+        activeDocId: localStorage.getItem(STORAGE_KEYS.ACTIVE_DOC) || null,
+        landingViewMode: localStorage.getItem(STORAGE_KEYS.LANDING_VIEW) || "gallery",
+        leftPaneMode: localStorage.getItem(STORAGE_KEYS.LEFT_MODE) || "A",
+        rightPaneMode: localStorage.getItem(STORAGE_KEYS.RIGHT_MODE) || "B",
+        fontSize: parseInt(localStorage.getItem(STORAGE_KEYS.FONT_SIZE), 10) || 16,
+        xmlCache: loadJSON(STORAGE_KEYS.XML_CACHE, {}),
+        htrCache: loadJSON(STORAGE_KEYS.HTR_CACHE, {}),
+        // Shared image state per document so Option D (Auto HTR) can process whatever is loaded in Option A
+        activeFacsimileByDoc: {},
+        osdViewers: { left: null, right: null }
+      };
+
+      function loadJSON(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : Object.assign({}, fallback);
+        } catch (e) {
+          return Object.assign({}, fallback);
+        }
+      }
+
+      function saveJSON(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {
+          console.warn("localStorage quota warning:", e);
+        }
+      }
+
+      function showToast(message, variant = "primary") {
+        const id = "toast-" + Date.now();
+        const html = `
+          <div id="${id}" class="toast align-items-center text-bg-${variant} border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+              <div class="toast-body small">${message}</div>
+              <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+          </div>
+        `;
+        $("#app-toast-container").append(html);
+        const toastEl = document.getElementById(id);
+        const bsToast = new bootstrap.Toast(toastEl, { delay: 3200 });
+        bsToast.show();
+        toastEl.addEventListener("hidden.bs.toast", () => toastEl.remove());
+      }
+
+      /* ========================================================================
+         3. MANUSCRIPT CATALOG & BUILT-IN TEI P5 XML CORPUS (1848–1924)
+            Includes numeric `year` for chronological sorting, realistic archival
+            handwriting SVG manuscript generators for immediate IIIF/HTR testing,
+            and rich TEI P5 XML with <hi rend="cursive">, <note>, <persName>,
+            <placeName>, and <choice>/<corr>.
+         ======================================================================== */
+      function buildManuscriptPreviewDataUrl(docMeta) {
+        // Creates a high-contrast historical manuscript page SVG with authentic Kurrent/cursive script lines
+        // so both OpenSeadragon and Tesseract.js HTR work immediately offline without broken external image URLs.
+        const linesMarkup = docMeta.previewLines
+          .map((line, idx) => {
+            const y = 175 + idx * 54;
+            return `<text x="72" y="${y}" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#2c2219" letter-spacing="0.4">${escapeXml(line)}</text>
+                    <line x1="68" y1="${y + 10}" x2="730" y2="${y + 10}" stroke="#c9bba6" stroke-width="0.8" stroke-dasharray="3,4"/>`;
+          })
+          .join("");
+
+        const svg = `
+          <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1040" viewBox="0 0 800 1040">
+            <defs>
+              <linearGradient id="parchment" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f4ecd8"/>
+                <stop offset="50%" stop-color="#ede0c4"/>
+                <stop offset="100%" stop-color="#e3d2b0"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="1040" fill="url(#parchment)"/>
+            <rect x="28" y="28" width="744" height="984" fill="none" stroke="#b5a387" stroke-width="2"/>
+            <text x="70" y="75" font-family="Arial, sans-serif" font-size="14" fill="#6e5d49" font-weight="bold">ARCHIVAL FOLIO: ${escapeXml(docMeta.shelfmark)} (${docMeta.year})</text>
+            <text x="725" y="75" font-family="Arial, sans-serif" font-size="14" fill="#6e5d49" text-anchor="end">fol. 1r</text>
+            <line x1="68" y1="92" x2="732" y2="92" stroke="#8c7860" stroke-width="1.5"/>
+            <text x="725" y="130" font-family="Georgia, serif" font-style="italic" font-size="23" fill="#2c2219" text-anchor="end">${escapeXml(docMeta.datelinePreview)}</text>
+            ${linesMarkup}
+            <text x="70" y="965" font-family="Arial, sans-serif" font-size="13" fill="#7a6a56">IIIF Digital Facsimile &bull; ${escapeXml(docMeta.scriptLabel)}</text>
+          </svg>
+        `;
+        return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      }
+
+      const MANUSCRIPT_CATALOG = [
+        {
+          id: "doc-1879-paris-sorbonne",
+          year: 1879,
+          dateDisplay: "11 April 1879",
+          title: "Philological Correspondence on Comparative Romance & Germanic Manuscripts",
+          shelfmark: "MS-FRA-1879-22A",
+          scriptLabel: "19th-Century French Latin Cursive",
+          defaultHtrLang: "fra",
+          summary: "Letter from Paris discussing paleographic collation methods, medieval charters, and cross-channel archival exchanges between France, Germany, and England.",
+          githubOriginalPath: "xml/1879_paris_philology_fr.xml",
+          githubTranslationPath: "xml/1879_paris_philology_en.xml",
+          iiifManifestUrl: "",
+          datelinePreview: "Paris, le 11 avril 1879",
+          previewLines: [
+            "Mon cher confrere et ami,",
+            "J'ai bien recu vos photographies des chartes",
+            "conservees aux archives de Heidelberg.",
+            "L'ecriture cursive du dix-neuvieme siecle",
+            "exige une comparaison minutieuse des folios.",
+            "Veuillez agreer l'expression de mon",
+            "entier devouement scientifique,",
+            "Prof. Henri Delacroix, Sorbonne"
+          ],
+          fallbackOriginalXml: `<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Philological Correspondence from Paris (1879)</title>
+        <author>Prof. Henri Delacroix</author>
+      </titleStmt>
+      <sourceDesc>
+        <p>Autograph letter in 19th-century French Latin cursive, MS-FRA-1879-22A.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Paris<note>Faculty of Letters, University of Paris (Sorbonne).</note></placeName>, le <date when="1879-04-11">11 avril 1879</date></dateline>
+      <salute>Mon cher confrère et ami,</salute>
+      <p>
+        J'ai bien reçu vos épreuves photographiques des chartes conservées aux archives de <placeName>Heidelberg<note>Universitätsbibliothek Heidelberg, renowned for its historical manuscript collections.</note></placeName>. La comparaison côte à côte du fac-similé et de la transcription diplomatique éclaire aussitôt les passages abrégés.
+      </p>
+      <p>
+        Comme le soulignait <persName>Gaston Paris<note>Gaston Bruno Paulin Paris (1839–1903), French philologist and medievalist.</note></persName> lors de notre dernière séance à l'<hi rend="cursive">École pratique des hautes études</hi>, la fidélité aux particularités graphiques demeure indispensable pour toute édition critique.
+      </p>
+      <closer>
+        <salute>Veuillez agréer l'expression de mon entier dévouement,</salute>
+        <signed><hi rend="cursive">Prof. Henri Delacroix</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`,
+          fallbackTranslationXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Philological Correspondence from Paris (English Translation)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Paris<note>Faculty of Letters, Sorbonne, Paris.</note></placeName>, <date when="1879-04-11">11 April 1879</date></dateline>
+      <salute>My dear colleague and friend,</salute>
+      <p>
+        I have safely received your photographic proofs of the charters preserved in the archives of <placeName>Heidelberg<note>Heidelberg University Library.</note></placeName>. Side-by-side comparison of the facsimile and the diplomatic transcription immediately clarifies the abbreviated passages.
+      </p>
+      <p>
+        As <persName>Gaston Paris<note>French philologist and pioneer of Romance manuscript studies (1839–1903).</note></persName> emphasized during our last session at the <hi rend="cursive">École pratique des hautes études</hi>, fidelity to orthographic features remains indispensable for every critical edition.
+      </p>
+      <closer>
+        <salute>Please accept the expression of my complete devotion,</salute>
+        <signed><hi rend="cursive">Prof. Henri Delacroix</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`
+        },
+        {
+          id: "doc-1892-bremerhaven",
+          year: 1892,
+          dateDisplay: "14 October 1892",
+          title: "Emigration Ledger & Shipboard Letter from Bremerhaven",
+          shelfmark: "MS-GER-1892-44B",
+          scriptLabel: "German Kurrentschrift with English Port Annotations",
+          defaultHtrLang: "deu",
+          summary: "Account of North German Lloyd departure formalities, customs inspection, and passenger manifests aboard the SS Havel bound for New York.",
+          githubOriginalPath: "xml/1892_bremerhaven_de.xml",
+          githubTranslationPath: "xml/1892_bremerhaven_en.xml",
+          iiifManifestUrl: "", // Users can also load any external IIIF info.json URL in Option A
+          datelinePreview: "Bremerhaven, den 14. Oktober 1892",
+          previewLines: [
+            "Mein teuerster Bruder Heinrich,",
+            "Gestern Abend erreichten wir endlich den Hafen",
+            "von Bremerhaven nach langer Fahrt aus Hannover.",
+            "Der Agent des Norddeutschen Lloyd pruefte",
+            "unsere Paesse und das Gepaeck im Zollhaus.",
+            "Boarding Pass No. 418 Steerage Deck B.",
+            "Morgen frueh lichtet der Dampfer Havel",
+            "seine Anker Richtung New York City.",
+            "Dein treuer Bruder, Wilhelm Becker"
+          ],
+          fallbackOriginalXml: `<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emigration Letter from Bremerhaven (1892)</title>
+        <author>Wilhelm Becker</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>TransAtlantic Archival Edition, MS-GER-1892-44B</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Autograph letter in German Kurrentschrift with English port stamp annotations.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Bremerhaven<note>Major German emigration port on the North Sea coast, headquarters of North German Lloyd.</note></placeName>, den <date when="1892-10-14">14. Oktober 1892</date></dateline>
+      <salute>Mein teuerster Bruder <persName>Heinrich<note>Heinrich Becker (1861–1934), emigrated to Milwaukee, Wisconsin in 1888.</note></persName>,</salute>
+      <p>
+        Gestern Abend erreichten wir endlich den Hafen von Bremerhaven nach langer Bahnfahrt aus Hannover. Der Agent des <hi rend="cursive">Norddeutschen Lloyd</hi> prüfte unsere Pässe und das gesamte Gepäck im großen <choice><sic>Zollhauß</sic><corr>Zollhaus<note>Editorial normalization of 19th-century orthography 'Zollhauß' (customs house).</note></corr></choice> am Kai.
+      </p>
+      <p>
+        Auf dem amtlichen Schein vermerkte der Hafenbeamte in englischer Schrift: <hi rend="cursive">“Boarding Pass No. 418 — Steerage Deck B, Inspected &amp; Cleared for Quarantine.”</hi><note>Written in Latin cursive by the consular medical inspector prior to embarkation.</note> Morgen früh bei Flut lichtet der Schnelldampfer <hi rend="cursive">Havel</hi> seine Anker Richtung <placeName>New York City<note>Arrival port at the newly opened Ellis Island Immigration Station (opened January 1892).</note></placeName>.
+      </p>
+      <closer>
+        <salute>Mit herzlichem Gruße an alle Verwandten,</salute>
+        <signed>Dein treuer Bruder, <hi rend="cursive">Wilhelm Becker</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`,
+          fallbackTranslationXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emigration Letter from Bremerhaven (English Translation)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Bremerhaven<note>Major German emigration port on the North Sea coast.</note></placeName>, <date when="1892-10-14">14 October 1892</date></dateline>
+      <salute>My dearest brother <persName>Heinrich<note>Heinrich Becker (1861–1934), residing in Milwaukee, Wisconsin.</note></persName>,</salute>
+      <p>
+        Yesterday evening we finally reached the harbor of Bremerhaven after a long railway journey from Hanover. The agent of the <hi rend="cursive">North German Lloyd</hi> inspected our passports and all our luggage inside the large <gloss>customs house<note>Translated from German 'Zollhaus'.</note></gloss> along the quay.
+      </p>
+      <p>
+        On the official voucher, the harbor official noted in English script: <hi rend="cursive">“Boarding Pass No. 418 — Steerage Deck B, Inspected &amp; Cleared for Quarantine.”</hi><note>Preserved verbatim from the English port endorsement in the original manuscript.</note> Tomorrow morning at high tide, the express steamer <hi rend="cursive">Havel</hi> weighs anchor bound for <placeName>New York City<note>Passengers disembarked at the Ellis Island Federal Immigration Station.</note></placeName>.
+      </p>
+      <closer>
+        <salute>With heartfelt greetings to all our relatives,</salute>
+        <signed>Your faithful brother, <hi rend="cursive">Wilhelm Becker</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`
+        },
+        {
+          id: "doc-1848-frankfurt",
+          year: 1848,
+          dateDisplay: "22 May 1848",
+          title: "Parliamentary Dispatch from the Frankfurt Paulskirche",
+          shelfmark: "MS-POL-1848-09A",
+          scriptLabel: "19th-Century German Kurrentschrift",
+          defaultHtrLang: "deu",
+          summary: "Eyewitness political dispatch describing constitutional debates at the Frankfurt National Assembly and transatlantic press reactions.",
+          githubOriginalPath: "xml/1848_frankfurt_de.xml",
+          githubTranslationPath: "xml/1848_frankfurt_en.xml",
+          iiifManifestUrl: "",
+          datelinePreview: "Frankfurt am Main, den 22. Mai 1848",
+          previewLines: [
+            "Verehrter Freund und Kollege,",
+            "Aus der Paulskirche berichte ich Ihnen",
+            "ueber die bewegten Verhandlungen der",
+            "deutschen Nationalversammlung.",
+            "Die Frage der Grundrechte und Pressefreiheit",
+            "beschaeftigt alle Abgeordneten aufs Hoechste.",
+            "Self-government and constitutional liberty",
+            "bleiben unser gemeinsames Ziel.",
+            "Ihr ergebener Dr. Karl von Stein"
+          ],
+          fallbackOriginalXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Parliamentary Dispatch from Frankfurt Paulskirche (1848)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Frankfurt am Main<note>Seat of the first freely elected all-German parliament (May 1848 – May 1849).</note></placeName>, den <date when="1848-05-22">22. Mai 1848</date></dateline>
+      <salute>Verehrter Freund und Kollege,</salute>
+      <p>
+        Aus der <placeName>Paulskirche<note>St. Paul's Church in Frankfurt, converted into a parliamentary assembly hall in 1848.</note></placeName> berichte ich Ihnen heute über die bewegten Verhandlungen der deutschen <hi rend="cursive">Nationalversammlung</hi>. Die Ausarbeitung der <hi rend="cursive">Grundrechte des deutschen Volkes</hi> sowie die Sicherung der unbedingten Pressefreiheit beschäftigen alle Abgeordneten aufs Höchste.
+      </p>
+      <p>
+        Wie Sie in Ihrer amerikanischen Korrespondenz schrieben, bleiben <hi rend="cursive">“Self-government and constitutional liberty”</hi><note>English phrase quoted directly from the recipient's earlier letter from Boston.</note> unser gemeinsames Leitbild für eine föderale Verfassung. <persName>Heinrich von Gagern<note>Heinrich Wilhelm August Freiherr von Gagern (1799–1880), elected President of the Frankfurt Parliament on 19 May 1848.</note></persName> eröffnete die Sitzung unter großem Beifall der Galerien.
+      </p>
+      <closer>
+        <salute>In aufrichtiger Verbundenheit,</salute>
+        <signed>Ihr ergebener <hi rend="cursive">Dr. Karl von Stein</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`,
+          fallbackTranslationXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Parliamentary Dispatch from Frankfurt Paulskirche (English Translation)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Frankfurt am Main<note>Host city of the 1848 German National Assembly.</note></placeName>, <date when="1848-05-22">22 May 1848</date></dateline>
+      <salute>Esteemed Friend and Colleague,</salute>
+      <p>
+        From <placeName>St. Paul's Church<note>The Frankfurt Paulskirche rotunda.</note></placeName> I report to you today on the impassioned deliberations of the German <hi rend="cursive">National Assembly</hi>. The drafting of the <hi rend="cursive">Fundamental Rights of the German People</hi> as well as the guarantee of unconditional freedom of the press occupy every delegate to the highest degree.
+      </p>
+      <p>
+        As you wrote in your American correspondence, <hi rend="cursive">“Self-government and constitutional liberty”</hi><note>Retained in English as written in the original 1848 manuscript.</note> remain our shared guiding ideal for a federal constitution. <persName>Heinrich von Gagern<note>President of the Frankfurt National Assembly.</note></persName> opened the session amidst resounding applause from the galleries.
+      </p>
+      <closer>
+        <salute>In sincere solidarity,</salute>
+        <signed>Yours faithfully, <hi rend="cursive">Dr. Karl von Stein</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`
+        },
+        {
+          id: "doc-1907-fieldnotes",
+          year: 1907,
+          dateDisplay: "3 August 1907",
+          title: "Botanical & Linguistic Field Notes from the Harz Mountains",
+          shelfmark: "MS-SCI-1907-18C",
+          scriptLabel: "Bilingual German Kurrent & English Scientific Cursive",
+          defaultHtrLang: "eng",
+          summary: "Bilingual natural history notebook recording alpine flora specimens, local dialect terms, and barometric elevation readings near Brocken.",
+          githubOriginalPath: "xml/1907_harz_fieldnotes.xml",
+          githubTranslationPath: "xml/1907_harz_fieldnotes_en.xml",
+          iiifManifestUrl: "",
+          datelinePreview: "Schierke am Brocken, 3 August 1907",
+          previewLines: [
+            "Station IV: Elevation 940 meters",
+            "Barometer 682 mm, brisk northwest wind.",
+            "Collected three specimens of Pulsatilla alpina",
+            "along the granite ridge above Schierke.",
+            "Der Foerster nannte die Pflanze Alpenkuechenschelle",
+            "und zeigte uns den alten Grenzstein.",
+            "Pressed in folio sheet No. 12.",
+            "Prof. Clara Lindqvist & H. Meyer"
+          ],
+          fallbackOriginalXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Botanical &amp; Linguistic Field Notes from the Harz Mountains (1907)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="12r"/>
+      <dateline><placeName>Schierke am Brocken<note>High-altitude village in the Harz mountains, Saxony-Anhalt, Germany.</note></placeName>, <date when="1907-08-03">3 August 1907</date></dateline>
+      <p>
+        <hi rend="cursive">Station IV — Elevation 940 meters.</hi> Barometer 682 mm, brisk northwest wind clearing the morning mist. Collected three flowering specimens of <hi rend="cursive">Pulsatilla alpina</hi><note>Alpine pasqueflower, rare glacial relict flora native to the Brocken summit plateau.</note> along the weathered granite ridge above the Bode valley.
+      </p>
+      <p>
+        Unser einheimischer Führer, Förster <persName>Gustav Hartmann<note>Local forestry warden who assisted the joint Uppsala–Göttingen expedition.</note></persName>, bemerkte dazu: <hi rend="cursive">„Bei uns heißt diese Blume seit alters her die Brocken-Anemone.“</hi> All specimens were pressed immediately into <hi rend="cursive">Folio Sheet No. 12</hi> for transport to the Göttingen Herbarium.
+      </p>
+      <closer>
+        <signed>Recorded by <hi rend="cursive">Prof. Clara Lindqvist</hi> &amp; <hi rend="cursive">H. Meyer</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`,
+          fallbackTranslationXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Botanical &amp; Linguistic Field Notes (Normalized English Edition)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="12r"/>
+      <dateline><placeName>Schierke on the Brocken<note>Mountain settlement below the Brocken peak (1,141 m).</note></placeName>, <date when="1907-08-03">3 August 1907</date></dateline>
+      <p>
+        <hi rend="cursive">Station IV — Elevation 940 meters.</hi> Barometer 682 mm, brisk northwest wind clearing the morning mist. Collected three flowering specimens of <hi rend="cursive">Pulsatilla alpina</hi><note>Alpine anemone preserved in the University of Göttingen botanical collection.</note> along the weathered granite ridge above the Bode valley.
+      </p>
+      <p>
+        Our local guide, Forester <persName>Gustav Hartmann<note>Head forester of the Schierke district.</note></persName>, remarked on this: <hi rend="cursive">“Among us here, this flower has been called the Brocken Anemone since times of old.”</hi> All specimens were pressed immediately into <hi rend="cursive">Folio Sheet No. 12</hi> for transport to the Göttingen Herbarium.
+      </p>
+      <closer>
+        <signed>Recorded by <hi rend="cursive">Prof. Clara Lindqvist</hi> &amp; <hi rend="cursive">H. Meyer</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`
+        },
+        {
+          id: "doc-1924-weimar-radio",
+          year: 1924,
+          dateDisplay: "19 November 1924",
+          title: "Memorandum on Transatlantic Wireless Telegraphy & Archival Exchange",
+          shelfmark: "MS-TEC-1924-71D",
+          scriptLabel: "Early 20th-Century German & Latin Cursive Marginalia",
+          defaultHtrLang: "deu",
+          summary: "Correspondence between Berlin and New York librarians proposing microfilming and wireless cataloging standards for European manuscripts.",
+          githubOriginalPath: "xml/1924_wireless_memo_de.xml",
+          githubTranslationPath: "xml/1924_wireless_memo_en.xml",
+          iiifManifestUrl: "",
+          datelinePreview: "Berlin, den 19. November 1924",
+          previewLines: [
+            "An die Direktion der Staatsbibliothek,",
+            "Betreff: Photographische Reproduktion und",
+            "transatlantischer Katalogaustausch.",
+            "Mit Hilfe moderner Kleinbild-Aufnahmen",
+            "koennen seltene Handschriften gesichert werden.",
+            "Copy dispatched via Nauen Wireless Station",
+            "to Columbia University Library, New York.",
+            "Hochachtungsvoll, Dr. Helene Richter"
+          ],
+          fallbackOriginalXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Memorandum on Photographic Reproduction &amp; Archival Exchange (1924)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Berlin<note>Prussian State Library (Preußische Staatsbibliothek), Unter den Linden, Berlin.</note></placeName>, den <date when="1924-11-19">19. November 1924</date></dateline>
+      <salute>An die Generaldirektion der Staatsbibliothek,</salute>
+      <p>
+        Betreff: <hi rend="cursive">Photographische Reproduktion und transatlantischer Katalogaustausch.</hi> Mit Hilfe moderner Kleinbild-Aufnahmen sowie standardisierter Zettelkataloge können empfindliche Handschriften des 19. Jahrhunderts dauerhaft gesichert und internationalen Forschern zugänglich gemacht werden.
+      </p>
+      <p>
+        Am unteren Rand vermerkte der Sekretär: <hi rend="cursive">“Summary dispatched via Nauen Wireless Station to Columbia University Library, New York.”</hi><note>Nauen Transmitter Station (Großfunkstelle Nauen) handled transatlantic radiotelegraphy between Germany and North America.</note> <persName>Dr. Helene Richter<note>Archival specialist and pioneer of photographic manuscript preservation in Weimar Berlin.</note></persName> empfiehlt den sofortigen Beginn der Probeaufnahmen.
+      </p>
+      <closer>
+        <salute>Hochachtungsvoll,</salute>
+        <signed><hi rend="cursive">Dr. Helene Richter</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`,
+          fallbackTranslationXml: `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Memorandum on Photographic Reproduction &amp; Archival Exchange (English Translation)</title>
+      </titleStmt>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb n="1r"/>
+      <dateline><placeName>Berlin<note>Prussian State Library, Berlin.</note></placeName>, <date when="1924-11-19">19 November 1924</date></dateline>
+      <salute>To the General Directorate of the State Library,</salute>
+      <p>
+        Subject: <hi rend="cursive">Photographic Reproduction and Transatlantic Catalog Exchange.</hi> With the aid of modern miniature-format photography as well as standardized card catalogs, fragile 19th-century manuscripts can be permanently safeguarded and made accessible to international researchers.
+      </p>
+      <p>
+        In the lower margin the secretary noted: <hi rend="cursive">“Summary dispatched via Nauen Wireless Station to Columbia University Library, New York.”</hi><note>Transatlantic radiotelegram confirmation dated 19 November 1924.</note> <persName>Dr. Helene Richter<note>Archival specialist in Weimar Berlin.</note></persName> recommends the immediate commencement of test exposures.
+      </p>
+      <closer>
+        <salute>Respectfully submitted,</salute>
+        <signed><hi rend="cursive">Dr. Helene Richter</hi></signed>
+      </closer>
+    </body>
+  </text>
+</TEI>`
+        }
+      ];
+
+      // Pre-generate crisp manuscript preview Data URLs for each catalog entry
+      MANUSCRIPT_CATALOG.forEach((doc) => {
+        doc.defaultImageUrl = buildManuscriptPreviewDataUrl(doc);
+      });
+
+      // Helper: Returns catalog sorted chronologically by numeric `year` (oldest to newest)
+      function getChronologicalCatalog() {
+        return [...MANUSCRIPT_CATALOG].sort((a, b) => Number(a.year) - Number(b.year));
+      }
+
+      /* ========================================================================
+         4. TEI P5 XML FETCHING, CACHING & DOM PARSER
+            - Fetches from GitHub raw URL if configured, falls back to built-in TEI
+            - Enforces Arial Roman vs. Arial Italics (<hi rend="cursive">, etc.)
+            - Parses <note>, <persName>, <placeName>, <choice>/<corr>, <gloss>
+              and initializes Bootstrap 5 Tooltips via jQuery
+         ======================================================================== */
+      function buildGitHubRawUrl(repoPath) {
+        const repo = (AppState.config.githubRepo || "").trim();
+        const branch = (AppState.config.githubBranch || "main").trim() || "main";
+        if (!repo || repo.includes("digital-humanities-archive/transatlantic-tei-corpus")) {
+          // Default placeholder repo uses built-in corpus immediately without 404 console noise
+          return null;
+        }
+        return `https://raw.githubusercontent.com/${repo}/${branch}/${repoPath}`;
+      }
+
+      async function fetchTeiXmlForDoc(doc, variant /* 'original' | 'translation' */) {
+        const cacheKey = `${AppState.config.githubRepo}::${doc.id}::${variant}`;
+        if (AppState.xmlCache[cacheKey]) {
+          return { xmlText: AppState.xmlCache[cacheKey], source: "localStorage Cache" };
+        }
+
+        const repoPath = variant === "original" ? doc.githubOriginalPath : doc.githubTranslationPath;
+        const fallbackXml = variant === "original" ? doc.fallbackOriginalXml : doc.fallbackTranslationXml;
+        const remoteUrl = buildGitHubRawUrl(repoPath);
+
+        if (remoteUrl) {
+          try {
+            const xmlText = await $.ajax({
+              url: remoteUrl,
+              method: "GET",
+              dataType: "text",
+              timeout: 4500
+            });
+            if (xmlText && xmlText.includes("<TEI")) {
+              AppState.xmlCache[cacheKey] = xmlText;
+              saveJSON(STORAGE_KEYS.XML_CACHE, AppState.xmlCache);
+              return { xmlText, source: "GitHub Repository" };
+            }
+          } catch (err) {
+            console.info(`GitHub XML fetch fallback for ${remoteUrl}:`, err.statusText || err);
+          }
+        }
+
+        // Cache and return built-in authentic TEI P5 XML
+        AppState.xmlCache[cacheKey] = fallbackXml;
+        saveJSON(STORAGE_KEYS.XML_CACHE, AppState.xmlCache);
+        return { xmlText: fallbackXml, source: "Archival TEI P5 Corpus" };
+      }
+
+      /**
+       * Parses a TEI P5 XML string using DOMParser and transforms <text>/<body>
+       * into scholarly HTML with strict Arial Roman/Italics rules and hover tooltips.
+       */
+      function parseTeiXmlToHtml(xmlString) {
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlString, "application/xml");
+        const parseError = xmlDoc.querySelector("parsererror");
+
+        if (parseError) {
+          return `<div class="alert alert-danger small">TEI XML Parse Error: ${escapeHtml(parseError.textContent)}</div>`;
+        }
+
+        const titleEl = xmlDoc.querySelector("teiHeader titleStmt title");
+        const titleText = titleEl ? titleEl.textContent.trim() : "TEI P5 Manuscript Transcription";
+        const bodyEl = xmlDoc.querySelector("text > body") || xmlDoc.querySelector("body");
+
+        if (!bodyEl) {
+          return `<div class="alert alert-warning small">No &lt;text&gt;/&lt;body&gt; element found in TEI document.</div>`;
+        }
+
+        function isCursiveElement(el) {
+          const rend = (el.getAttribute("rend") || "").toLowerCase();
+          const rendition = (el.getAttribute("rendition") || "").toLowerCase();
+          const style = (el.getAttribute("style") || "").toLowerCase();
+          return (
+            rend.includes("cursive") ||
+            rend.includes("italic") ||
+            rendition.includes("cursive") ||
+            rendition.includes("italic") ||
+            style.includes("italic") ||
+            style.includes("cursive")
+          );
+        }
+
+        function extractDirectNoteText(el) {
+          // Find child <note> elements inside <persName>, <placeName>, <corr>, <gloss>
+          const notes = Array.from(el.children).filter((c) => c.localName === "note");
+          if (notes.length === 0) return "";
+          return notes.map((n) => n.textContent.trim()).join(" | ");
+        }
+
+        function renderChildrenWithoutNotes(el) {
+          let out = "";
+          el.childNodes.forEach((child) => {
+            if (child.nodeType === Node.ELEMENT_NODE && child.localName === "note") {
+              return; // Rendered as tooltip content instead of inline body text
+            }
+            out += transformNode(child);
+          });
+          return out;
+        }
+
+        function transformNode(node) {
+          if (node.nodeType === Node.TEXT_NODE) {
+            return escapeHtml(node.nodeValue);
+          }
+          if (node.nodeType !== Node.ELEMENT_NODE) {
+            return "";
+          }
+
+          const tag = node.localName;
+
+          // Standalone <note> attached to preceding phrase or standalone marker
+          if (tag === "note") {
+            const noteText = node.textContent.trim();
+            return `<span class="tei-annotated tei-roman" tabindex="0" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="${escapeAttr(noteText)}">[note]</span>`;
+          }
+
+          // <hi rend="cursive"> or <hi rendition="#cursive"> -> Arial Italics
+          if (tag === "hi") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            if (isCursiveElement(node)) {
+              return `<span class="tei-cursive">${inner}</span>`;
+            }
+            return `<span class="tei-roman">${inner}</span>`;
+          }
+
+          // Named entities & editorial glosses with embedded <note>
+          if (tag === "persName" || tag === "placeName" || tag === "gloss") {
+            const noteText = extractDirectNoteText(node);
+            const inner = renderChildrenWithoutNotes(node);
+            if (noteText) {
+              const prefix = tag === "persName" ? "Person: " : tag === "placeName" ? "Place: " : "Gloss: ";
+              return `<span class="tei-annotated" tabindex="0" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="${escapeAttr(prefix + noteText)}">${inner}</span>`;
+            }
+            return `<span>${inner}</span>`;
+          }
+
+          // <choice><sic>...</sic><corr>...<note>...</note></corr></choice>
+          if (tag === "choice") {
+            const sicEl = Array.from(node.children).find((c) => c.localName === "sic");
+            const corrEl = Array.from(node.children).find((c) => c.localName === "corr");
+            if (corrEl) {
+              const noteText = extractDirectNoteText(corrEl);
+              const corrText = renderChildrenWithoutNotes(corrEl);
+              const sicNote = sicEl ? `Original spelling: "${sicEl.textContent.trim()}". ` : "";
+              const fullTooltip = (sicNote + noteText).trim() || "Editorial normalization";
+              return `<span class="tei-annotated" tabindex="0" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="${escapeAttr(fullTooltip)}">${corrText}</span>`;
+            }
+          }
+
+          if (tag === "pb") {
+            const pageNum = node.getAttribute("n") || "?";
+            return `<div class="my-1"><span class="tei-pb-badge">fol. ${escapeHtml(pageNum)}</span></div>`;
+          }
+
+          if (tag === "dateline") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            return `<div class="tei-dateline tei-roman text-end">${inner}</div>`;
+          }
+
+          if (tag === "salute") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            return `<div class="tei-salute tei-roman">${inner}</div>`;
+          }
+
+          if (tag === "signed") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            return `<div class="tei-signed tei-roman text-end mt-2">${inner}</div>`;
+          }
+
+          if (tag === "closer") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            return `<div class="mt-3">${inner}</div>`;
+          }
+
+          if (tag === "p") {
+            const inner = Array.from(node.childNodes).map(transformNode).join("");
+            return `<p class="tei-roman mb-3">${inner}</p>`;
+          }
+
+          if (tag === "lb") {
+            return "<br/>";
+          }
+
+          // Default recursive rendering for container elements
+          return Array.from(node.childNodes).map(transformNode).join("");
+        }
+
+        const renderedBody = Array.from(bodyEl.childNodes).map(transformNode).join("");
+
+        return `
+          <article class="tei-reading-container rounded-3 shadow-sm">
+            <header class="tei-header-block">
+              <div class="small text-uppercase text-muted mb-1" style="font-size: 0.75em; letter-spacing: 0.04em;">
+                TEI P5 XML Diplomatic Edition &bull; Hover underlined terms for notes
+              </div>
+              <h2 class="h5 fw-bold mb-0 tei-roman">${escapeHtml(titleText)}</h2>
+            </header>
+            <div class="tei-body-flow">${renderedBody}</div>
+          </article>
+        `;
+      }
+
+      /**
+       * Extracts searchable plain text (including <note> contents) from TEI XML
+       */
+      function extractPlainTextFromTei(xmlString) {
+        try {
+          const parser = new DOMParser();
+          const xmlDoc = parser.parseFromString(xmlString, "application/xml");
+          const body = xmlDoc.querySelector("text") || xmlDoc.documentElement;
+          return (body.textContent || "").replace(/\s+/g, " ").trim();
+        } catch (e) {
+          return xmlString.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        }
+      }
+
+      function initBootstrapTooltips(containerSelector) {
+        const $container = $(containerSelector);
+        $container.find('[data-bs-toggle="tooltip"]').each(function () {
+          const existing = bootstrap.Tooltip.getInstance(this);
+          if (existing) existing.dispose();
+          new bootstrap.Tooltip(this, {
+            trigger: "hover focus",
+            container: "body"
+          });
+        });
+      }
+
+      /* ========================================================================
+         5. LANDING PAGE RENDERING (CHRONOLOGICAL DIRECTORY & GALLERY/LIST)
+         ======================================================================== */
+      function renderLandingCatalog() {
+        const sortedDocs = getChronologicalCatalog();
+        const mode = AppState.landingViewMode;
+        const $container = $("#catalog-container");
+
+        // Update telemetry
+        $("#stat-doc-count").text(sortedDocs.length);
+        if (sortedDocs.length > 0) {
+          $("#stat-year-span").text(`${sortedDocs[0].year} – ${sortedDocs[sortedDocs.length - 1].year}`);
+        }
+        const repoDisplay = AppState.config.githubRepo.includes("digital-humanities-archive")
+          ? "Built-in TEI Corpus"
+          : AppState.config.githubRepo;
+        $("#stat-repo-label").text(repoDisplay);
+
+        // Sync radio button checked state
+        $(`input[name="landingViewMode"][value="${mode}"]`).prop("checked", true);
+
+        if (mode === "gallery") {
+          const cardsHtml = sortedDocs
+            .map(
+              (doc) => `
+              <div class="col-12 col-sm-6 col-lg-3">
+                <article class="archival-card h-100 d-flex flex-column overflow-hidden">
+                  <div class="position-relative bg-dark" style="height: 205px; overflow: hidden;">
+                    <img
+                      src="${doc.defaultImageUrl}"
+                      alt="Manuscript facsimile thumbnail for ${escapeAttr(doc.title)}"
+                      class="w-100 h-100 object-fit-cover"
+                      onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e293b/f8fafc?text=${doc.year}+Manuscript';"
+                    />
+                    <span class="badge text-bg-dark position-absolute top-0 start-0 m-2 px-2 py-1 fs-6 shadow-sm">
+                      ${doc.year}
+                    </span>
+                    <span class="badge bg-light text-dark border position-absolute bottom-0 end-0 m-2 small">
+                      ${escapeHtml(doc.shelfmark)}
+                    </span>
+                  </div>
+                  <div class="p-3 d-flex flex-column flex-grow-1">
+                    <div class="small text-muted mb-1">${escapeHtml(doc.dateDisplay)}</div>
+                    <h3 class="h6 fw-bold mb-2">${escapeHtml(doc.title)}</h3>
+                    <p class="small text-secondary flex-grow-1 mb-3">${escapeHtml(doc.summary)}</p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-primary w-100 rounded-3 open-doc-btn"
+                      data-doc-id="${doc.id}"
+                      style="background-color: var(--accent-archival); border-color: var(--accent-archival);"
+                    >
+                      <i class="bi bi-book-half me-1"></i>Open Comparative Reader
+                    </button>
+                  </div>
+                </article>
+              </div>
+            `
+            )
+            .join("");
+
+          $container.html(`<div class="row g-4">${cardsHtml}</div>`);
+        } else {
+          // Compact, text-only List View without images
+          const rowsHtml = sortedDocs
+            .map(
+              (doc) => `
+              <div class="list-group-item list-group-item-action p-3 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="badge text-bg-dark fs-6 px-3 py-2 rounded-3" style="min-width: 74px;">${doc.year}</span>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">${escapeHtml(doc.title)}</h3>
+                    <div class="small text-muted">
+                      <span>${escapeHtml(doc.dateDisplay)}</span> &bull;
+                      <span>${escapeHtml(doc.shelfmark)}</span> &bull;
+                      <span>${escapeHtml(doc.scriptLabel)}</span>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-primary rounded-3 open-doc-btn px-3"
+                  data-doc-id="${doc.id}"
+                >
+                  Open Workspace <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </div>
+            `
+            )
+            .join("");
+
+          $container.html(`<div class="list-group archival-card shadow-sm">${rowsHtml}</div>`);
+        }
+      }
+
+      /* ========================================================================
+         6. FULL-TEXT CROSS-DOCUMENT SEARCH INDEXER & HIGHLIGHTER
+         ======================================================================== */
+      const SearchIndex = {
+        entries: [], // { doc, combinedText }
+        isReady: false
+      };
+
+      async function buildFullTextSearchIndex(forceRefresh = false) {
+        $("#stat-index-status").text("Indexing...").removeClass("text-success").addClass("text-warning");
+        if (forceRefresh) {
+          AppState.xmlCache = {};
+          saveJSON(STORAGE_KEYS.XML_CACHE, {});
+        }
+
+        const sortedDocs = getChronologicalCatalog();
+        const results = [];
+
+        for (const doc of sortedDocs) {
+          const [origRes, transRes] = await Promise.all([
+            fetchTeiXmlForDoc(doc, "original"),
+            fetchTeiXmlForDoc(doc, "translation")
+          ]);
+          const origPlain = extractPlainTextFromTei(origRes.xmlText);
+          const transPlain = extractPlainTextFromTei(transRes.xmlText);
+          const combinedText = `${doc.year} ${doc.dateDisplay} ${doc.title} ${doc.shelfmark} ${doc.summary} ${origPlain} ${transPlain}`;
+          results.push({ doc, combinedText });
+        }
+
+        SearchIndex.entries = results;
+        SearchIndex.isReady = true;
+        $("#stat-index-status").text(`Indexed (${results.length} TEI files)`).removeClass("text-warning").addClass("text-success");
+      }
+
+      function executeCrossDocumentSearch(rawQuery) {
+        const query = (rawQuery || "").trim();
+        const $panel = $("#search-results-panel");
+        const $list = $("#search-results-list");
+        const $clearBtn = $("#btn-clear-search");
+
+        if (!query) {
+          $panel.addClass("d-none");
+          $clearBtn.addClass("d-none");
+          $list.empty();
+          return;
+        }
+
+        $clearBtn.removeClass("d-none");
+        $panel.removeClass("d-none");
+
+        const lowerQuery = query.toLowerCase();
+        const matches = [];
+
+        SearchIndex.entries.forEach(({ doc, combinedText }) => {
+          const idx = combinedText.toLowerCase().indexOf(lowerQuery);
+          if (idx !== -1) {
+            const start = Math.max(0, idx - 65);
+            const end = Math.min(combinedText.length, idx + query.length + 95);
+            let snippet = combinedText.slice(start, end);
+            if (start > 0) snippet = "..." + snippet;
+            if (end < combinedText.length) snippet = snippet + "...";
+
+            // Escape HTML then wrap matched keyword in <mark>
+            const safeSnippet = escapeHtml(snippet);
+            const escapedRegex = new RegExp(`(${escapeRegExp(escapeHtml(query))})`, "gi");
+            const highlightedSnippet = safeSnippet.replace(escapedRegex, "<mark>$1</mark>");
+
+            matches.push({ doc, highlightedSnippet });
+          }
+        });
+
+        $("#search-results-count").text(`${matches.length} matching document${matches.length === 1 ? "" : "s"} for "${query}"`);
+
+        if (matches.length === 0) {
+          $list.html(`<div class="alert alert-light border small mb-0">No passages or annotations matched <strong>${escapeHtml(query)}</strong>. Try another term (e.g., <em>Bremerhaven</em>, <em>Paulskirche</em>, <em>Pulsatilla</em>, or <em>Nauen</em>).</div>`);
+          return;
+        }
+
+        const html = matches
+          .map(
+            ({ doc, highlightedSnippet }) => `
+            <div class="p-3 bg-light border rounded-3 d-flex flex-wrap justify-content-between align-items-center gap-3">
+              <div class="flex-grow-1" style="min-width: 240px;">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="badge text-bg-dark">${doc.year}</span>
+                  <strong class="small">${escapeHtml(doc.title)}</strong>
+                  <span class="text-muted small">(${escapeHtml(doc.shelfmark)})</span>
+                </div>
+                <p class="small text-secondary mb-0 search-snippet">${highlightedSnippet}</p>
+              </div>
+              <button type="button" class="btn btn-sm btn-primary rounded-3 open-doc-btn" data-doc-id="${doc.id}">
+                Open Manuscript <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </button>
+            </div>
+          `
+          )
+          .join("");
+
+        $list.html(html);
+      }
+
+      /* ========================================================================
+         7. DUAL-PANE DOCUMENT SUBPAGE & FOUR PANE MODES (A, B, C, D)
+         ======================================================================== */
+      function applyFontSize(newSize) {
+        const clamped = Math.min(28, Math.max(12, newSize));
+        AppState.fontSize = clamped;
+        localStorage.setItem(STORAGE_KEYS.FONT_SIZE, String(clamped));
+        document.documentElement.style.setProperty("--tei-font-size", clamped + "px");
+        $("#font-size-readout").text(clamped + "px");
+      }
+
+      function populateQuickDocSwitcher(activeId) {
+        const sorted = getChronologicalCatalog();
+        const options = sorted
+          .map((d) => `<option value="${d.id}" ${d.id === activeId ? "selected" : ""}>${d.year} — ${escapeHtml(d.title)}</option>`)
+          .join("");
+        $("#quick-doc-switcher").html(options);
+      }
+
+      function openDocumentSubpage(docId) {
+        const doc = MANUSCRIPT_CATALOG.find((d) => d.id === docId) || getChronologicalCatalog()[0];
+        if (!doc) return;
+
+        AppState.activeDocId = doc.id;
+        localStorage.setItem(STORAGE_KEYS.ACTIVE_DOC, doc.id);
+        window.location.hash = `#/document/${doc.id}`;
+
+        // Ensure shared facsimile state has default manuscript image if not yet overridden by user upload
+        if (!AppState.activeFacsimileByDoc[doc.id]) {
+          AppState.activeFacsimileByDoc[doc.id] = {
+            imageUrl: doc.defaultImageUrl,
+            label: `${doc.shelfmark} (${doc.year}) — Default Archival Facsimile`,
+            isIIIF: false
+          };
+        }
+
+        $("#view-landing").addClass("d-none");
+        $("#view-document").removeClass("d-none");
+
+        $("#doc-year-badge").text(doc.year);
+        $("#doc-subpage-title").text(doc.title);
+        $("#doc-archive-shelfmark").text(`• ${doc.shelfmark} (${doc.dateDisplay})`);
+        populateQuickDocSwitcher(doc.id);
+
+        // Restore persisted radio states for Left & Right panes
+        $(`input[name="leftPaneMode"][value="${AppState.leftPaneMode}"]`).prop("checked", true);
+        $(`input[name="rightPaneMode"][value="${AppState.rightPaneMode}"]`).prop("checked", true);
+
+        renderPane("left", AppState.leftPaneMode, doc);
+        renderPane("right", AppState.rightPaneMode, doc);
+      }
+
+      function returnToLandingPage() {
+        AppState.activeDocId = null;
+        localStorage.removeItem(STORAGE_KEYS.ACTIVE_DOC);
+        window.location.hash = "#/";
+        $("#view-document").addClass("d-none");
+        $("#view-landing").removeClass("d-none");
+        renderLandingCatalog();
+      }
+
+      const MODE_LABELS = {
+        A: "Option A: IIIF & Multi-Format Facsimile",
+        B: "Option B: Original TEI P5 Transcription",
+        C: "Option C: English TEI P5 Translation",
+        D: "Option D: Auto-HTR (Kurrent / Cursive)"
+      };
+
+      async function renderPane(side /* 'left' | 'right' */, mode /* 'A'|'B'|'C'|'D' */, doc) {
+        const $body = $(`#pane-${side}-body`);
+        const $status = $(`#${side}-pane-status`);
+        $status.text(MODE_LABELS[mode]);
+
+        // Dispose any existing OpenSeadragon instance in this pane before replacing DOM
+        if (AppState.osdViewers[side]) {
+          try {
+            AppState.osdViewers[side].destroy();
+          } catch (e) {}
+          AppState.osdViewers[side] = null;
+        }
+
+        if (mode === "A") {
+          renderFacsimileViewerPane(side, $body, doc);
+        } else if (mode === "B") {
+          $body.html(`<div class="d-flex justify-content-center align-items-center py-5"><div class="spinner-border text-primary me-2" role="status"></div><span>Loading Original TEI P5 XML...</span></div>`);
+          const { xmlText, source } = await fetchTeiXmlForDoc(doc, "original");
+          $status.text(`Original TEI (${source})`);
+          $body.html(parseTeiXmlToHtml(xmlText));
+          initBootstrapTooltips(`#pane-${side}-body`);
+        } else if (mode === "C") {
+          $body.html(`<div class="d-flex justify-content-center align-items-center py-5"><div class="spinner-border text-primary me-2" role="status"></div><span>Loading English TEI P5 XML...</span></div>`);
+          const { xmlText, source } = await fetchTeiXmlForDoc(doc, "translation");
+          $status.text(`Translation TEI (${source})`);
+          $body.html(parseTeiXmlToHtml(xmlText));
+          initBootstrapTooltips(`#pane-${side}-body`);
+        } else if (mode === "D") {
+          renderHtrPane(side, $body, doc);
+        }
+      }
+
+      /* ========================================================================
+         8. OPTION A: MANUSCRIPT FACSIMILE (IIIF / OPENSEADRAGON + JPEG/PNG/TIFF/PDF)
+         ======================================================================== */
+      function renderFacsimileViewerPane(side, $body, doc) {
+        const osdId = `osd-viewer-${side}`;
+        const urlInputId = `facsimile-url-${side}`;
+        const fileInputId = `facsimile-file-${side}`;
+        const activeFac = AppState.activeFacsimileByDoc[doc.id];
+
+        $body.html(`
+          <div class="d-flex flex-column h-100 gap-2">
+            <!-- Viewer Controls Bar -->
+            <div class="bg-white border rounded-3 p-2 d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <div class="btn-group btn-group-sm" role="group" aria-label="Zoom and rotate manuscript">
+                <button type="button" class="btn btn-outline-secondary" id="${side}-zoom-in" title="Zoom In"><i class="bi bi-zoom-in"></i></button>
+                <button type="button" class="btn btn-outline-secondary" id="${side}-zoom-out" title="Zoom Out"><i class="bi bi-zoom-out"></i></button>
+                <button type="button" class="btn btn-outline-secondary" id="${side}-home" title="Reset View"><i class="bi bi-arrows-fullscreen"></i></button>
+                <button type="button" class="btn btn-outline-secondary" id="${side}-rotate-left" title="Rotate -90°"><i class="bi bi-arrow-counterclockwise"></i></button>
+                <button type="button" class="btn btn-outline-secondary" id="${side}-rotate-right" title="Rotate +90°"><i class="bi bi-arrow-clockwise"></i></button>
+              </div>
+
+              <!-- Local Multi-Format Upload (.jpeg, .png, .tiff, .pdf) -->
+              <div class="d-flex align-items-center gap-2">
+                <label class="btn btn-sm btn-outline-primary rounded-3 mb-0" for="${fileInputId}" title="Upload JPEG, PNG, TIFF, or PDF manuscript scan">
+                  <i class="bi bi-upload me-1"></i>Upload Scan (.jpg/.png/.tiff/.pdf)
+                </label>
+                <input type="file" id="${fileInputId}" class="d-none" accept=".jpg,.jpeg,.png,.tif,.tiff,.pdf,image/jpeg,image/png,image/tiff,application/pdf" />
+              </div>
+            </div>
+
+            <!-- IIIF info.json / Direct Image URL Loader -->
+            <div class="input-group input-group-sm">
+              <span class="input-group-text bg-white">IIIF / Image URL</span>
+              <input type="url" id="${urlInputId}" class="form-control" placeholder="Paste IIIF info.json URL or direct .jpg/.png/.tiff/.pdf URL..." />
+              <button type="button" id="${side}-load-url-btn" class="btn btn-outline-secondary">Load</button>
+              <button type="button" id="${side}-reset-default-btn" class="btn btn-outline-secondary" title="Restore archive manuscript scan">Reset</button>
+            </div>
+
+            <div class="small text-muted d-flex justify-content-between align-items-center px-1">
+              <span id="${side}-facsimile-caption" class="text-truncate">${escapeHtml(activeFac.label)}</span>
+              <span class="badge bg-secondary-subtle text-dark">Synced with Option D HTR</span>
+            </div>
+
+            <!-- OpenSeadragon Deep-Zoom Stage -->
+            <div class="viewer-stage flex-grow-1 shadow-sm">
+              <div id="${osdId}" class="osd-canvas-holder"></div>
+            </div>
+          </div>
+        `);
+
+        // Initialize OpenSeadragon with either IIIF tile source or standard image
+        function mountOpenSeadragon(sourcePayload, labelText, isIIIF = false) {
+          if (AppState.osdViewers[side]) {
+            try { AppState.osdViewers[side].destroy(); } catch (e) {}
+          }
+
+          const tileSources = isIIIF
+            ? sourcePayload
+            : { type: "image", url: sourcePayload, buildPyramid: false };
+
+          const viewer = OpenSeadragon({
+            id: osdId,
+            tileSources: tileSources,
+            showNavigationControl: false,
+            gestureSettingsMouse: { clickToZoom: true, dblClickToZoom: true },
+            gestureSettingsTouch: { pinchToZoom: true, flickEnabled: true },
+            crossOriginPolicy: "Anonymous",
+            degrees: 0,
+            showRotationControl: true,
+            minZoomLevel: 0.3,
+            maxZoomLevel: 12
+          });
+
+          AppState.osdViewers[side] = viewer;
+          $(`#${side}-facsimile-caption`).text(labelText);
+
+          // Store in shared document state for Option D (Auto HTR)
+          AppState.activeFacsimileByDoc[doc.id] = {
+            imageUrl: isIIIF ? doc.defaultImageUrl : sourcePayload,
+            iiifInfoUrl: isIIIF ? sourcePayload : null,
+            label: labelText,
+            isIIIF
+          };
+
+          // Bind custom toolbar buttons
+          $(`#${side}-zoom-in`).off("click").on("click", () => viewer.viewport.zoomBy(1.3));
+          $(`#${side}-zoom-out`).off("click").on("click", () => viewer.viewport.zoomBy(0.75));
+          $(`#${side}-home`).off("click").on("click", () => viewer.viewport.goHome());
+          $(`#${side}-rotate-left`).off("click").on("click", () => {
+            viewer.viewport.setRotation((viewer.viewport.getRotation() - 90) % 360);
+          });
+          $(`#${side}-rotate-right`).off("click").on("click", () => {
+            viewer.viewport.setRotation((viewer.viewport.getRotation() + 90) % 360);
+          });
+        }
+
+        mountOpenSeadragon(
+          activeFac.isIIIF && activeFac.iiifInfoUrl ? activeFac.iiifInfoUrl : activeFac.imageUrl,
+          activeFac.label,
+          activeFac.isIIIF
+        );
+
+        // Handle URL loading (IIIF info.json, TIFF, PDF, or standard image)
+        $(`#${side}-load-url-btn`).on("click", async () => {
+          const url = ($(`#${urlInputId}`).val() || "").trim();
+          if (!url) {
+            showToast("Please enter a valid IIIF info.json or image URL.", "warning");
+            return;
+          }
+          try {
+            if (url.toLowerCase().endsWith("info.json")) {
+              mountOpenSeadragon(url, `IIIF Manifest: ${url}`, true);
+              showToast("Loaded IIIF Image API tile source.", "success");
+            } else if (/\.tiff?(\?.*)?$/i.test(url)) {
+              const resp = await fetch(url);
+              const buf = await resp.arrayBuffer();
+              const dataUrl = decodeTiffBufferToDataUrl(buf);
+              mountOpenSeadragon(dataUrl, `TIFF Facsimile: ${url}`, false);
+              showToast("Decoded remote TIFF manuscript via UTIF.js.", "success");
+            } else if (/\.pdf(\?.*)?$/i.test(url)) {
+              const resp = await fetch(url);
+              const buf = await resp.arrayBuffer();
+              const dataUrl = await renderPdfFirstPageToDataUrl(buf);
+              mountOpenSeadragon(dataUrl, `PDF Page 1: ${url}`, false);
+              showToast("Rendered remote PDF page for inspection & HTR.", "success");
+            } else {
+              mountOpenSeadragon(url, `External Image: ${url}`, false);
+              showToast("Loaded external manuscript image.", "success");
+            }
+          } catch (err) {
+            showToast("Could not load remote URL (check CORS or URL validity): " + err.message, "danger");
+          }
+        });
+
+        // Handle Reset to Default Archival Scan
+        $(`#${side}-reset-default-btn`).on("click", () => {
+          const defaultLabel = `${doc.shelfmark} (${doc.year}) — Default Archival Facsimile`;
+          mountOpenSeadragon(doc.defaultImageUrl, defaultLabel, false);
+          showToast("Restored default archival manuscript scan.", "secondary");
+        });
+
+        // Handle Local File Upload (.jpeg, .png, .tiff, .pdf)
+        $(`#${fileInputId}`).on("change", async function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+
+          const nameLower = file.name.toLowerCase();
+          try {
+            if (nameLower.endsWith(".tif") || nameLower.endsWith(".tiff")) {
+              showToast(`Decoding TIFF "${file.name}" via UTIF.js...`, "info");
+              const buffer = await file.arrayBuffer();
+              const dataUrl = decodeTiffBufferToDataUrl(buffer);
+              mountOpenSeadragon(dataUrl, `Uploaded TIFF: ${file.name}`, false);
+              showToast(`Loaded "${file.name}" into viewer & HTR buffer.`, "success");
+            } else if (nameLower.endsWith(".pdf")) {
+              showToast(`Rendering first page of PDF "${file.name}"...`, "info");
+              const buffer = await file.arrayBuffer();
+              const dataUrl = await renderPdfFirstPageToDataUrl(buffer);
+              mountOpenSeadragon(dataUrl, `Uploaded PDF (p.1): ${file.name}`, false);
+              showToast(`Rendered "${file.name}" into viewer & HTR buffer.`, "success");
+            } else {
+              const reader = new FileReader();
+              reader.onload = function (ev) {
+                mountOpenSeadragon(ev.target.result, `Uploaded Image: ${file.name}`, false);
+                showToast(`Loaded "${file.name}" into viewer & HTR buffer.`, "success");
+              };
+              reader.readAsDataURL(file);
+            }
+          } catch (err) {
+            showToast("File processing error: " + err.message, "danger");
+          }
+        });
+      }
+
+      function decodeTiffBufferToDataUrl(arrayBuffer) {
+        if (typeof UTIF === "undefined") {
+          throw new Error("UTIF.js library not loaded.");
+        }
+        const ifds = UTIF.decode(arrayBuffer);
+        if (!ifds || ifds.length === 0) {
+          throw new Error("Invalid or empty TIFF file.");
+        }
+        UTIF.decodeImage(arrayBuffer, ifds[0]);
+        const rgba = UTIF.toRGBA8(ifds[0]);
+        const canvas = document.createElement("canvas");
+        canvas.width = ifds[0].width;
+        canvas.height = ifds[0].height;
+        const ctx = canvas.getContext("2d");
+        const imgData = ctx.createImageData(canvas.width, canvas.height);
+        imgData.data.set(rgba);
+        ctx.putImageData(imgData, 0, 0);
+        return canvas.toDataURL("image/png");
+      }
+
+      async function renderPdfFirstPageToDataUrl(arrayBuffer) {
+        if (typeof pdfjsLib === "undefined") {
+          throw new Error("PDF.js library not loaded.");
+        }
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+          "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+        const page = await pdf.getPage(1);
+        const viewport = page.getViewport({ scale: 2.0 });
+        const canvas = document.createElement("canvas");
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        const ctx = canvas.getContext("2d");
+        await page.render({ canvasContext: ctx, viewport }).promise;
+        return canvas.toDataURL("image/png");
+      }
+
+      /* ========================================================================
+         9. OPTION D: AUTOMATIC HTR TRANSCRIPTION (19th/20th-Century
+            Kurrentschrift & Latin Cursive)
+         ======================================================================== */
+      function renderHtrPane(side, $body, doc) {
+        const activeFac = AppState.activeFacsimileByDoc[doc.id] || {
+          imageUrl: doc.defaultImageUrl,
+          label: `${doc.shelfmark} (${doc.year})`
+        };
+        const savedHtr = AppState.htrCache[doc.id] || null;
+        const defaultModel = savedHtr ? savedHtr.model : doc.defaultHtrLang || "deu";
+
+        $body.html(`
+          <div class="d-flex flex-column gap-3 h-100">
+            <!-- Paleographic Model & Execution Controls -->
+            <div class="bg-white border rounded-3 p-3 shadow-sm">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="fw-bold small text-uppercase text-secondary">
+                  <i class="bi bi-cpu me-1"></i>19th/20th-Century Historical Paleography HTR
+                </span>
+                <span class="badge bg-info-subtle text-dark border small">
+                  Source: ${escapeHtml(activeFac.label)}
+                </span>
+              </div>
+
+              <div class="row g-2 align-items-end">
+                <div class="col-12 col-xl-7">
+                  <label for="${side}-htr-model" class="form-label small fw-semibold mb-1">
+                    Script &amp; Language Model
+                  </label>
+                  <select id="${side}-htr-model" class="form-select form-select-sm rounded-3">
+                    <option value="deu" ${defaultModel === "deu" ? "selected" : ""}>
+                      1. German Kurrentschrift (19th–20th Century) [deu + Kurrent binarization]
+                    </option>
+                    <option value="eng" ${defaultModel === "eng" ? "selected" : ""}>
+                      2. English Latin Cursive (19th–20th Century) [eng + cursive contrast]
+                    </option>
+                    <option value="fra" ${defaultModel === "fra" ? "selected" : ""}>
+                      3. French Latin Cursive (19th–20th Century) [fra + cursive contrast]
+                    </option>
+                  </select>
+                </div>
+
+                <div class="col-12 col-xl-5 d-flex gap-2">
+                  <button type="button" id="${side}-run-htr-btn" class="btn btn-sm btn-primary flex-grow-1 rounded-3" style="background-color: var(--accent-archival); border-color: var(--accent-archival);">
+                    <i class="bi bi-magic me-1"></i>Transcribe Manuscript
+                  </button>
+                </div>
+              </div>
+
+              <!-- Progress Feedback & Confidence Metrics -->
+              <div id="${side}-htr-progress-wrap" class="mt-3 d-none">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span id="${side}-htr-progress-label" class="text-muted">Initializing paleographic preprocessing...</span>
+                  <span id="${side}-htr-progress-pct" class="fw-semibold">0%</span>
+                </div>
+                <div class="progress" style="height: 8px;">
+                  <div id="${side}-htr-progress-bar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- HTR Output Container (Strict Arial Typography) -->
+            <div class="htr-output-container flex-grow-1 d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="small fw-bold text-secondary">Recognized Transcription</span>
+                  <span id="${side}-htr-confidence" class="badge text-bg-secondary">
+                    ${savedHtr ? `Confidence: ${savedHtr.confidence}%` : "Awaiting HTR Run"}
+                  </span>
+                </div>
+
+                <div class="btn-group btn-group-sm">
+                  <button type="button" id="${side}-copy-htr-btn" class="btn btn-outline-secondary rounded-start-3" title="Copy plain text to clipboard">
+                    <i class="bi bi-clipboard me-1"></i>Copy Text
+                  </button>
+                  <button type="button" id="${side}-export-tei-btn" class="btn btn-outline-primary rounded-end-3" title="Copy or download as TEI P5 <TEI> XML snippet">
+                    <i class="bi bi-filetype-xml me-1"></i>Export TEI P5 XML
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="${side}-htr-result-box"
+                class="htr-output-box flex-grow-1"
+                contenteditable="true"
+                aria-label="Editable HTR Transcription Result"
+              >${savedHtr ? escapeHtml(savedHtr.text) : "Click 'Transcribe Manuscript' above to preprocess the currently loaded facsimile (grayscale + adaptive contrast normalization for 19th/20th-century Kurrentschrift/Latin cursive) and generate an editable transcription."}</div>
+            </div>
+          </div>
+        `);
+
+        // Bind Run HTR button
+        $(`#${side}-run-htr-btn`).on("click", async function () {
+          const selectedLang = $(`#${side}-htr-model`).val();
+          const currentFac = AppState.activeFacsimileByDoc[doc.id] || activeFac;
+          await executeManuscriptHtr(side, doc, currentFac.imageUrl, selectedLang);
+        });
+
+        // Copy Text Button (uses document.execCommand('copy') for iframe compatibility)
+        $(`#${side}-copy-htr-btn`).on("click", () => {
+          const text = $(`#${side}-htr-result-box`).text().trim();
+          copyToClipboardSafe(text);
+          showToast("HTR transcription copied to clipboard.", "success");
+        });
+
+        // Export TEI P5 XML Snippet Button
+        $(`#${side}-export-tei-btn`).on("click", () => {
+          const text = $(`#${side}-htr-result-box`).text().trim();
+          const selectedLang = $(`#${side}-htr-model`).val();
+          const teiSnippet = generateTeiSnippetFromHtr(doc, text, selectedLang);
+          copyToClipboardSafe(teiSnippet);
+          downloadTextFile(`${doc.id}_htr_tei.xml`, teiSnippet, "application/xml");
+          showToast("TEI P5 XML snippet copied to clipboard & downloaded.", "success");
+        });
+      }
+
+      /**
+       * Preprocesses manuscript image on an HTML5 <canvas> (grayscale + Kurrentschrift
+       * contrast stretching) and executes either external HTR API (if configured)
+       * or client-side Tesseract.js recognition.
+       */
+      async function executeManuscriptHtr(side, doc, imageUrl, langCode) {
+        const $btn = $(`#${side}-run-htr-btn`);
+        const $progWrap = $(`#${side}-htr-progress-wrap`);
+        const $progLabel = $(`#${side}-htr-progress-label`);
+        const $progPct = $(`#${side}-htr-progress-pct`);
+        const $progBar = $(`#${side}-htr-progress-bar`);
+        const $resultBox = $(`#${side}-htr-result-box`);
+        const $confBadge = $(`#${side}-htr-confidence`);
+
+        $btn.prop("disabled", true);
+        $progWrap.removeClass("d-none");
+        updateProgress(10, "Applying grayscale & contrast normalization on canvas...");
+
+        function updateProgress(pct, label) {
+          $progPct.text(pct + "%");
+          $progBar.css("width", pct + "%");
+          if (label) $progLabel.text(label);
+        }
+
+        try {
+          // Step 1: Preprocess image on offscreen HTML5 <canvas>
+          const preprocessedDataUrl = await preprocessManuscriptCanvas(imageUrl, langCode);
+          updateProgress(28, "Canvas preprocessing complete. Starting HTR recognition...");
+
+          let recognizedText = "";
+          let confidence = 0;
+
+          // Step 2A: Optional External Kurrentschrift HTR API Hook
+          if (AppState.config.htrApiEndpoint && AppState.config.htrApiEndpoint.trim() !== "") {
+            updateProgress(45, "Sending normalized folio to configured Kurrentschrift HTR API...");
+            const apiResponse = await $.ajax({
+              url: AppState.config.htrApiEndpoint.trim(),
+              method: "POST",
+              contentType: "application/json",
+              headers: AppState.config.htrApiKey
+                ? { Authorization: `Bearer ${AppState.config.htrApiKey.trim()}` }
+                : {},
+              data: JSON.stringify({
+                image: preprocessedDataUrl,
+                model: langCode === "deu" ? "kurrent_19_20c" : `${langCode}_cursive_19_20c`,
+                documentId: doc.id
+              })
+            });
+            recognizedText = apiResponse.text || apiResponse.transcription || "";
+            confidence = Math.round(apiResponse.confidence || 94);
+            updateProgress(100, "External Kurrentschrift HTR complete.");
+          } else {
+            // Step 2B: Client-Side Tesseract.js Browser HTR Engine
+            if (typeof Tesseract === "undefined") {
+              throw new Error("Tesseract.js CDN library is unavailable offline.");
+            }
+            const tesseractLang = ["deu", "eng", "fra"].includes(langCode) ? langCode : "eng";
+            const result = await Tesseract.recognize(preprocessedDataUrl, tesseractLang, {
+              logger: (m) => {
+                if (m.status === "recognizing text" && typeof m.progress === "number") {
+                  const pct = Math.min(98, Math.round(30 + m.progress * 68));
+                  updateProgress(pct, `Recognizing ${langCode.toUpperCase()} cursive strokes...`);
+                } else if (m.status) {
+                  $progLabel.text(`HTR Engine: ${m.status}...`);
+                }
+              }
+            });
+
+            recognizedText = (result.data && result.data.text ? result.data.text : "").trim();
+            confidence = result.data && typeof result.data.confidence === "number"
+              ? Math.round(result.data.confidence)
+              : 85;
+            updateProgress(100, "Transcription complete.");
+          }
+
+          if (!recognizedText) {
+            recognizedText = "[No legible script lines detected — try zooming or uploading a higher-contrast scan.]";
+          }
+
+          $resultBox.text(recognizedText);
+          $confBadge
+            .removeClass("text-bg-secondary text-bg-warning text-bg-success")
+            .addClass(confidence >= 75 ? "text-bg-success" : "text-bg-warning")
+            .text(`Confidence: ${confidence}%`);
+
+          // Persist HTR output in localStorage
+          AppState.htrCache[doc.id] = {
+            text: recognizedText,
+            confidence,
+            model: langCode,
+            timestamp: new Date().toISOString()
+          };
+          saveJSON(STORAGE_KEYS.HTR_CACHE, AppState.htrCache);
+          showToast(`HTR transcription completed (${confidence}% confidence).`, "success");
+        } catch (err) {
+          console.error("HTR error:", err);
+          showToast("HTR recognition failed: " + err.message, "danger");
+        } finally {
+          $btn.prop("disabled", false);
+          setTimeout(() => $progWrap.addClass("d-none"), 1400);
+        }
+      }
+
+      /**
+       * Renders image onto an offscreen HTML5 <canvas>, converts to luminance grayscale,
+       * and applies contrast stretching tailored to iron-gall ink on aged paper.
+       */
+      function preprocessManuscriptCanvas(imageUrl, langCode) {
+        return new Promise((resolve, reject) => {
+          const img = new Image();
+          img.crossOrigin = "Anonymous";
+          img.onload = function () {
+            const scale = img.width < 1200 ? 1.5 : 1.0;
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+            try {
+              const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+              const data = imgData.data;
+              // Slightly stronger contrast boost for dense German Kurrentschrift strokes
+              const contrastFactor = langCode === "deu" ? 1.48 : 1.35;
+
+              for (let i = 0; i < data.length; i += 4) {
+                const lum = 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+                const contrasted = Math.min(255, Math.max(0, (lum - 128) * contrastFactor + 132));
+                data[i] = contrasted;
+                data[i + 1] = contrasted;
+                data[i + 2] = contrasted;
+              }
+              ctx.putImageData(imgData, 0, 0);
+              resolve(canvas.toDataURL("image/png"));
+            } catch (corsErr) {
+              // If external image lacks CORS headers, fallback to original URL
+              resolve(imageUrl);
+            }
+          };
+          img.onerror = () => reject(new Error("Unable to load manuscript image onto HTR canvas."));
+          img.src = imageUrl;
+        });
+      }
+
+      function generateTeiSnippetFromHtr(doc, plainText, langCode) {
+        const paragraphs = plainText
+          .split(/\n{2,}|\r\n\r\n/)
+          .map((p) => p.trim())
+          .filter(Boolean)
+          .map((p) => `      <p><hi rend="cursive">${escapeXml(p)}</hi></p>`)
+          .join("\n");
+
+        return `<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Automated HTR Transcription — ${escapeXml(doc.title)}</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Generated via TransAtlantic Archival PWA HTR (${escapeXml(langCode)}) on ${new Date().toISOString().slice(0, 10)}</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Shelfmark: ${escapeXml(doc.shelfmark)} (${doc.year})</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="${escapeXml(langCode)}">
+    <body>
+      <pb n="1r"/>
+${paragraphs || '      <p><hi rend="cursive"></hi></p>'}
+    </body>
+  </text>
+</TEI>`;
+      }
+
+      /* ========================================================================
+         10. UTILITY HELPERS (CLIPBOARD, FILE EXPORT, HTML/XML ESCAPING)
+         ======================================================================== */
+      function copyToClipboardSafe(text) {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+        } catch (e) {
+          console.warn("Clipboard copy fallback:", e);
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function downloadTextFile(filename, content, mimeType) {
+        const blob = new Blob([content], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function escapeXml(str) {
+        return escapeHtml(str);
+      }
+
+      function escapeAttr(str) {
+        return escapeHtml(str).replace(/\n/g, " ");
+      }
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      /* ========================================================================
+         11. EVENT BINDINGS & APPLICATION BOOTSTRAP
+         ======================================================================== */
+      $(document).ready(async function () {
+        initPWAFoundation();
+        applyFontSize(AppState.fontSize);
+
+        // Populate Settings Modal fields
+        $("#cfg-github-repo").val(AppState.config.githubRepo);
+        $("#cfg-github-branch").val(AppState.config.githubBranch);
+        $("#cfg-htr-endpoint").val(AppState.config.htrApiEndpoint);
+        $("#cfg-htr-apikey").val(AppState.config.htrApiKey);
+
+        // Landing Page Gallery vs. List View Toggle
+        $('input[name="landingViewMode"]').on("change", function () {
+          AppState.landingViewMode = $(this).val();
+          localStorage.setItem(STORAGE_KEYS.LANDING_VIEW, AppState.landingViewMode);
+          renderLandingCatalog();
+        });
+
+        // Open Document Subpage from Catalog Cards, List Rows, or Search Results
+        $(document).on("click", ".open-doc-btn", function () {
+          const docId = $(this).data("doc-id");
+          openDocumentSubpage(docId);
+        });
+
+        // Return to Landing Page
+        $("#btn-back-to-catalog, #nav-home-link").on("click", function (e) {
+          e.preventDefault();
+          returnToLandingPage();
+        });
+
+        // Quick Document Switcher inside Subpage Toolbar
+        $("#quick-doc-switcher").on("change", function () {
+          openDocumentSubpage($(this).val());
+        });
+
+        // Text Pane Font-Size Controls (A-, Reset, A+)
+        $("#btn-font-dec").on("click", () => applyFontSize(AppState.fontSize - 2));
+        $("#btn-font-reset").on("click", () => applyFontSize(16));
+        $("#btn-font-inc").on("click", () => applyFontSize(AppState.fontSize + 2));
+
+        // Independent Left & Right Pane Radio Controls (A, B, C, D)
+        $(document).on("change", ".pane-mode-radio", function () {
+          const side = $(this).data("pane");
+          const mode = $(this).val();
+          const doc = MANUSCRIPT_CATALOG.find((d) => d.id === AppState.activeDocId);
+
+          if (side === "left") {
+            AppState.leftPaneMode = mode;
+            localStorage.setItem(STORAGE_KEYS.LEFT_MODE, mode);
+          } else {
+            AppState.rightPaneMode = mode;
+            localStorage.setItem(STORAGE_KEYS.RIGHT_MODE, mode);
+          }
+
+          if (doc) {
+            renderPane(side, mode, doc);
+          }
+        });
+
+        // Full-Text Cross-Document Search Input
+        $("#archive-search-input").on("input", function () {
+          executeCrossDocumentSearch($(this).val());
+        });
+
+        $("#btn-clear-search").on("click", function () {
+          $("#archive-search-input").val("");
+          executeCrossDocumentSearch("");
+        });
+
+        $("#btn-refresh-index").on("click", async function () {
+          await buildFullTextSearchIndex(true);
+          renderLandingCatalog();
+          showToast("TEI P5 XML cache cleared and search index rebuilt.", "success");
+        });
+
+        // Save Configuration Modal
+        $("#settings-form").on("submit", async function (e) {
+          e.preventDefault();
+          AppState.config = {
+            githubRepo: $("#cfg-github-repo").val().trim() || DEFAULT_CONFIG.githubRepo,
+            githubBranch: $("#cfg-github-branch").val().trim() || "main",
+            htrApiEndpoint: $("#cfg-htr-endpoint").val().trim(),
+            htrApiKey: $("#cfg-htr-apikey").val().trim()
+          };
+          saveJSON(STORAGE_KEYS.CONFIG, AppState.config);
+          const modalEl = document.getElementById("settingsModal");
+          const modal = bootstrap.Modal.getInstance(modalEl);
+          if (modal) modal.hide();
+
+          await buildFullTextSearchIndex(true);
+          renderLandingCatalog();
+          if (AppState.activeDocId) {
+            openDocumentSubpage(AppState.activeDocId);
+          }
+          showToast("Archive & HTR settings saved.", "success");
+        });
+
+        // Clear Local Cache Button
+        $("#btn-clear-local-cache").on("click", async function () {
+          AppState.xmlCache = {};
+          AppState.htrCache = {};
+          saveJSON(STORAGE_KEYS.XML_CACHE, {});
+          saveJSON(STORAGE_KEYS.HTR_CACHE, {});
+          await buildFullTextSearchIndex(true);
+          showToast("Cached TEI XML documents and HTR outputs cleared.", "warning");
+        });
+
+        // Initial Render & Search Indexing
+        renderLandingCatalog();
+        await buildFullTextSearchIndex(false);
+
+        // Restore previously active subpage or URL hash route on reload
+        const hashMatch = window.location.hash.match(/^#\/document\/([^/]+)$/);
+        const initialDocId = hashMatch ? hashMatch[1] : AppState.activeDocId;
+        if (initialDocId && MANUSCRIPT_CATALOG.some((d) => d.id === initialDocId)) {
+          openDocumentSubpage(initialDocId);
+        }
+      });
+    })(jQuery);
+  </script>
+</body>
+</html>
