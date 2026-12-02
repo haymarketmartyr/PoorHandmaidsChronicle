@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">Rain Zhang</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">Rain Zhang</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">Rain Zhang</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-15, p. 210, Year 1918</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1918</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>5 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <p>
+            The Feast of the Epiphany brought us a postulant, Clara Liederer. She was so thrilled to be in the convent and seemed so joyful and content. Her peace was shattered, however, on the evening of February 1. Her father, an apostate Catholic, called her on the telephone. When she spoke to him, he told her she had to come home. She replied that she wished to stay here and would not go.
+            
+            That, however, did not satisfy her godless father. The following morning, on the Feast of Candlemas, he arrived in person and demanded that she return home with him. She had, however, been instructed to take her father to see Reverend Father Paulinus, the spiritual director and chaplain of this house. The intention was for His Reverence to speak with the father first, hoping that he might perhaps change his mind. But the exact opposite happened. The father was so infuriated by Clara’s refusal to leave with him that he went to a lawyer.
+            
+            Sometime after one o'clock, the telephone rang. It was the lawyer, Mr. H.H. Hogan, who left a message that Clara Liederer was to be at his office at 2:00 p.m., but that a sister must accompany her. This was done. The father arrived a little later and was immediately led into the room where Clara was waiting. When he saw her sitting there in her postulant's habit, he lunged at her and ordered her to take the clothing off immediately. Clara answered completely calmly, “Wait Pappa, we will see what he says,” referring to the lawyer. At one point he became so violent that he was trembling and sprang at Clara again. The sister, however, held him back and asked him if he could also speak German. He replied that he could, and then steered the conversation to another topic.
+            
+            When the lawyer arrived, the father became completely agitated once again. He berated the community, claiming that the sisters steal beautiful girls away, and so on. Clara pointed out that he had raised no objections when her sixteen-year-old sister had married. He replied that indeed he hadn't, and that he cared nothing about her now either, but that she had to come home with him, dead or alive. The lawyer then asked the father why he would not let her find her happiness here, noting that she would certainly not feel content at home.
+            
+            Nothing helped; Clara had to go home. Since there was no other way, the lawyer finally advised her that it would be better to just go home, adding that once she turned eighteen, she could always come back. Then the sister wanted to [go] with the—
+            .
+         </p>
+         <p>
+            Clara to return to the convent, because the lawyer still wanted to speak with her father. But the father immediately shouted, “Don’t you go! You wait until I go along.” So they had to wait. The lawyer himself seemed anxious, for scarcely had the Sister and Clara arrived home when he was already calling on the telephone to ask whether they had arrived safely.
+            Clara absolutely did not want to go home, although she would have been well cared for there. After her return, she told our dear Reverend Sister Tabitha that she would not leave. Later, when her father had her alone in his room, he tore off her postulant’s cap. But she ran away and asked for another one. In the end, however, she had to leave after all. She consoled herself with the thought that she would be allowed to return in the summer. But what happened? On Monday afternoon, February 4, Clara was already back again. She said that her father had come to her as early as three o’clock that morning and had told her that she must either stay at home permanently or leave. She went to Holy Mass in the morning and then went to a female friend, who gave her money for the journey from Goshen to Fort Wayne. But her father would not leave her in peace, and she had to return home again. On February 27, however, she came back once more, bringing the joyful news that she was now allowed to stay.
+            Hopefully, dear God will accept this sacrifice favorably and grant her the grace to become a good and faithful handmaid of Christ, and to live and die as one. She fell ill in November, contracted the “flu,” and died on November 10. Her body was buried in Goshen.
+            On February 14, here in Fort Wayne, there was a storm and heavy rain for perhaps ten minutes toward evening. The storm knocked down sixteen electric poles, as a result of which we could not use electric lights or the elevator for two nights and two days. We had to eat our evening meal by candlelight. At night, candles were placed in the corridors, because the gas lights had been removed a short time earlier. Things were no better in the large hotels; many had to go out and buy candles first. We could be thankful that our building was spared.
+         </p>
+         <p>
+            On February 16, the good Sister Catharina arrived here quite unexpectedly early in the morning, bringing very pleasant and surprising news. It involved the opportunity to purchase a beautiful property, including everything on it and attached to it, at a very reasonable price. Her proposal was initially turned down, but before she returned to Chicago, it was decided that dear Reverend Sister Tabitha, Sister Seraphia, Sister Catharina, and Sister Casilda would travel there on Monday, February 18, to see the situation for themselves. They were all astonished at what a favorable offer this was.
+            Consequently, they decided to purchase the property for the price of $33,000. The owner, Mr. Louis Glunz, also intended to have several things repaired beforehand, for which we are very glad and quite grateful to him. The property includes approximately seventy-three acres of land and a forty-five-room house, complete with furniture, dishware, and almost everything else belonging to it. It also includes two pianos, two automobiles, horses, cows, a few hundred chickens, all the farm equipment, and so forth. The most important feature, however, was the chapel, which is also located near the house.
+            There is also a large body of water there covering eighty-eight acres; it was measured, and although they had not yet reached the bottom, it was ninety feet deep. There are reportedly many fish in it. Until now, the property has been known as the "Lake Gilbraith Hotel" in Donaldson, Indiana. Now it is called the St. Amalia Retreat, in memory of our blessed Reverend Mother Amalia. If anything is to come of this, our dear, blessed Reverend Mother Amalia will show her power. Hopefully soon, too.
+            On June 19, Reverend Father Paulinus traveled there with dear Reverend Sister Tabitha and Sister Peregrina. While the sisters prepared the chapel and the altar, Reverend Father Paulinus blessed the grounds, and the following morning, he celebrated Holy Mass in the chapel. On June 26, we received the altar stone from the Most Reverend Bishop.
+            In early July, the Most Reverend Bishop also traveled from Gary through Donaldson. He was delighted with the magnificent property and, after returning home, even remarked to our Reverend Provincial Superior, Sister Tabitha, that this would be a fitting and suitable place to relocate the motherhouse of the Poor Handmaids of Jesus Christ. This remark was received with great attention and taken to heart. May the good Lord grant His blessing to this endeavor.  
+         </p>
+         <p>
+            The holy retreat began later this year; it was fortunate, for if it had been as early as in previous years, almost none of the Sisters could have come because of the bitter cold and the deep snow.
+            On the evening of February 15, the ten-day spiritual exercises began, and they concluded on the morning of February 26. 78 Sisters and 10 postulants took part during the last five days. The Rev. Father August Seiffert, C.P.P.S., directed them, hopefully with good results.
+            Of the Sisters who took part in them, 8 made their holy vows on February 26, 16 renewed them, and 10 consecrated themselves forever to the dear God by making their perpetual vows. In addition, 10 postulants received the holy religious habit.
+            The Most Reverend Bishop, Hermann Joseph Alerding, celebrated [Mass] and also preached the festive sermon.
+            
+            From April 9 to April 14, spiritual exercises were held on the North Side of Chicago, directed by a Redemptorist Father. 69 Sisters took part in them.
+            
+            Then again from April 23 to April 28, in which 72 Sisters participated. The same Father who had conducted the first [retreat] also directed the second. For the first [retreat], our dear, Reverend Sister Tabitha had traveled there, and for the second, dear, Reverend Sister Bartholomaea [went]. She took dear, Reverend Sister Amanda and several other older Sisters with her. The good Sister Amanda celebrates the 50th anniversary of her profession on April 29, but this will be postponed until May 1, and the celebration will be held at the Chicago orphanage, because dear Reverend Sister Athanasia, who is stationed there, is also celebrating her golden jubilee on the same day. The Rev. Father Paulinus, C.P.P.S., and our dear, Reverend Sister Tabitha traveled there on April 29 in order to convey their good wishes personally to the two jubilarian Sisters. His Reverence also intends to give the festive sermon. Upon their return, they related what an exalted and beautiful celebration it had been, about which we were all very happy.
+         </p>
+         <p>
+            His Reverence Rev. Paulinus Trost C.PP.S. returned from Chicago on May 2nd with the good Sister Amanda and Sister Secundilla and a postulant, and they were glad to be back home. Our dear venerable Sister Tabitha, Sister Bartholomaea, and Sister Symphorosa took a detour to Donaldson to visit the new place, the Retreat, St. Amalia. They were very satisfied and highly delighted with the beautiful place. All the sisters rejoice at the great goodness the dear Lord has shown us in providing such a beautiful place. The dear Lord is always arranging things. 
+            It seems truly remarkable, now when everything is so expensive and there was absolutely no thought of buying land or anything else, to unexpectedly receive such an offer—and so close to the Provincial Motherhouse at that. Soon, sisters will be stationed there as well. That means there will be a lot of work ahead to turn a hotel into a convent. It seems our beginnings must always be with hotels; our local convent and hospital here used to be called the Rockhill Hotel, too.
+            On May 14, our dear Reverend Sister Tabitha traveled with four sisters to the St. Amalia Retreat to see what still needed to be arranged. They stayed there for one night and returned the following evening. The sisters all say the place is magnificent! Then, on May 28, our dear Reverend Sister Tabitha traveled to the beautiful location accompanied by the dear Reverend Sister Seraphia and the dear Reverend Sister Germana, the latter having been appointed as the superior there. They returned the same evening. The following day, Sister Germana traveled there permanently, taking Sister Monica and a postulant with her.
+            On July 4, the Reverend Father Paulinus erected the Stations of the Cross in the chapel. On this occasion, the chapel was also named St. Rosa's Chapel to commemorate the fact that the first sisters began their ministry in America on the Feast of St. Rose, August 30. This year will mark the fiftieth anniversary of that event. 
+            On June 26, the Most Reverend Bishop gifted us the altar stone for St. Amalia's.
+         </p>
+         <p>
+            A two-story building is being constructed next to St. Rochus Hospital, with dining rooms and sleeping quarters for the workers, since until now they have had to take their rest in small rooms above the stable. This has also made it difficult to keep workers there. The estimated cost amounts to $2,250.00. Mr. Chas. Rodenbeck has undertaken the construction and intends to have it completed in a short time. Other repairs are also being carried out there: new heating for both the old and the new buildings, electric lighting, and the trees are being trimmed and sprayed with a special liquid. These expenses will probably amount to $1,000.00. Hopefully, everything will then be in good order, and the Sisters there will enjoy some relief.
+            This year, on the first and third days of Rogation Week, we sang the Litany of All Saints in procession through our courtyard; on the second day, it rained. A Methodist patient witnessed this and remarked to a nurse that it was a pity we were so far removed from God. The nurse, who had herself formerly been a Protestant, replied that she, too, had once thought herself close to the dear Lord, but that now, as a Catholic, she felt she was much closer to Him. At this, the woman had to fall silent.
+            This year, Corpus Christi was celebrated on June 2, on a Sunday instead of Thursday. On Saturday afternoon, fir branches were brought here from St. Rochus by automobile. Our courtyard was then decorated more beautifully than ever before, for it was to serve as the setting for the Corpus Christi procession. An altar was erected and beautifully adorned, and plants and flowers were brought from all parts of the house. On Sunday morning, ten girls who had received their First Communion, dressed in white and carrying baskets filled with flowers, came from the orphanage to scatter flowers before the dear Savior. The novices carried the cross and candles, and four professed Sisters were permitted to carry the canopy (baldachin) over the Blessed Sacrament. It was a solemn and uplifting celebration; during the procession, hymns to the Blessed Sacrament were sung.
+         </p>
+         <p>
+            The venerable Sister Tabitha had intended to travel to Germantown for the Exercises and then visit some of the filial houses. However, because traveling this year seemed dangerous for those who had come here from Germany, she was advised not to go. Women of German origin had to register as American citizens, and thus the Sisters who came from Germany were not exempt. On June 24, two officers arrived, took fingerprints and photographs, and required the Sisters to sign their names. Each Sister had to sign three papers and provide her fingerprints just as many times. 
+            For a time, the hospitals also had to report how many meals were served each day and how much flour and sugar were consumed daily. 
+            
+            Sister Nolaska, who had taken her holy vows on February 26, behaved very strangely afterward. Since a change of environment was considered beneficial, she was sent to St. Rochus to be kept as occupied as possible. One morning, however, she disappeared shortly after breakfast. As soon as the Sisters noticed her absence, they began searching for her, and the workers and neighbors also helped. When darkness fell and there was still no trace of her, we called the police for assistance. It was an anxiety-filled day. Only after evening prayers did one of the workers return with her, having found her sitting in the Lindenwood cemetery. She immediately asked for something to eat, after which she went to rest. The following day, she was brought back here, and because her condition did not improve, the doctors advised us to take her to an institution. On June 15, the good Sister Theonilla took her to St. Joseph's Retreat in Dearborn, Michigan. We hope that she will soon recover there.
+            On February 16, 1920, she was able to return to our Sisters. 
+         </p>
+         <p>
+            Since it was no longer favorable for our dear, Reverend Sister Gonzaga to remain in Washington, as she too is from Germany, she looked for a room to rent near Washington where she could continue her studies. Our dear, Reverend Sister Tabitha and the other sisters were glad that she could be among such kind sisters. She therefore moved to the Convent of Perpetual Adoration, West Falls Church, Virginia. The good sisters are very kind to her, as are the professors at the university. She is happy because it is so quiet there and she can study undisturbed. Our dear Sisters Symphoria and Johannetta were glad that they were allowed to come home.
+            Mr. Lawrence Bauer, our notary, noted that Mr. Louis Glunz held a mortgage on St. Amalia Retreat and therefore insisted that everything be fully cleared up before the entire sum was paid. $18,000.00 has already been paid off; the remainder will be taken care of shortly. On June 2, we received the mortgage release, so everything can now be finalized. By September 21, St. Amalia Retreat had been paid for in full.
+            From July 15 to 20, spiritual exercises were held at St. Amalia Retreat for the first time, for the oldest teaching sisters, so that those who had worked for the congregation for so many years might also have an opportunity to recuperate fully in body and soul. The Reverend Paulinus Trost, our spiritual director, conducted the first retreat there. Afterward, the sisters had several more days of Institute sessions. They returned well rested; some sisters remarked that they felt ten years younger. Thirty-one sisters took part in the holy retreat here.
+         </p>
+         <p>
+            The members of the corporation met on July 12 to attend to a particular matter. To avoid difficulties, our dear Reverend Sister Tabitha thought it best to hand over the office of president to our dear Reverend Sister Catharina, since the latter is an American. Sister Lydia took the place of Sister Bartholomaea as vice president, and Sister Symphorosa took the place of Sister Seraphia as secretary. Sister Matrona was appointed as the fifth member. Our dear Reverend Sister Tabitha remains provincial superior, and our dear Reverend Sister Seraphia remains head of the schools.
+            On August 7, Doctor Maurice Rosenthal, who had served our hospital as house physician for twenty-five years, took his leave to train for military service. We were very sorry to see him go, especially at this time, because we intend to start a training school here at the hospital. We had long resisted, but in the end we had to give in. On September 10, the superintendent, Miss Rosanna Mc Donnell, arrived, and on September 18 the first students were admitted. By October 18 we had twelve. For some weeks now a terrible illness has been raging in America. It is called Spanish influenza, or “flu” for short, and many are dying of it. Nearly all the nurses who could be found were called to the military camps, where thousands lie ill. Early in October, four of our sisters also went to Gary to help because of the influenza epidemic. It was not long before we too were visited by the “flu.” Our dear Reverend Sister Tabitha took to her bed on November 1, and several sisters soon followed. By November 8, thirty sisters were already bedridden, several of them gravely ill. Nine sisters received the last sacraments. Four sisters died: Sister M. Verona, Sister Antonelta, Sister Viola, and Sister Esther. The last three were novices. It was a hard blow, but man proposes and the good Lord disposes. Mr. Anton Naumann, our good and faithful cobbler of eighteen years, also died on November 15. He suffered from severe cancer throughout his body.
+         </p>
+      </body>
+  </text>
+</TEI>
