@@ -44,7 +44,7 @@
                <msIdentifier>
                   <settlement>Notre Dame, IN</settlement>
                   <repository>University of Notre Dame Archives</repository>
-                  <idno>CHJC_100-14, p. 1, Year 1869</idno>
+                  <idno>CHJC_100-15, p. 11, Year 1922</idno>
                </msIdentifier>
                <head>
                   <title type="entry">Chronicle Entry for the Year 1922</title>
@@ -63,6 +63,9 @@
          </sourceDesc>
       </fileDesc>
   </teiHeader>
+   <facsimile>
+      <graphic url = "https://drive.google.com/drive/folders/1JPM4bMXkqDQSvC553VSPSwbkG6t1K8dV"/>
+   </facsimile>
   <text>
       <body>
        <pb n="269"/>
@@ -91,6 +94,73 @@
             
          </p>
         
+        <pb n="273"/>
+         <p> <date>when="1922">1922</date>
+            Wiederum bedauern wir den Heimgang eine unserer lieben Schwestern. 
+            <lb/>Schwester Annunciata, welche im Loretta Hospital, New Ulm, Minn. so 
+            <lb/>segensreich wirkte, nahm der liebe Gott am 21 Dec. zu sich, wo, wie wir 
+            <lb/> hoffen, sie das hochheilige Weihnachtsfest feiern darf, zum ersten Mal im 
+            <lb/> schönen Himmel.
+            <lb/>Am 28 April fand im St. Joseph’s Hospital wieder Graduation Feier statt.
+            <lb/> Vier Krankenwärterinnen sind fertig und 3 Schwestern von hier und 3 Schwestern
+            <lb/> von Mishawaka und noch 4 Schwestern von Illinois waren zum Nurses Examen
+            <lb/> nach Indianapolis gereist, welches am 9, 10 und 11 Mai stand fand.
+            <lb/> Am 12 Mai war Hospital Day, bei dieser Gelegenheit erhielten die
+            <lb/>Besucher Knöpfe zum anstecken, als Andenken an diesem Tage. 
+            
+            <lb/>  Schwestern sind beschäftigt mit einpacken für unser neues Mutterhaus.
+            <lb/>Einige trucks haben Fritz und Joe schon fortgefahren.
+            <lb/>Schulschwestern haben auch dieses Jahr im August, hier ihr Examen
+            <lb/> für Washington gemacht, und mehrere haben in Chicago ihren Cursus
+            <lb/>vollendet, worüber sie sich sehr freuen und wir auch. Wollen beten
+            <lb/> und hoffen, daß die Resultate von Washington University auch gut aus=
+            <lb/>fallen.
+            
+            <lb/>Am 1 Aug. begannen die hl. Exerzitien für die Schwestern,
+            <lb/> welche die ewigen Gelübde ablegten. Diesmal hielt der hochwürdige 
+            <lb/> Pater Rudolph		ein Mitglied der Salvatorien Paters die Vorträge.
+            <lb/>Es fiel ihm ziemlich schwer, da derselbe in der englischen Sprache noch nicht
+            <lb/>sehr bewandert ist. Aber Sr. Hochwürden hat sich ehrlich geplagt und wollen
+            <lb/> hoffen, daß der liebe Gott seine Bemühungen segnen wolle.
+            <lb/> Am 17 Aug. wurde morgens um 8 Uhr Hochamt gehalten und nahm dann
+            <lb/>der hochw. Pater Paulinus Trost unser Kaplan die Ablegung der ew. Gelübde
+            <lb/>entgegen. 14 Schwestern legten die ewigen Gelübde ab und 12 Schwestern
+         </p>
+       <pb  n="274"/>
+         <p> <date>when="1922"> 1922</date>
+            erneuerten dieselben. Von nun an wird diese Feierlichkeit wohl 
+            <lb/>immer im neuen Mutterhause, Kloster “Ancilla Domini” stattfinden. 
+            <lb/> Am selben nachmittag kam ein großer Auto Truck, welcher mit Betten 
+            <lb/> und allerlei Gepäcks beladen wurde. Derselbe ist so groß, daß der 
+            <lb/> Herr Pranger, dem derselbe gehört, sagte, sie könnten soviel hineinladen 
+            <lb/> als ein Haus von 5 Zimmer Möbeln enthält. Er schien wie so ein kleines 
+            <lb/> Haus. Sie haben vor, zwei Mal die Woche denselben zu laden und nach 
+            <lb/>Retreat “St. Amalia” zu fahren. Dafür verlangt er $35.00 für eine Fahrt hin 
+            <lb/> und her mit 2 Fuhrmänner. Wir stehen uns gut dabei, denn wenn man
+            <lb/> die Sachen per Fracht schicken müßten, würde alles erst in Kisten oder 
+            <lb/> Bretter verpackt werden, dann vom Haus im Auto einladen, vom Auto
+            <lb/>  im Frachtwagen in Fort Wayne, nach Donaldson, vom Donaldson Fracht Depot 
+            <lb/> wieder im Auto truck, nach dem lieben Mutterhause und dann nochmal 
+            <lb/> auspacken. Wie manches wäre vielleicht ganz zerbrochen und beschädigt 
+            <lb/> angekommen, und mit dem Auto truck kam alles so schön an, das wir 
+            <lb/> dem lieben Gott und den guten Leuten vielen Dank schuldig sind. 
+            <lb/> 27 Auto' Fracht ladungen wurden von Herrn Pranger hierher transportiert. 
+            
+            <lb/> Am 20 Juli wurde der große Schrank für das Nähzimmer und die 
+            <lb/> Gefächer für die Schulkabinets bestellt. 
+            
+            <lb/> Am 2 Mai war das Fundament vom neuen Priesterhaus fertig cemented  und fingen die Arbeiter am 3 Mai an das Fundament zu legen für 
+            <lb/> die neue Wald-Kapelle, welche die Contractors bauen und der Genossenschaft 
+            <lb/> schenken wollen. Am 31 Juli war das Priesterhaus u. die Waldkapelle unter Dach. 
+            
+            <lb/>Der hochwürdige Vater Eugene Hoppmann der jetzige Kaplan in St. Rochus 
+            <lb/> kam am 21 Mai um Abschied mit dem hochwürdigen Vater Joseph D. Metzler 
+            <lb/>zu feiern, welcher seit Aug. 1918 hier residierte und den Neubau und ganz
+            <lb/>Retreat “St. Amalia seine Aufmerksamkeit in vollem Maße schenkte, will nämlich 
+            <lb/> nach seiner Heimat, Wiedenbrück, Westfalen, in Deutschland reisen, und er 
+            <lb/>will auch gerne das Passions drama, welches in diesem Jahre wieder 
+            
+         </p>
       </body>
   </text>
 </TEI>
