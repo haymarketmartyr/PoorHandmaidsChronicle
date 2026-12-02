@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+                <respStmt>
+                    <resp>Transcribed by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Translated by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+                <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+            </titleStmt>
+            <editionStmt>
+                <edition>Digital Edition according to TEI</edition>
+                <respStmt>
+                    <resp>TEI coding by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>
+                    <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+                    <ptr target="https://archives.nd.edu/"/>
+                </publisher>
+                <date when="2026" type="issued"/>
+                <distributor>University of Notre Dame Archives</distributor>
+                <availability status="restricted">
+                    <licence>Placeholder</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc xml:id="chjc_100_14_1880_1881" xml:lang="de">
+                    <msIdentifier>
+                        <settlement>Notre Dame, IN</settlement>
+                        <repository>University of Notre Dame Archives</repository>
+                        <idno>CHJC_100-14, pp. 58-67, Years 1880-1881</idno>
+                    </msIdentifier>
+                    <head>
+                        <title type="entry">Chronicle Entries for the Years 1880-1881</title>
+                    </head>
+                    <msContents>
+                        <textLang mainLang="de">German</textLang>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="chronicle_entry">
+                            <supportDesc material="paper">
+                                <extent>10 pages, including 2 blank pages</extent>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text xml:lang="en">
+        <body>
+            <p><pb n="58"/>1880
+Beginning on the 8th of January, the condition of Sister Cölestina, who had been staying here at the Provincial Motherhouse for approximately two months for the alleviation of her suffering, became critical and worsened to such an extent that on the 20th of January, at six o'clock in the morning, she fell asleep quite peacefully and resigned to the Lord.
+The burial took place thereafter on the 22nd of the same month. The blessing of the body was performed in our chapel here, and the Mass for the Dead was likewise celebrated there in the most solemn manner possible.
+After the conclusion of the divine service, in which many inhabitants of Fort Wayne, particularly the gentlemen of the former committee of this house, had participated, the body was taken to the cemetery and buried beside the two fellow Sisters who had died previously.
+On the 2nd of April, our Reverend Provincial Superior, Mother Prudentia, traveled to Chicago to make the necessary arrangements once again for the spiritual exercises, which began on the 3rd of the same month and ended on the 11th of April. The spiritual exercises were again conducted by the Reverend Father Essinger, rector at the time, and 35 Sisters participated in them. At their conclusion, 5 Sisters renewed their holy vows.
+On the 4th of June, Sister Angues, who had received the religious habit here at the Provincial Motherhouse in 1875, left the Congregation again of her own free will, although her vows had not yet expired. The sole reason for her departure was that she had made herself guilty of serious faults offensive to the Congregation <pb n="59"/> and, instead of correcting them after repeated admonitions, preferred to return to the world.
+On the 30th of June, Reverend Father Hibbelen was compelled, due to a lingering physical illness, to undergo a major operation, as a result of which he had to spend several weeks confined to bed. During this time, the Reverend Priests of St. Mary's Parish celebrated Holy Mass in our chapel on Sundays and administered Holy Communion to the Sisters on designated Communion days.
+From the 5th to the 10th of July, a retreat was held in Germantown, in which 17 Sisters participated.
+Likewise, from the 20th to the 26th [of July, a retreat was held] here at the Provincial Motherhouse. At its conclusion, seven postulants received the habit, seven novices professed their holy vows, and three Sisters renewed theirs. The Most Reverend Bishop Dwenger once again officiated the holy ceremony himself.
+At the request of the Reverend Father Agatho, Prior of a Benedictine monastery in Erie, in the diocese of the same name in the State of Pennsylvania, a new foundation was established there effective the 1st of September. For this purpose, four Sisters departed for Erie on the 30th of August, including Sister Leonarda as Superior, along with Sisters Coletta, Johanna, and Aurelia. The Sisters' work in Erie consisted solely of private home nursing care.
+Effective the 1st of September, we also took charge of a two-classroom school in Mishawaka, for which purpose Sister Clarentia, together with <pb n="60"/> a younger Sister, departed for there on the 31st of August; the former was also appointed Superior of this branch house.
+On the 24th of September, the Sisters who had departed for Erie on the 30th of August returned to the Provincial Motherhouse. The Most Reverend Bishop there had demanded that they establish their own motherhouse, postulate, and novitiate within his diocese. Furthermore, he required them to be completely separate and independent from the Provincial Motherhouse here in America, the General Motherhouse in Europe, and the Most Reverend Bishop in whose diocese our Provincial Motherhouse in this country is currently located, so that they would fall under his sole jurisdiction. Since it was impossible to agree to this demand and abandon the established connections within our Congregation between the branch houses, the Motherhouse, and the higher superiors, the aforementioned Most Reverend Bishop consequently forbade our Sisters from ministering in the Diocese of Erie, and they were therefore recalled.
+On the 4th of October, three of our Sisters departed for Quincy, where a new foundation was established in St. John's Parish. The Sisters sent there were Sister Bertha, Sister Coletta, and Sister Alberta; the first served as Superior. For the time being, the Sisters' work there consists of teaching in a two-room school, caring for the church, and, as much as they are able, private nursing.
+On the 11th of November, at the request of the Reverend Pastor of the aforementioned parish, two more Sisters traveled to Quincy <pb n="61"/> so that, due to the large number of children, a third class could be established, and the Sisters could also devote themselves more to private nursing.
+On the 22nd of this month, one of the patients under our care, who had previously been a Protestant, made the Catholic profession of faith at her own request. The following day, she received Holy Communion for the first time with great devotion.
+In the course of the year 1880, 12 operations and 3 amputations were performed in our hospital.
+During the year, 16 patients were nursed outside the hospital and 162 in the house.
+Of these:
+Recovered: 71
+Improved: 28
+Uncured: 19
+Died: 18
+And still remaining: 26
+Total: 162.
+<pb n="62"/>
+<pb n="63"/>1881
+On the 22nd of January, a small child who had been entrusted to our care received Holy Baptism in our chapel.
+On the 11th of February, Sister Elisabeth fell ill with smallpox. The disease quickly took on a critical character and worsened to such an extent that she fell asleep in the Lord as a result on the 24th of the same month.
+Likewise, on the 4th of March, a postulant, and a few days later a novice named Sister Katharina, along with two postulants and three of our patients, were afflicted by this disease. At the same time, the illness was widespread here in the city. Because it was feared that the disease would continue to spread, there was a pressing demand to prepare the existing pest house. Mayor Zollinger handed complete responsibility for its preparation over to us, and he joyfully accepted our offer to nurse those stricken by the disease there.
+The necessary preparations were immediately made. As early as the 15th of March, three of our patients and a Sister who had suffered a mild attack of the illness were moved to the aforementioned house, accompanied by another Sister assigned to care for them. On the 18th of March, a man from the city who had also been stricken with smallpox arrived there as well.
+On the 26th of March, a payment of $1,482.40 in local currency was made toward the principal borrowed in 1876 from the Motherhouse in Dernbach.
+Similarly, on the 6th of May, another sum of $1,360.00 was paid off.
+<pb n="64"/>By the 24th of April, all of our smallpox patients had fully recovered.
+On the 7th of June, Reverend Sister Aurelia arrived here from Europe as a visitatrix, accompanied by Sister Ancilla. She remained here until the 17th of June, when she traveled to Chicago with our Reverend Mother Prudentia to continue her visitation there.
+From the 19th to the 25th of the same month, a retreat was held in Chicago. At its conclusion, four Sisters renewed their holy vows, and three professed their perpetual vows.
+On the 1st of July, our Sisters left the branch mission in Shelbyville, as there was a lack of sufficient apostolic work there.
+On the 9th of July, the sad news arrived here of the death in Europe, which had already occurred on the 9th of June, of the universally revered Reverend Ecclesiastical Councilor and our Episcopal Commissary, Wittayer. His loss was deeply mourned by all the Sisters, especially by those who had the good fortune to know His Reverence personally.
+On the 28th of June, a further sum of $2,150.90 in local currency was paid toward the principal borrowed from the Motherhouse in Dernbach.
+From the 20th to the 26th of July, a retreat took place here in the Provincial Motherhouse. At its conclusion, seven postulants received the habit, five novices professed their holy vows, four Sisters renewed theirs, and five professed their perpetual vows.
+On the 30th of the same month, we took over a <pb n="65"/> new foundation in St. Libory, Diocese of Alton, State of Illinois. The Sisters who departed for this mission were Sister Henrika as Superior, Sisters Irene and Isabella as teaching Sisters, and Sisters Katharina and Lucia as nursing Sisters. The apostolic work of the Sisters there consists of a two-class school, the care of the church and church linens, and private home nursing.
+On the 29th of August, Reverend Sister Aurelia returned from her visitation journey to the Provincial Motherhouse here. Then, on the 11th of September, accompanied by Sister Corona, she began her return journey to Europe.
+During the months of October and November, this city was once again afflicted by smallpox, even more severely than before. As a result, it became necessary to enlarge the existing smallpox hospital. The city authorities once again entrusted us with the complete preparation of this building, and our Sisters were requested to take over the nursing care of the smallpox patients. Since the necessary preparations were completed by the 2nd of December, the aforementioned house was opened on that day, and two of our Sisters, along with a postulant, went there for this purpose. That very same day, four patients were brought in for care. Their numbers steadily increased, so two more Sisters soon had to be sent to assist those already working there. By the 31st of December, the number of patients who had been admitted and cared for in the said house totaled 27, of whom 9 died, 7 recovered, and 11 more <pb n="66"/> remained there for the time being until their complete recovery.
+Toward the end of November, one of our postulants in Chicago, named Margaret Fitzpatrick, fell ill with smallpox and subsequently died there on the 13th of December.
+On the 31st of December, another portion of the principal borrowed from the Motherhouse in Dernbach was paid off, amounting to $2,095.00 in American currency.
+Over the course of the year 1881, 18 operations and 6 amputations were performed in the hospital here.
+Throughout the year, 22 patients were nursed in private homes, 27 in the smallpox house entrusted to us, and 220 in the hospital.
+Of the latter:
+Recovered: 116
+Improved: 31
+Uncured: 25
+Died: 17
+And still remaining: 31
+Total: 220.
+<pb n="67"/>
+            </p>
+        </body>
+    </text>
+</TEI>
