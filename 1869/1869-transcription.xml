@@ -70,7 +70,7 @@
       <body>
          <p><pb n="1"/><date when="1869">1869</date>            
             <lb/>Im Auftrage des Hochwürdigsten Herrn Bischofes
-            <lb/><rs type="person" ref="#luers_john_henry">Johannes Heinrich Luers</rs> von <rs type="place" ref="#fort-wayne">Fort-Wayne</rs> zu Nord=
+            <lb/><rs type="person" ref="#luers_john_henry">Johannes Heinrich Luers</rs><note type="annotation">John Henry Luers (1819-1871) was the first bishop of Fort Wayne from 1858 until his death.</note> von <rs type="place" ref="#fort-wayne">Fort-Wayne</rs> zu Nord=
             <lb/>Amerika, Staat Indiana hat Herr Pfarrer <rs type="person" ref="#koenig">Koenig</rs> von
             <lb/>da seit dem Jahre <date when="1866">1866</date> durch seinen Freund Herrn Vicar
             <lb/><rs type="person" ref="#spaller">Spaller</rs> in <rs type="place" ref="Gelsenkirchen">Gelsenkirchen</rs> wegen Einführung von Schwes=
