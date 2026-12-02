@@ -6,16 +6,66 @@
   <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Title</title>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
          </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
          <publicationStmt>
-            <p>Publication Information</p>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
          </publicationStmt>
          <sourceDesc>
-            <p>Information about the source</p>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-14, p. 1, Year 1869</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1869</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>4 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
          </sourceDesc>
       </fileDesc>
   </teiHeader>
+  <facsimile>
+   <graphic url="https://drive.google.com/file/d/1ZeCdSUqUu2w49gguVuooeJKC1NYqxMQr/view?usp=drive_link"/>
+  </facsimile>
   <text>
       <body>
          <p><pb n="1"/><date when="1869">1869</date>            
