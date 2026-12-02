@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-14, p. 24, Year 1873</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1873</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>4 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <pb n="25" />   
+         <p><date when="1873">1873</date>/date></p>      
+         <lb/>
+         <p><pb n="1"/><date when="1873-01-13">
+            <lb/> Den 13. Januar</date> reiste <rs> type="person" ref="#prudentia" Mutter Prudentia</rs> nach <rs> type="place" ref="#havelock" Havelock</rs>, 
+            <lb/> wo dieselbe bis zum <date when="1873-01-18">....</date>18. desselben Monates ihre Visitation 
+            <lb/> abhielt.
+            <lb/> Am <date> when="1873-02-06" 6ten Februar</date> erhielten wir, die der Genossenschaft 
+            <lb/> durch ein Vermächtniß des am <date> when=1872-01-28 28. Januar 1872</date> verstor–
+            <lb/> benen hochw. <rs> type="person" ref="#barthos" Fath. Barthos</rs>, zugefallene Summe von <measure> type="currency" 900 Drs.</measure> 
+            <lb/> Den <date> when="1873-03-06" 6. März</date> brachte <rs> type="person" ref="#prudentia" Mutter Prudentia</rs>, <rs> type="person" ref="#facunda" Schw. Facunda</rs> nach 
+            <lb/> <rs> type="place" ref="#havelock Havelock</rs> und kam den 9. desselben Monates wieder zurück.
+            <lb/> Ungefähr mit dem <date> when="1873-02-13" 13. Februar</date> bemühte sich der hochwürdige 
+            <lb/> <rs> type="person" ref="#koenig_henry" Fath. Koenig</rs> uns wöchentlich eine Conferenz zu halten.
+            <lb/> Auch der hochwürdigste <rs> type="person" ref="#dwenger_joseph" Herr Bischof</rs> beehrte uns den <date> when="1873-03-11" 11. Maerz</date> 
+            <lb/> Mmit seinem besuche u. sprach bei dieser Gelegenheit über alles sei–
+            <lb/> ne Zufriedenheit aus. Desgleichen erbot sich Hoch derselben, uns ebenfalls, wenn
+            <lb/> ihm immer möglich, uns wöchentlich einenm Vortrag zu halten
+            <lb/> u. begann damit schon den <date> when="1873-03-18" 18. desselben Monates</date>.
+            <lb/> An <date> when="1873-03-18" selbem Tage</date> wurde hier im Hospital ein Kind von un–
+            <lb/> gefähr 2 Wochen getauft, dessen Mutter unter der Pflege der 
+            <lb/> Schwestern starb u. genanntes Kind verwaist zurück lies. 
+            <lb/> Ebenso empfingen am <date> when="1873-03-25" 25. Maerz</date> 2 erwachsene weibliche Kran–
+            <lb/> ken das hl. Sacrament der Taufe u. legten das Glaubensbe–
+            <lb/> kenntniß ab.
+            <lb/> Mit dem <date> when="1873-03-19" 19. desselben Monates</date> bewilligte hiesiges County
+            <lb/> für die Pflege eines jeden armen Kranken, demn <rs> type=”org” ref=”#st-joseph_hospital” St. Josephs-</rs>
+            <lb/> Hospital, wöchentlich <measure> type="currency" 5 Drs.</measure>
+            <lb/> Vom <date> when="1873-03-18" 18. Maerz</date> an pflegten <rs> type="person" ref="#ermelinde" Schw. Ermelinde</rs> u. <rs> type="person" ref="#apolonia" Apolonia</rs> ab–
+            <lb/> wechselnd den hochw. <rs> type="person" ref="#geidel_john" Fath. Giedel</rs>, Pfarrer in <rs> type="place" ref="#new_heaven" New heaven</rs>, welcher
+            <lb/> den <date> when="1873-05-21" 21. Mai</date> in Folge des Brustleidens starb.
+            <pb n="2"/>
+            <lb/> Den <date> when="1873-05-29" 29. Mai</date> erhielten wir einen zweiten kranken Priester,
+            <lb/> mit Namen <rs> type=”person” ref=”#borg_theodore” Fath. Borg</rs>.
+            <lb/> Den <date> when="1873-06-05" 5. Juni</date> kamen 9 Schwestern aus <rs> type="place" ref="#germany" Deutschland</rs>, mit Namen
+            <lb/> <rs> type="person" ref="#leonarda" Schwester Leonarda</rs>, <rs> type="person" ref="#regis" Regis</rs>, <rs> type="person" ref="#bertha" Bertha</rs>, <rs> type="person" ref="#ildephonesa" Ildephonesa</rs>, <rs> type="person" ref="#irene" Irene</rs>, <rs> type="person" ref="#regula" Regula</rs>,
+            <lb/> <rs> type="person" ref="#pascalis" Paschalis</rs>, <rs> type="person" ref="#wenefrida" Wenefrida</rs> u. <rs> type="person" ref="#ansbertha" Ansbertha</rs>.
+            <lb/> Vom <date> when="1873-06-08" 8.</date> – <date> when="1873-06-14" 14. Juni</date> hielt der hochw. <rs> type=”person” ref="#koenig_henry" Fath. Koenig</rs> in hiesigem
+            <lb/> Provinzial=Mutterhause Exertitien ab, an denen beinah sämmt=
+            <lb/> liche bisher hier thätigen Schwestern Theil nahmen. Desgleichen
+            <lb/> <rs> type="person" ref="#eulogia" Schw. Eulogia</rs> u. <rs> type="person" ref="#bella" Bella</rs> von <rs> type="place" ref="#havelock" Havelok</rs> u. <rs> type="person" ref="#joseph" Schw. Joseph</rs> von 
+            <lb/> <rs> type="place" ref="#hessen_cassel" Hessen-Cassel</rs>. Dieselben schlossen mit der Einkleidung zwei=
+            <lb/> er Postulantinnen u. der Gelübdeablegung der <rs> type="person" ref="#joseph" Schw. Joseph</rs>.
+            <lb/> Die Postulantin <rs> type="person" ref="#mary_aloysia" Mary Voelker</rs> erhielt den Namen Schw.
+            <lb/> <rs> type="person" ref="#mary_aloysia" M. Aloysia</rs> u. <rs> type="person" ref="#mary_caecilia" Philomene Friedle</rs>, <rs> type="person" ref="#mary_caecilia" M. Caecilia</rs>. Der hoch=
+            <lb/> würdigste <rs> type="person" ref="#dwenger_joseph" Herr Bischof</rs> nahm selbst die Feierlichkeit vor.
+            <lb/> An selbem Tage reisten <rs> type="person" ref="#clarentia" Schw. Clarentia</rs>, <rs> type="person" ref="#bertha" Bertha</rs>, <rs> type="person" ref="#regula" Regula</rs> u. 
+            <lb/> <rs> type="person" ref="#paschalis" Paschalis</rs> nach <rs> type="place" ref="#havelock" Havelock</rs> ab. 
+            <lb/> Den <date> when="1873-06-17" 17. Juni</date> brachte die ehrw. <rs> type="person" ref="#prudentia" Mutter Prudentia</rs> die beiden
+            <lb/> <rs> type="person" ref="#eulogia" Schw. Eulogia</rs> und <rs> type="person" ref="#bella" Bella</rs> nach <rs> type="place" ref="#hessen_cassel" Hessen-Cassel</rs>; Erstere als Oberin. 
+            <lb/> Vom <date> when="1873-06-21" 21. bis 25. Juni</date> hielt dieselbe ihre Visitation in <rs> type="place" ref="#havelock" Havelock</rs>
+            <lb/> ab.
+            <lb/> Mit dem <date> when="1873-07-01" 1. Juli</date> übernahmen wir die Besorgung der St.
+            <lb/> <rs> type="place" ref="#st_pauls_church" Paulus-Kirche</rs>.
+            <lb/> Vom <date> when="1873-07-03" 3. Juli</date> an hielten wir einen Collecte in der Umgegend 
+            <lb/> zum Besten unseres Hauses. 
+            <lb/> Den <date> when="1873-07-07" 7. Juli</date> reiste <rs> type="person" ref="#regis" Schw. Regis</rs> als dritte Schw. nach <rs> type="place" ref="#hessen_cassel"Hessen-Cassel</rs>.
+            <lb/> Den <date> when="1873-07-11" 11. Juli</date> erhielten wir ein Findelkind, welches folgenden Tages
+            <lb/> in unserer Kapelle die hl. Taufe empfing.
+            <pb n="3"/>
+            <lb/> Den <date> when="1873-08-28" 28. August</date> begleitete die ehrw. Provinzial = Oberin
+            <lb/> <rs> type="person" ref="#prudentia" Mutter Prudentia</rs>, nebst dem hochw. <rs> type="person" ref="#koenig_henry" Fath. Koenig</rs>, die <rs> type="person" ref="#facunda" Schw. Facunda</rs>, 
+            <lb/> <rs> type="person" ref="#regis" Regis</rs> und <rs> type="person" ref="#clarentia" Clarentia</rs> nach <rs> type="place" ref="#avilla" Avilla</rs>, wo eine neue Filiale errichtet 
+            <lb/> wurde; Erstere als Oberin. Die Schwestern übernahmen die 
+            <lb/> Schule daselbst, sowie die Besorgung der Kirche und so viel wie 
+            <lb/> möglich, in Pflege der Kranken in der Gemeinde.
+            <lb/> Den <date> when="1873-08-02" 2. Aug.</date> erkrankte <rs> type="person" ref="#luzia" Schw. Luzia</rs> und erholte sich erst
+            <lb/> wieder gegen den <date> when="1873-09-15" 15. September</date> vom Typhusfieber.
+            <lb/> Desgleichen wurde <rs> type="person" ref="#henrika" Schw. Henrika</rs> den <date> when="1873-09-05" 5. Sept.</date> mit dem
+            <lb/> Nervenfieber heimgesucht u. genas wieder bis ungefähr zum 
+            <lb/> <date> when="1873-10-08" 8. Oktober</date>.
+            <lb/> Den <date> when="1873-10-01" 1. Okt.</date> reiste die ehrw. Provinzial=Ob. <rs> type="person" ref="#prudentia" Mutter Prudentia</rs>
+            <lb/> nach <rs> type="place" ref="#havelock" Havelock</rs>, wo dieselbe bis zum <date> when="1873-10-04" 4. desselben Monates</date> ihre 
+            <lb/> Visitation abhielt.
+            <lb/> Den <date> when="1873-10-10" 10. Okt.</date> gefiel es dem lieben Gott, die <rs> type="person" ref="#blanka" Schw. Blanka</rs>,
+            <lb/> Oberin der Filiale Havelock, in’s bessere Jenseits abzurufen.
+            <lb/> Desselben Tages noch reiste <rs> type="person" ref="#hyazintha" Schw. Hyazintha</rs> dahin ab und
+            <lb/> trat die Stelle als Oberin daselbst an.
+            <lb/> Den <date> when="1873-10-19" 19. Okt.</date> hielt die ehrw. Provinzial=Ob. <rs> type="person" ref="#prudentia" Mutter Prudentia</rs>
+            <lb/> ihre Visitation in <rs> type="place" ref="#hessen_cassel" Hessen-Cassel</rs> ab. Desgleichen den 
+            <lb/> <date> when="1873-11-13" 13. November</date> in <rs> type="place" ref="#avilla" Avila</rs>.
+            <lb/> Im Verlaufe des Jahres 1873 wurden auswärts 9 und im
+            <lb/> Hospitale 265 Kranke gepflegt.
+            <lb/> Davon sind genesen  127
+            <lb/> gebessert   40
+            <lb/> ungeheilt   17
+            <lb/> gestorben   40
+            <lb/> u. noch verblieben   41
+            <lb/> ––––
+            <lb/> 265   
+         </p>        
+      </body>
+   </text>
+</TEI>
