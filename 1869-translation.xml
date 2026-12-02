@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-14, p. 1, Year 1869</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1869</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>4 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <p><pb n="1"/>1869
+On behalf of the Most Reverend Bishop John Henry Luers of Fort Wayne in North America, State of Indiana, Father Koenig of that place had, since the year 1866, conducted negotiations with the Motherhouse through his friend Vicar Spaller in Gelsenkirchen regarding the introduction of Sisters from the Congregation of the Poor Handmaids of Jesus Christ (Congregation d. a. d. J. Christi), which resulted in the Congregation’s decision to send Sisters to America. Once the formalities of this matter were settled and a contract was concluded between the Most Reverend Bishop J. H. Luers and the Motherhouse at Dernbach, the day of departure for 8 Sisters was set for the 13th of August [1868]. Accompanied by the Reverend Mother and Sister Edmina, Sister Rosa as Provincial Superior, Sister Eudoxia as Assistant, Sister Hyacinthe as Novice Mistress, Sister Facunda as Procuratrix (Bursar), and Sister Matrona as Fourth Assistant, along with Sister Bella, Sister Henrika, and Sister Corona as nursing Sisters, traveled to Le Havre and embarked in that seaport on the appointed day.
+Under the protection of the Holy Family—Jesus, Mary, and Joseph—we completed the voyage and, after having all suffered from seasickness during the first few days, landed without particular danger on the 24th of August in New York. Two Franciscan Sisters from there met us at the ship and lodged us with great love and kindness in their convent for two days <pb n="2"/> Father Bramer from Fort Wayne arrived on behalf of Father Koenig to fetch us.
+On the 28th of August we arrived in Fort Wayne, and on the 29th we visited the Most Reverend Bishop, who received us with the love of a chief pastor and declared to us that we could live and work in his diocese entirely according to our Holy Rule.
+On the 30th we were introduced by Father Koenig to his parish, and on that very same day to that of Father Woeste at Hessen Cassel, specifically by Priest Heidmann. — All the Sisters now moved into a house in Hessen Cassel previously occupied by the Franciscan Sisters, and on the 10th of September took over the co-educational elementary school, the care of the sick living in the vicinity, the care of the church linens, the cleaning and decorating of the church, and on All Saints' Day also the playing of the melodeon.
+However, our vocational activity was soon to expand further. Already in the month of October, 3 Sisters were requested by Vicar General Fischer of Chicago for the German orphanage at Havelock, who departed there on the 9th of November accompanied by Sister Rosa—namely, Sister Hyacinthe as Superior, Sister Bella as Assistant, and Sister Corona. Here it is especially incumbent upon the Sisters to instruct and educate the orphan children and to train them in all domestic and feminine tasks. —<pb n="3"/>
+According to the designs of God, however, the Society of the Poor Handmaids of Jesus Christ was to spread more and more; yet because the number of Sisters was still too small, postulants were soon admitted so that the necessary personnel might be raised up and trained here for the vocation. The first aspirant, an Irishwoman, entered already in November, but left the convent again the following day, probably for lack of vocation and steadfastness. – In the month of January 1869, the Most Reverend Bishop bought a large house in Fort Wayne under the name of St. Joseph’s Hospital, because ordinary sick people are to be admitted and nursed therein; its main purpose, however, is to establish a Provincial Motherhouse in this city, so that postulants and novices may be raised up and trained for America, as well as for the Society in general. – On the 22nd of April, Mother Rosa traveled to Havelock for a visitation; she found the Sisters well, only overloaded with work because a teaching Sister was lacking. – Having returned from there, she left Hessen Cassel with Sister Matrona as Assistant and Sister Henrika, and on the 4th of May moved into St. Joseph’s Hospital in Fort Wayne. Father Koenig led us into the new house, into which a wounded patient, Louis Hittel, was brought to us already in the first few days, who, however, <pb n="4"/>died after just 11 days.
+A committee [of 7 members] was formed to provide for the needs of the hospital – of which Vicar General Benoit is President and Father Koenig is Vice President. The house was bought for 20,000 Thalers [dollars], which are to be paid off gradually through shares taken out by members of the parish. The sick who wish to be nursed in the hospital must apply to the Superior, who then, if she can admit them, refers them to the committee. Weekly, these have to pay 6 Thalers [dollars] for board and lodging; the poor do what they can. Each patient provides their own physician. – Soon sick people applied—and indeed more than could be admitted due to the poverty of the house. – Father Bishop honored us on the 8th of June with his high visit; he promised us the Blessed Sacrament, as well as that he himself would often say Holy Mass for us. Father Koenig was appointed for the time being as ordinary confessor – while the Most Reverend Bishop will be our extraordinary confessor – [change] in a few months, however, Father Bramer is to be the ordinary and Father Koenig the extraordinary confessor. –
+On the 28th of July 1869, the following 7 Sisters came to us from Germany: namely, Sister Lucia, Sister Januaria, Sister Eulogia, Sister Remigia, Sister Apolonia, Sister Athanasia, and Sister Clarentia – all of whom remain for the time being in the Motherhouse here in order to further <pb n="5"/>educate themselves in the English language. – On the 3rd of August, Father Bishop honored us with his visit. – Kath. Beker from here entered as the first postulant on the 14th of August, and on the 25th of September the second.
+Soon we were also to receive the grace of having the Blessed Sacrament in the house; – on the 9th of September we had the first Holy Mass in St. Joseph’s Hospital [by Father Koenig], and the Blessed Sacrament remained in the house from that time on.
+On the 5th of October, Sister Athanasia took over the small co-educational school of St. Paul’s Parish.
+Sister Rosa traveled on the 2nd of November for a visitation to Havelock; she found the Sisters well and striving to live according to the Holy Rule and to educate the orphan children in a Christian manner.
+In the year 1869, 20 patients were nursed in St. Joseph’s Hospital and 6 in the city, and 61 night watches were kept. Due to the illness of Miss Clementine Koenig, Sister Athanasia took over her large girls' school on All Saints' Day, and Sister Clarentia took over the small co-educational school that had been definitively entrusted to us.
+</p>
+      </body>
+  </text>
+</TEI>
