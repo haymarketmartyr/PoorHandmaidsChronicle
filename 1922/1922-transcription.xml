@@ -87,21 +87,21 @@
          </p>
          <pb/>
          <p>
-            <lb/>Als die liebe, Ehrw. Mutter Tabitha in Begleitung von der lieben, Ehrw. 
-            <lb/>Schwester Catharina am Charsamstag  dem Hochwürdigsten Bischof der Schwestern 
+            <lb/>Als die liebe, Ehrw. Mutter <rs type="person" ref="#Tabitha">Tabitha</rs> in Begleitung von der lieben, Ehrw. 
+            <lb/>Schwester <rs type="person" ref="#Catharina">Catharina</rs> am Charsamstag  dem Hochwürdigsten Bischof der Schwestern 
             <lb/>Ostergrüße entrichteten,  gab Sr. Bischöflichen Gnaden denselben zwei Altarsteine 
-            <lb/>für unsere neue Mutterhaus=Kapelle. 
+            <lb/>für unsere neue <rs type="place" ref="#Mutterhaus_Kapelle">Mutterhaus=Kapelle</rs>. 
             
          </p>
         
         <pb n="273"/>
          <p> <date>when="1922">1922</date>
             Wiederum bedauern wir den Heimgang eine unserer lieben Schwestern. 
-            <lb/>Schwester Annunciata, welche im Loretta Hospital, New Ulm, Minn. so 
-            <lb/>segensreich wirkte, nahm der liebe Gott am 21 Dec. zu sich, wo, wie wir 
+            <lb/>Schwester <rs type="person" ref="#Annunciata">Annunciata</rs>, welche im <rs type="place" ref="#Loretta_Hospital">Loretta Hospital</rs>, New Ulm, Minn. so 
+            <lb/>segensreich wirkte, nahm der liebe Gott am <date when="1922-12-21"> 21 Dec.</date> zu sich, wo, wie wir 
             <lb/> hoffen, sie das hochheilige Weihnachtsfest feiern darf, zum ersten Mal im 
             <lb/> schönen Himmel.
-            <lb/>Am 28 April fand im St. Joseph’s Hospital wieder Graduation Feier statt.
+            <lb/>Am 28 April fand im <rs type="place" ref="@St_Joseph_Hospital">St. Joseph’s Hospital</rs> wieder Graduation Feier statt.
             <lb/> Vier Krankenwärterinnen sind fertig und 3 Schwestern von hier und 3 Schwestern
             <lb/> von Mishawaka und noch 4 Schwestern von Illinois waren zum Nurses Examen
             <lb/> nach Indianapolis gereist, welches am 9, 10 und 11 Mai stand fand.
