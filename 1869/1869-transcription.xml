@@ -18,8 +18,7 @@
   </teiHeader>
   <text>
       <body>
-         <p><pb/><date when="1869">1869</date>
-            
+         <p><pb n="1"/><date when="1869">1869</date>            
             <lb/>Im Auftrage des Hochwürdigsten Herrn Bischofes
             <lb/><rs type="person" ref="#luers_john_henry">Johannes Heinrich Luers</rs> von <rs type="place" ref="#fort-wayne">Fort-Wayne</rs> zu Nord=
             <lb/>Amerika, Staat Indiana hat Herr Pfarrer <rs type="person" ref="#koenig">Koenig</rs> von
@@ -48,7 +47,7 @@
             <lb/>New-York. Zwei Franziskanerinnen von da holten
             <lb/>uns im Schiffe ab und beherbergten uns mit großer
             <lb/>Liebe u. Freundlichkeit zwei Tage in ihrem Kloster
-            <pb/>
+            <pb n="2"/>
             <lb/>bis Father Bramer von Fort-Wayne im Auftrage des
             <lb/>Herrn Pfarrers <rs type="person" ref="#koenig">Koenig</rs> kam, uns abzuholen.
             <lb/>Den 28. August kamen wir in Fort-Wayne an, besuchten
@@ -76,7 +75,7 @@
             <lb/>Hier liegt es den Schwestern besonders ob die Waisen=
             <lb/>kinder zu unterrichten, zu erziehen und sie zu allen
             <lb/>häuslichen und weiblichen Arbeiten anzuleiten. -
-            <pb/>
+            <pb n="3"/>
             <lb/>Nach den Absichten Gottes sollte aber die Genossenschaft der 
             <lb/><rs type="org" ref="adjc">a. d. J. Chr.</rs> sich mehr und mehr ausbreiten, weil aber die 
             <lb/>Anzahl der Schwestern noch zu gering war, wurden als= 
@@ -132,7 +131,7 @@
             <lb/>Januaria, S. Eulogia, S. Remigia, S. Apolonia, S. 
             <lb/>Athanasia u. S. Clarentia – welche alle vorläufig 
             <lb/>im Mutterhause hier bleiben, um sich in der
-            <pb/>
+            <pb n="4"/>
             <lb/>englischen Sprache noch mehr auszubilden. – 
             <lb/>Den 3ten August beehrte uns Father Bishof mit sei= 
             <lb/>nem Besuche. – Kath. Beker von hier trat als erste 
