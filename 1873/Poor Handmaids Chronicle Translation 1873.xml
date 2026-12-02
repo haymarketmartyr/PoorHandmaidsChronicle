@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">Douglas H. Garrison</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-14, p. 24, Year 1873</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1873</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>4 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <pb n="25" />   
+         <p><date when="1873">1873</date>/date></p>      
+         <lb/>
+         <p><pb n="1"/>
+               <lb/> On January 13th, Mother Prudentia traveled to Havelock, where she held her visitation until the 18th of that month. 
+               <lb/> On February 6th, we, the congregation, received the sum of $900, which had been bequeathed to us by the late most reverend Father Barthos, who died on January 28, 1872. On March 6th, Mother Prudentia brought Sister Facunda to Havelock and returned on the 9th of that month.
+               <lb/> Around February 13th, the most reverend Father Koenig tried to hold a weekly conference for us. The most reverend Bishop also honored us with his visit on March 11th and expressed his satisfaction with everything on this occasion. Likewise, he offered to give us a weekly lecture whenever possible and began doing so on the 18th of the same month.
+               <lb/> On the same day, a child around two weeks old was baptized here in the hospital. Its mother died while being cared for by the sisters, leaving the child orphaned. Likewise, on March 25th, two adult female patients received the holy sacrament of baptism and professed their faith.
+               <lb/> On the 19th of that month, this county granted St. Joseph's Hospital $3 weekly for the care of each poor sick person. 
+               <lb/> From March 18th onward, Sister Ermelinde and Apolonia alternately cared for the most reverend Father Giedel, pastor of New Heaven, who died on May 21st as a result of a chest ailment.
+               <pb n="2"/>
+               <lb/> On May 29th we received a second sick priest, by the name of Fath. Borg. 
+               <lb/> On June 5th, 9 sisters arrived from Germany, named Sister Leonarda, Regis, Bertha, Stephana, Irene, Regula, Paschalis, Winfreda and Ansbertha. 
+               <lb/> From June 8th–14th, the most reverend Fath. Koenig held a retreat in the local provincial motherhouse, in which almost all sisters previously working here took part. Likewise Srs. Eulogia and Bella from Havelock and Sr. Joseph from Hessen-Cassel. These retreats concluded with the investiture of two postulants and the profession of vows of Sister Joseph. The postulant Mary Voelker received the name Sr. M. Aloysia and Philomene Friedl received the name M. Caecilia. The most reverend Lord Bishop himself conducted the ceremony. 
+               <lb/> On the same day, Srs. Clarentia, Bertha, Regula and Paschalis departed for Havelock. 
+               <lb/> On June 17th, the venerable Mother Prudentia visited the two Sisters Eulogia and Bella in Hessen-Cassel; the former as Superior. 
+               <lb/> From June 21st to 25th, she held her visitation in Havelock.
+               <lb/> On July 1st we took over the care of St. Paul's Church. 
+               <lb/> From July 3rd on, we held a collection in the surrounding area for the benefit of our house. 
+               <lb/> On July 7th, Sister Regis traveled to Hessen-Cassel as the third sister. On July 11th we received a foundling child, who the following day received Holy Baptism in our chapel
+               <pb n="3"/>
+               <lb/> On August 28, the reverend Provincial Superior Mother Prudentia, along with the most reverend Father Koenig, accompanied Sisters Facunda, Regis, and Clarentia to Avilla, where a new branch mission was established, with the former serving as Superior. The Sisters took charge of the school there, as well as the care of the church and, as much as possible, the nursing of the sick in the community.
+               <lb/> On August 2, Sister Luzia fell ill and did not recover from typhoid fever until around September 15.
+               <lb/> Likewise, Sister Henrika was afflicted with nervous fever on September 5 and recovered by approximately October 8.
+               <lb/> On October 1, the reverend Provincial Superior Mother Prudentia traveled to Havelock, where she conducted her visitation until the 4th of the same month.
+               <lb/> On October 10, it pleased God to call Sister Blanka, Superior of the Havelock branch, to a better life hereafter.
+               <lb/> That same day, Sister Hyazintha set out for Havelock and assumed the position of Superior there.
+               <lb/> On October 19, the reverend Provincial Superior Mother Prudentia conducted her visitation in Hessen-Cassel. Likewise on November 13 in Avilla.
+               <lb/> In the course of the year 1873, 9 sick individuals were cared for externally and 265 in the hospital. Of these, recovered: 127 improved: 40 uncured: 17 died: 40 and remaining: 41 –––– 265
+         </p>        
+      </body>
+   </text>
+</TEI>
+               
