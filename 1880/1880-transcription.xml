@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+                <respStmt>
+                    <resp>Transcribed by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Translated by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+                <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+            </titleStmt>
+            <editionStmt>
+                <edition>Digital Edition according to TEI</edition>
+                <respStmt>
+                    <resp>TEI coding by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>
+                    <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+                    <ptr target="https://archives.nd.edu/"/>
+                </publisher>
+                <date when="2026" type="issued"/>
+                <distributor>University of Notre Dame Archives</distributor>
+                <availability status="restricted">
+                    <licence>Placeholder</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc xml:id="chjc_100_14_1880" xml:lang="de">
+                    <msIdentifier>
+                        <settlement>Notre Dame, IN</settlement>
+                        <repository>University of Notre Dame Archives</repository>
+                        <idno>CHJC_100-14, pp. 58-62, Year 1880</idno>
+                    </msIdentifier>
+                    <head>
+                        <title type="entry">Chronicle Entry for the Year 1880</title>
+                    </head>
+                    <msContents>
+                        <textLang mainLang="de">German</textLang>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="chronicle_entry">
+                            <supportDesc material="paper">
+                                <extent>5 pages, including 1 blank page</extent>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>The chronicle is written primarily in German Kurrent script, with occasional use of Latin cursive handwriting for names, places, dates, institutions, and other individual words or portions of words.</p>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <projectDesc>
+                <p>Digital transcription and TEI encoding of the chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province, for the year 1880.</p>
+            </projectDesc>
+            <editorialDecl>
+                <p>The spelling, punctuation, abbreviations, and line divisions of the transcription are retained. Page breaks indicate the pagination of the original chronicle. Uncertain readings are marked using the unclear element. Changes from Kurrent to Latin cursive handwriting are identified using the rendition attribute. Dates are encoded in standardized form without altering their appearance in the transcription. Editorial annotations provide historical, geographical, and religious context.</p>
+            </editorialDecl>
+            <tagsDecl partial="true">
+                <rendition xml:id="cursive" scheme="free">Latin cursive handwriting, in contrast to the Kurrent script used for the main text of the chronicle.</rendition>
+            </tagsDecl>
+        </encodingDesc>
+        <profileDesc>
+            <creation>
+                <date when="1880">1880</date>
+                <placeName ref="#fort-wayne">Fort Wayne, Indiana</placeName>
+            </creation>
+            <langUsage>
+                <language ident="de">German</language>
+            </langUsage>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="coelestina">
+                        <persName>Sister Coelestina</persName>
+                    </person>
+                    <person xml:id="prudentia">
+                        <persName>Mother Prudentia</persName>
+                    </person>
+                    <person xml:id="essinger">
+                        <persName>Father Essinger</persName>
+                    </person>
+                    <person xml:id="angues">
+                        <persName>Sister Angues</persName>
+                    </person>
+                    <person xml:id="hibbelen">
+                        <persName>Father Hibbelen</persName>
+                    </person>
+                    <person xml:id="dwenger_joseph">
+                        <persName>Bishop Joseph Dwenger</persName>
+                    </person>
+                    <person xml:id="agatho">
+                        <persName>Father Agatho</persName>
+                    </person>
+                    <person xml:id="leonarda">
+                        <persName>Sister Leonarda</persName>
+                    </person>
+                    <person xml:id="coletta">
+                        <persName>Sister Coletta</persName>
+                    </person>
+                    <person xml:id="johanna">
+                        <persName>Sister Johanna</persName>
+                    </person>
+                    <person xml:id="aurelia_1880">
+                        <persName>Sister Aurelia</persName>
+                        <note>Sister named in connection with the Erie foundation in 1880. Her identification with the visitatrix of the same name in 1881 has not been established.</note>
+                    </person>
+                    <person xml:id="clarentia">
+                        <persName>Sister Clarentia</persName>
+                    </person>
+                    <person xml:id="mullen_tobias">
+                        <persName>Bishop Tobias Mullen</persName>
+                    </person>
+                    <person xml:id="bertha">
+                        <persName>Sister Bertha</persName>
+                    </person>
+                    <person xml:id="alberta">
+                        <persName>Sister Alberta</persName>
+                    </person>
+                </listPerson>
+                <listOrg>
+                    <org xml:id="adjc">
+                        <orgName>Congregation of the Poor Handmaids of Jesus Christ</orgName>
+                    </org>
+                    <org xml:id="st-joseph_hospital">
+                        <orgName>St. Joseph's Hospital, Fort Wayne</orgName>
+                    </org>
+                    <org xml:id="st_mary_parish">
+                        <orgName>St. Mary's Parish</orgName>
+                    </org>
+                    <org xml:id="st_john_quincy">
+                        <orgName>St. John's Parish, Quincy</orgName>
+                    </org>
+                    <org xml:id="benedictine_monastery_erie">
+                        <orgName>Benedictine Monastery, Erie</orgName>
+                    </org>
+                    <org xml:id="diocese_erie">
+                        <orgName>Diocese of Erie</orgName>
+                    </org>
+                    <org xml:id="fort_wayne_hospital_committee">
+                        <orgName>Committee of St. Joseph's Hospital</orgName>
+                    </org>
+                </listOrg>
+            </particDesc>
+            <settingDesc>
+                <listPlace>
+                    <place xml:id="fort-wayne">
+                        <placeName>Fort Wayne, Indiana</placeName>
+                    </place>
+                    <place xml:id="fort_wayne_motherhouse">
+                        <placeName>Provincial Motherhouse, Fort Wayne</placeName>
+                    </place>
+                    <place xml:id="chicago">
+                        <placeName>Chicago, Illinois</placeName>
+                    </place>
+                    <place xml:id="germantown">
+                        <placeName>Germantown, Indiana</placeName>
+                    </place>
+                    <place xml:id="erie">
+                        <placeName>Erie, Pennsylvania</placeName>
+                    </place>
+                    <place xml:id="pennsylvania">
+                        <placeName>Pennsylvania</placeName>
+                    </place>
+                    <place xml:id="mishawaka">
+                        <placeName>Mishawaka, Indiana</placeName>
+                    </place>
+                    <place xml:id="america">
+                        <placeName>America</placeName>
+                    </place>
+                    <place xml:id="europa">
+                        <placeName>Europe</placeName>
+                    </place>
+                    <place xml:id="quincy">
+                        <placeName>Quincy</placeName>
+                    </place>
+                    <place xml:id="dernbach_motherhouse">
+                        <placeName>General Motherhouse, Dernbach</placeName>
+                    </place>
+                </listPlace>
+            </settingDesc>
+        </profileDesc>
+    </teiHeader>
+
+    <!-- Insert the facsimile element here when the URL of the original manuscript scans is available. -->
+
+    <text xml:lang="de">
+        <body>
+            <div type="annual_entry" n="1880">
+
+                <p><pb n="58"/><date when="1880">1880</date> Mit dem <date when="1880-01-08">8ten <hi rendition="#cursive">Januar</hi></date> nahm Schwester <rs type="person" ref="#coelestina" rendition="#cursive">Cölestinen’s</rs>
+                    <lb/>leidender Zustand, zu dessen Linderung dieselbe sich ungefähr zwei
+                    <lb/>Monate hier im <rs type="place" ref="#fort_wayne_motherhouse"><unclear>Provinzial</unclear>=Mutterhause</rs> befunden, einen beden<unclear>k</unclear>=
+                    <lb/>lichen Charackter an, welcher dermaßen sich verschlimmerte, daß
+                    <lb/>sie in Folge dessen den <date when="1880-01-20">20. <hi rendition="#cursive">Jan</hi>.</date> Morgens sechs Uhr ganz ruhig
+                    <lb/>und ergeben dem Herrn entschlief. Die Beerdigung fand darauf
+                    <lb/>den <date when="1880-01-22">22. dess. Mt.</date> statt und zwar wurde die Einsegnung der Leiche<note type="annotation">The religious blessing of the deceased as part of the Catholic funeral rites.</note>
+                    <lb/>in unserer Kapelle hierselbst <unclear>vorgenommen</unclear>, deßgleichen auch das
+                    <lb/>Seelenamt<note type="annotation">A Mass celebrated for the repose of the soul of a deceased person, also known as a Requiem Mass or Mass for the Dead.</note> auf möglichst feierliche Weise in derselben abgehalten.
+                    <lb/>Nach beendigtem Gottesdienste, an welchem sich viele Bewohner
+                    <lb/><rs type="place" ref="#fort-wayne" rendition="#cursive">Fort Wayn’s</rs>, besonders die Herren des früheren <rs type="org" ref="#fort_wayne_hospital_committee">Comites</rs> hie=
+                    <lb/>sigen Hauses, betheiligt hatten, wurde die Leiche nach dem Gottes=
+                    <lb/>acker<note type="annotation">Gottesacker is a traditional German term for a cemetery or burial ground.</note> gebracht und neben den beiden schon früher verstorbenen
+                    <lb/>Mitschwestern beigesetzt.
+                    <lb/>Den <date when="1880-04-02">2ten <hi rendition="#cursive">April</hi></date> reiste unsere Ehrw. Prov. = Oberin, Mutter <rs type="person" ref="#prudentia" rendition="#cursive">Prudentia</rs><note type="annotation">Mother Prudentia was the provincial superior of the American province of the Poor Handmaids of Jesus Christ at the time of this entry.</note>
+                    <lb/>nach <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> um daselbst widerum die nöthigen Vorkehrungen zur
+                    <lb/>Abhaltung von Exercitien<note type="annotation">Spiritual exercises or a religious retreat, involving periods of prayer, meditation, spiritual instruction, and reflection.</note> zu treffen, welche darauf mit dem <date when="1880-04-03">3ten
+                    <lb/>desselben Monates</date> begannen und mit dem <date when="1880-04-11">11ten <hi rendition="#cursive">April</hi></date> endigten.
+                    <lb/>Die geistlichen Uebungen wurden auch dieses Mal vom Hochwürdigen
+                    <lb/><hi rendition="#cursive"><rs type="person" ref="#essinger">P. Essinger</rs>,</hi> zur Zeit <hi rendition="#cursive">Rector</hi><note type="annotation">A rector is a priest entrusted with the direction of an ecclesiastical institution, church, or religious community.</note>, geleitet und nahmen 35 Schwestern
+                    <lb/>daran Theil. Am Schlusse derselben erneuerten 5 Schwestern die
+                    <lb/>hl. Gelübde.<note type="annotation">The religious vows of poverty, chastity, and obedience professed by members of the congregation. Temporary vows may be renewed before the profession of perpetual vows.</note>
+                    <lb/>Mit dem <date when="1880-06-04">4ten <hi rendition="#cursive">Juni</hi></date> verließ Schwester <rs type="person" ref="#angues" rendition="#cursive">Angues</rs>, welche
+                    <lb/>im Jahre <date when="1875">1875</date> in hiesigem <rs type="place" ref="#fort_wayne_motherhouse">Provinzial= Mutterhause</rs> das Ordens=
+                    <lb/>kleid<note type="annotation">The religious habit worn by members of a religious community. Reception of the habit marks an important stage in admission to religious life.</note> erhalten, widerum aus freiem Entschlusse die <rs type="org" ref="#adjc">Genossen=
+                    <lb/>schaft</rs>, obwohl ihre Gelübde noch nicht abgelaufen waren. Die
+                    <lb/>Ursache ihres Austrittes war einzig, daß dieselbe sich bedeu=
+                    <lb/>tende, der <rs type="org" ref="#adjc">Genossenschaft</rs> anstößige Fehler zu Schulden kommen
+
+                    <pb n="59"/>
+                    <lb/><date when="1880">1880</date> ließ und anstatt nach widerholten Ermahnungen die¬
+                    <lb/>selben zu verbessern, es vorzog, wider in die Welt zurückzu¬
+                    <lb/>kehren.
+                    <lb/>Den <date when="1880-06-30">30. <hi rendition="#cursive">Juni</hi></date> sah sich Hochwürdiger <rs type="person" ref="#hibbelen" rendition="#cursive">Fath. Hibbelen</rs> wegen
+                    <lb/>einem langwierigen körperlichen Leiden genöthigt, sich einer
+                    <lb/>bedeutenden Operation zu unterwerfen, in <hi rendition="#cursive">Folg</hi>e dessen der¬
+                    <lb/>selbe mehrere Wochen auf dem Krankenlager zubringen
+                    <lb/>mußte. Während dieser Zeit wurde von den Hochw. Herren
+                    <lb/>der <rs type="org" ref="#st_mary_parish"><hi rendition="#cursive">St. Marien</hi>=Gemeinde</rs> an den Sonntagen die hl. Messe
+                    <lb/>in unserer Kapelle gelesen und an den bestimmten Kommu¬
+                    <lb/>nion=Tagen den Schwestern die hl. Kommunion<note type="annotation">Holy Communion, the reception of the Eucharist in Catholic religious practice.</note> gereicht.
+                    <lb/>Vom <date from="1880-07-05" to="1880-07-10">5ten bis 10ten <hi rendition="#cursive">Juli</hi></date> fanden in <rs type="place" ref="#germantown" rendition="#cursive">Germantown</rs> <unclear>Exercitien</unclear>
+                    <lb/>statt, an welchen sich 17 Schwestern betheiligten.
+                    <lb/>Deßgleichen vom <date from="1880-07-20" to="1880-07-26">20sten bis 26sten</date> hier im <rs type="place" ref="#fort_wayne_motherhouse">Prov.=Mutterh</rs>,.
+                    <lb/>beim Schlusse derselben wurden sieben Postulantinnen<note type="annotation">A postulant is a candidate undergoing an initial period of admission and discernment before entering the novitiate of a religious congregation.</note> einge¬
+                    <lb/>kleidet, legten sieben Novizinnen<note type="annotation">A novice is a member of a religious community undergoing a period of formation and preparation before professing religious vows.</note> die hl. Gelübde ab u. erneu¬
+                    <lb/>erten drei Schwestern dieselben. Der Hochwürdigste Herr
+                    <lb/>Bischof <rs type="person" ref="#dwenger_joseph" rendition="#cursive">Dwenger</rs><note type="annotation">Joseph Dwenger (1837-1893) was the second bishop of Fort Wayne, serving from 1872 until 1893.</note> nahm die hl. Handlung widerum selbst vor.
+                    <lb/>Auf Ansuchen des Hochw. <hi rendition="#cursive"><rs type="person" ref="#agatho">Pater Agatho</rs>, Prior</hi><note type="annotation">A prior is a monastic superior. Depending on the structure of the community, a prior may govern a monastery or serve under an abbot.</note> eines <rs type="org" ref="#benedictine_monastery_erie">Bene¬
+                    <lb/>dictinen=Klosters</rs> zu <rs type="place" ref="#erie" rendition="#cursive">Erie</rs>, Bisthums desselben Namens und
+                    <lb/>Staat <rs type="place" ref="#pennsylvania" rendition="#cursive">Pensylvania</rs>, wurde mit dem <date when="1880-09-01">1. <hi rendition="#cursive">September</hi></date> eine neue
+                    <lb/>Niederlassung daselbst errichtet, zu welchem Zwecke am
+                    <lb/><date when="1880-08-30">30. <hi rendition="#cursive">August</hi></date> vier Schwestern dahin abreisten, worunter Schw.
+                    <lb/><rs type="person" ref="#leonarda" rendition="#cursive">Leonarda</rs> als Oberin, Schw. <rs type="person" ref="#coletta" rendition="#cursive">Coletta</rs>, <rs type="person" ref="#johanna" rendition="#cursive">Johanna</rs> und <rs type="person" ref="#aurelia_1880" rendition="#cursive">Aurelia</rs> sich
+                    <lb/>befanden. Die Berufsthätigkeit der Schwestern bestand in
+                    <lb/><rs type="place" ref="#erie" rendition="#cursive">Erie</rs> einzig in Privat=Krankenpflege.
+                    <lb/>Mit dem <date when="1880-09-01">1. <hi rendition="#cursive">Sept</hi>.</date> übernahmen wir auch eine zweiklassige
+                    <lb/>Schule in <rs type="place" ref="#mishawaka" rendition="#cursive">Mishawaka</rs>, zu welchem Ende Schw. <rs type="person" ref="#clarentia" rendition="#cursive">Clarentia</rs> nebst
+
+                    <pb n="60"/>
+                    <lb/><date when="1880">1880</date> einer jüngeren Schwester am <date when="1880-08-31">31. <hi rendition="#cursive">Aug</hi>.</date> dahin abreis¬
+                    <lb/>ten; Erstere wurde auch zugleich als Oberin für diese Fili¬
+                    <lb/>ale<note type="annotation">A Filiale is a branch house or local mission of a religious congregation that remains administratively connected to its motherhouse.</note> ernannt.
+                    <lb/>Den <date when="1880-09-24">24. <hi rendition="#cursive">September</hi></date> kehrten die Schwestern, welche mit dem
+                    <lb/><date when="1880-08-30">30. <hi rendition="#cursive">Aug</hi>.</date> nach <rs type="place" ref="#erie" rendition="#cursive">Erie</rs> abgereist waren, wieder in's <rs type="place" ref="#fort_wayne_motherhouse">Provinzial-Mut¬
+                    <lb/>terhaus</rs> zurück, indem von Seiten des <rs type="person" ref="#mullen_tobias">Hochwürdigsten H. Bischofs
+                    <lb/>daselbst</rs><note type="annotation">Tobias Mullen (1818-1900) was the bishop of Erie from 1868 to 1899. He is the bishop referred to in this account of the withdrawal of the sisters from Erie.</note>, verlangt wurde, daß dieselben in seiner Diözese ein
+                    <lb/>eigenes Mutterhaus, sowie Postulat<note type="annotation">The period of initial formation preceding admission to the novitiate, or the institution in which that formation takes place.</note> u. Noviziat<note type="annotation">The period or institution of religious formation during which novices prepare for the profession of their vows.</note> haben, dazu
+                    <lb/>gänzlich getrennt und unabhängig weder vom <rs type="place" ref="#fort_wayne_motherhouse">Prov.- Mutterh</rs> hier
+                    <lb/>in <rs type="place" ref="#america">Amerika</rs>, noch vom <rs type="place" ref="#dernbach_motherhouse">General=Mutterh.</rs> in <rs type="place" ref="#europa">Europa</rs>, noch auch vom
+                    <lb/><rs type="person" ref="#dwenger_joseph">Hochwürdigsten H. Bischof</rs>, in dessen Diözese sich gegenwärtig
+                    <lb/>in hiesigem Lande unser <rs type="place" ref="#fort_wayne_motherhouse">Prov.=Mutterhaus</rs> befindet, und ein¬
+                    <lb/>zig nur unter seiner Leitung stehen sollten. Da man nun (auf)
+                    <lb/>auf dieses Verlangen nicht eingehen und von den in unserer
+                    <lb/><rs type="org" ref="#adjc">Genossenschaft</rs> bestehenden Verbindungen der Filialen mit
+                    <lb/>dem Mutterhause und den höheren Vorgesetzten nicht abgehen
+                    <lb/>konnte, so wurde in Folge dessen von besagtem <rs type="person" ref="#mullen_tobias">Hochwürdigsten
+                    <lb/>H. Bischof</rs> unseren Schwestern das Wirken in der <rs type="org" ref="#diocese_erie">Diözese
+                    <lb/><hi rendition="#cursive">Erie</hi></rs> untersagt und diese daher wiederum zurückberufen.
+                    <lb/>Mit dem <date when="1880-10-04">4. <hi rendition="#cursive">Oktober</hi></date> reisten drei unserer Schwestern nach
+                    <lb/><rs type="place" ref="#quincy" rendition="#cursive">Quincy</rs> ab, woselbst in der <rs type="org" ref="#st_john_quincy"><hi rendition="#cursive">St. John’s</hi>=Gemeinde</rs> eine neue
+                    <lb/>Niederlassung errichtet wurde. Die Schwestern, welche dahin
+                    <lb/>abgesendet worden, waren Schw. <rs type="person" ref="#bertha" rendition="#cursive">Bertha</rs>, <rs type="person" ref="#coletta" rendition="#cursive">Coletta</rs> u. <rs type="person" ref="#alberta" rendition="#cursive">Alberta</rs>;
+                    <lb/>Erstere als Oberin. Die Thätigkeit der Schw. besteht daselbst
+                    <lb/>einstweilen in einer zweiklassigen Schule, der Besorgung der
+                    <lb/>Kirche u. so viel ihnen möglich in Privat=Krankenpflege.
+                    <lb/>Den <date when="1880-11-11">11. <hi rendition="#cursive">November</hi></date> reisten auf den Wunsch des Hochwürdigen
+                    <lb/>Herrn Pfarrers genannter Gemeinde, noch zwei Schw. nach <rs type="place" ref="#quincy" rendition="#cursive">Quincy</rs>
+
+                    <pb n="61"/>
+                    <lb/><date when="1880">1880</date> ab, damit wegen der großen Anzahl Kinder eine dritte Klasse
+                    <lb/>errichtet und sich die Schw. auch mehr der Privat=Krankenpflege wid¬
+                    <lb/>men konnten.
+                    <lb/>Den <date when="1880-11-22">22. dieses Monates</date> legte eine unserer Pflegebefohlenen,
+                    <lb/>welche bisher dem Protestantismus angehört hatte, auf ihr Verlangen
+                    <lb/>das kath. Glaubensbekenntniß<note type="annotation">The Catholic profession of faith, by which a person publicly affirms adherence to the teachings of the Catholic Church. In this instance, it forms part of the patient's reception into the Catholic Church.</note> ab <unclear>und</unclear> empfing darauf <date when="1880-11-23">am folgenden
+                    <lb/>Tage</date> mit großer Andacht zum ersten Male die hl. Kommunion.
+                    <lb/>Im Verlaufe des Jahres <date when="1880">1880</date> wurden in hiesigem <rs type="org" ref="#st-joseph_hospital" rendition="#cursive">Hos¬
+                    <lb/>pital</rs> <num value="12">12</num> Operationen und <num value="3">3</num> Amputationen vorgenommen.
+                    <lb/>Kranke wurden während des Jahres außerhalb <num value="16">16</num> und
+                    <lb/>im Hause deren <num value="162">162</num> gepflegt.
+                </p>
+
+                <table rows="6" cols="2">
+                    <row role="data">
+                        <cell role="label"><lb/>Davon sind genesen:</cell>
+                        <cell role="data" n="recovered_patients"><num value="71">71</num></cell>
+                    </row>
+                    <row role="data">
+                        <cell role="label"><lb/>gebessert:</cell>
+                        <cell role="data" n="improved_patients"><num value="28">28</num></cell>
+                    </row>
+                    <row role="data">
+                        <cell role="label"><lb/>ungeheilt:</cell>
+                        <cell role="data" n="uncured_patients"><num value="19">19</num></cell>
+                    </row>
+                    <row role="data">
+                        <cell role="label"><lb/>gestorben:</cell>
+                        <cell role="data" n="deceased_patients"><num value="18">18</num></cell>
+                    </row>
+                    <row role="data">
+                        <cell role="label"><lb/>und noch verblieben</cell>
+                        <cell role="data" n="remaining_patients"><num value="26">26</num></cell>
+                    </row>
+                    <row role="data">
+                        <cell role="label"><lb/>Gesammt=Zahl</cell>
+                        <cell role="data" n="total_patients"><num value="162">162</num>.</cell>
+                    </row>
+                </table>
+
+                <pb n="62"/>
+                <!-- Page 62 is blank. -->
+
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+                <respStmt>
+                    <resp>Transcribed by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Translated by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+                <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+                <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+            </titleStmt>
+            <editionStmt>
+                <edition>Digital Edition according to TEI</edition>
+                <respStmt>
+                    <resp>TEI coding by</resp>
+                    <name type="person">William Hannon</name>
+                    <name type="org">University of Notre Dame</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>
+                    <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+                    <ptr target="https://archives.nd.edu/"/>
+                </publisher>
+                <date when="2026" type="issued"/>
+                <distributor>University of Notre Dame Archives</distributor>
+                <availability status="restricted">
+                    <licence>Placeholder</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc xml:id="chjc_100_14_1881" xml:lang="de">
+                    <msIdentifier>
+                        <settlement>Notre Dame, IN</settlement>
+                        <repository>University of Notre Dame Archives</repository>
+                        <idno>CHJC_100-14, pp. 63-67, Year 1881</idno>
+                    </msIdentifier>
+                    <head>
+                        <title type="entry">Chronicle Entry for the Year 1881</title>
+                    </head>
+                    <msContents>
+                        <textLang mainLang="de">German</textLang>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="chronicle_entry">
+                            <supportDesc material="paper">
+                                <extent>5 pages, including 1 blank page</extent>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text xml:lang="en">
+        <body>
+            <p><pb n="63"/>1881
+On the 22nd of January, a small child who had been entrusted to our care received Holy Baptism in our chapel.
+On the 11th of February, Sister Elisabeth fell ill with smallpox. The disease quickly took on a critical character and worsened to such an extent that she fell asleep in the Lord as a result on the 24th of the same month.
+Likewise, on the 4th of March, a postulant, and a few days later a novice named Sister Katharina, along with two postulants and three of our patients, were afflicted by this disease. At the same time, the illness was widespread here in the city. Because it was feared that the disease would continue to spread, there was a pressing demand to prepare the existing pest house. Mayor Zollinger handed complete responsibility for its preparation over to us, and he joyfully accepted our offer to nurse those stricken by the disease there.
+The necessary preparations were immediately made. As early as the 15th of March, three of our patients and a Sister who had suffered a mild attack of the illness were moved to the aforementioned house, accompanied by another Sister assigned to care for them. On the 18th of March, a man from the city who had also been stricken with smallpox arrived there as well.
+On the 26th of March, a payment of $1,482.40 in local currency was made toward the principal borrowed in 1876 from the Motherhouse in Dernbach.
+Similarly, on the 6th of May, another sum of $1,360.00 was paid off.
+<pb n="64"/>By the 24th of April, all of our smallpox patients had fully recovered.
+On the 7th of June, Reverend Sister Aurelia arrived here from Europe as a visitatrix, accompanied by Sister Ancilla. She remained here until the 17th of June, when she traveled to Chicago with our Reverend Mother Prudentia to continue her visitation there.
+From the 19th to the 25th of the same month, a retreat was held in Chicago. At its conclusion, four Sisters renewed their holy vows, and three professed their perpetual vows.
+On the 1st of July, our Sisters left the branch mission in Shelbyville, as there was a lack of sufficient apostolic work there.
+On the 9th of July, the sad news arrived here of the death in Europe, which had already occurred on the 9th of June, of the universally revered Reverend Ecclesiastical Councilor and our Episcopal Commissary, Wittayer. His loss was deeply mourned by all the Sisters, especially by those who had the good fortune to know His Reverence personally.
+On the 28th of June, a further sum of $2,150.90 in local currency was paid toward the principal borrowed from the Motherhouse in Dernbach.
+From the 20th to the 26th of July, a retreat took place here in the Provincial Motherhouse. At its conclusion, seven postulants received the habit, five novices professed their holy vows, four Sisters renewed theirs, and five professed their perpetual vows.
+On the 30th of the same month, we took over a <pb n="65"/> new foundation in St. Libory, Diocese of Alton, State of Illinois. The Sisters who departed for this mission were Sister Henrika as Superior, Sisters Irene and Isabella as teaching Sisters, and Sisters Katharina and Lucia as nursing Sisters. The apostolic work of the Sisters there consists of a two-class school, the care of the church and church linens, and private home nursing.
+On the 29th of August, Reverend Sister Aurelia returned from her visitation journey to the Provincial Motherhouse here. Then, on the 11th of September, accompanied by Sister Corona, she began her return journey to Europe.
+During the months of October and November, this city was once again afflicted by smallpox, even more severely than before. As a result, it became necessary to enlarge the existing smallpox hospital. The city authorities once again entrusted us with the complete preparation of this building, and our Sisters were requested to take over the nursing care of the smallpox patients. Since the necessary preparations were completed by the 2nd of December, the aforementioned house was opened on that day, and two of our Sisters, along with a postulant, went there for this purpose. That very same day, four patients were brought in for care. Their numbers steadily increased, so two more Sisters soon had to be sent to assist those already working there. By the 31st of December, the number of patients who had been admitted and cared for in the said house totaled 27, of whom 9 died, 7 recovered, and 11 more <pb n="66"/> remained there for the time being until their complete recovery.
+Toward the end of November, one of our postulants in Chicago, named Margaret Fitzpatrick, fell ill with smallpox and subsequently died there on the 13th of December.
+On the 31st of December, another portion of the principal borrowed from the Motherhouse in Dernbach was paid off, amounting to $2,095.00 in American currency.
+Over the course of the year 1881, 18 operations and 6 amputations were performed in the hospital here.
+Throughout the year, 22 patients were nursed in private homes, 27 in the smallpox house entrusted to us, and 220 in the hospital.
+Of the latter:
+Recovered: 116
+Improved: 31
+Uncured: 25
+Died: 17
+And still remaining: 31
+Total: 220.
+<pb n="67"/>
+            </p>
+        </body>
+    </text>
+</TEI>
