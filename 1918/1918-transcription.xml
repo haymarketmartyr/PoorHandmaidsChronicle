@@ -66,14 +66,14 @@
   <text>
       <body>
          <p><pb n="1"/>
-            <lb/><date when="1918-01-06">Die hl. dreikönige</date><note type="annotation">The Feast of the Epiphany, celebrated on January 6 that marks the end of the Christmas season</note> brachten uns eine Postulantin<note type="annotation"> A woman seeking admission to a religious community before becoming a novice.</note>
+            <lb/><date when="1918-01-06">Die hl. dreikönige</date><note type="editorial">The Feast of the Epiphany, celebrated on January 6 that marks the end of the Christmas season</note> brachten uns eine Postulantin<note type="editorial"> A woman seeking admission to a religious community before becoming a novice.</note>
             <lb/><rs type="person" ref="#liederer_clara" rendition="cursive">Clara Liederer</rs> dieselbe freute sich so, daß sie im Kloster war, schien
             <lb/>so glücklich und zufrieden. Schon am Abend des <date when="1918-02-01" rendition="cursive">1 Feb</date>. wurde ihre Ruhe
             <lb/>gestört, ihr Vater, welcher ein abgefallener Katholik ist, rief sie <foreign xml:lang="english" rendition="cursive">per Telephone</foreign>
             <lb/>als sie zu ihm sprach, sagte er ihr, sie müsse heim kommen, sie antwortete 
             <lb/>sie wünschte hier zu bleiben und würde nicht kommen. Das genügte
             <lb/>jedoch dem gottvergessenen Vater nicht. Am folgenden Morgen, dem 
-            <lb/><date when="1918-02-02">Feste <hi rendition="latin">Maria</hi> Lichtmeß</date><note type="annotation">The Feast of the Candlemas, celebrated annually on February 2</note> kommt er selbst, und fordert sie auf mit heim zu 
+            <lb/><date when="1918-02-02">Feste <hi rendition="latin">Maria</hi> Lichtmeß</date><note type="editorial">The Feast of the Candlemas, celebrated annually on February 2</note> kommt er selbst, und fordert sie auf mit heim zu 
             <lb/>kommen. Sie hatte jedoch die Anweisung erhalten, mit ihrem Vater zum
             <lb/>hochw. Pater <hi rendition="cursive"><rs type="person" ref="#trost_paulinus">Paulinus</rs> <foreign xml:lang="english">Spiritual</foreign></hi> und Kaplan dieses Hauses zu gehen,
             <lb/>damit Sr. Hochwürden zuerst mit dem Vater sprechen, denkend, daß der
