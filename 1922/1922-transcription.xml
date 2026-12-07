@@ -94,7 +94,7 @@
          </p>
         
         <pb n="273"/>
-         <p> <date>when="1922">1922</date>
+         <p> <date when="1922">1922</date>
             Wiederum bedauern wir den Heimgang eine unserer lieben Schwestern. 
             <lb/>Schwester <rs type="person" ref="#Annunciata">Annunciata</rs>, welche im <rs type="place" ref="#Loretta_Hospital">Loretta Hospital</rs>, New Ulm, Minn. so 
             <lb/>segensreich wirkte, nahm der liebe Gott am <date when="1922-12-21"> 21 Dec.</date> zu sich, wo, wie wir 
@@ -126,7 +126,7 @@
             <lb/>entgegen. 14 Schwestern legten die ewigen Gelübde ab und 12 Schwestern
          </p>
        <pb  n="274"/>
-         <p> <date>when="1922"> 1922</date>
+         <p> <date when="1922">1922</date>
             erneuerten dieselben. Von nun an wird diese Feierlichkeit wohl 
             <lb/>immer im neuen Mutterhause, Kloster “Ancilla Domini” stattfinden. 
             <lb/> Am selben nachmittag kam ein großer Auto Truck, welcher mit Betten 
