@@ -70,7 +70,7 @@
          <lb/>
          <p>
             <lb/> <date when="1873-01-13">Den 13. Januar</date> reiste <rs type="person" ref="#prudentia">Mutter Prudentia</rs> nach <rs type="place" ref="#havelock">Havelock</rs>, 
-            <lb/> wo dieselbe bis zum <date when="1873-01-18">....</date>18. desselben Monates ihre Visitation 
+            <lb/> wo dieselbe bis zum <date when="1873-01-18">18. desselben Monates</date> ihre Visitation 
             <lb/> abhielt.
             <lb/> Am <date when="1873-02-06">6ten Februar</date> erhielten wir, die der Genossenschaft 
             <lb/> durch ein Vermächtniß des am <date when="1872-01-28">28. Januar 1872</date> verstor–
@@ -112,10 +112,10 @@
             <lb/> <rs type="person" ref="#mary_aloysia">M. Aloysia</rs> u. <rs type="person" ref="#mary_caecilia">Philomene Friedle</rs>, <rs type="person" ref="#mary_caecilia">M. Caecilia</rs>. Der hoch=
             <lb/> würdigste <rs type="person" ref="#dwenger_joseph">Herr Bischof</rs> nahm selbst die Feierlichkeit vor.
             <lb/> An selbem Tage reisten <rs type="person" ref="#clarentia">Schw. Clarentia</rs>, <rs type="person" ref="#bertha">Bertha</rs>, <rs type="person" ref="#regula">Regula</rs> u. 
-            <lb/> <rs> type="person" ref="#paschalis" Paschalis</rs> nach <rs> type="place" ref="#havelock" Havelock</rs> ab. 
+            <lb/> <rs type="person" ref="#paschalis">Paschalis</rs> nach <rs> type="place" ref="#havelock" Havelock</rs> ab. 
             <lb/> Den <date when="1873-06-17">17. Juni</date> brachte die ehrw. <rs type="person" ref="#prudentia">Mutter Prudentia</rs> die beiden
             <lb/> <rs type="person" ref="#eulogia">Schw. Eulogia</rs> und <rs type="person" ref="#bella">Bella</rs> nach <rs type="place" ref="#hessen_cassel">Hessen-Cassel</rs>; Erstere als Oberin. 
-            <lb/> Vom <date when="1873-06-21">21. bis 25. Juni</date> hielt dieselbe ihre Visitation in <rs type="place" ref="#havelock">Havelock</rs>
+            <lb/> Vom <date from="1873-06-21" to="1873-06-25">21. bis 25. Juni</date> hielt dieselbe ihre Visitation in <rs type="place" ref="#havelock">Havelock</rs>
             <lb/> ab.
             <lb/> Mit dem <date when="1873-07-01">1. Juli</date> übernahmen wir die Besorgung der St.
             <lb/> <rs type="place" ref="#st_pauls_church">Paulus-Kirche</rs>.
@@ -136,7 +136,7 @@
             <lb/> Desgleichen wurde <rs type="person" ref="#henrika">Schw. Henrika</rs> den <date when="1873-09-05">5. Sept.</date> mit dem
             <lb/> Nervenfieber heimgesucht u. genas wieder bis ungefähr zum 
             <lb/> <date when="1873-10-08">8. Oktober</date>.
-            <lb/> Den <date when="1873-10-01"?1. Okt.</date> reiste die ehrw. Provinzial=Ob. <rs type="person" ref="#prudentia">Mutter Prudentia</rs>
+            <lb/> Den <date when="1873-10-01">1. Okt.</date> reiste die ehrw. Provinzial=Ob. <rs type="person" ref="#prudentia">Mutter Prudentia</rs>
             <lb/> nach <rs type="place" ref="#havelock">Havelock</rs>, wo dieselbe bis zum <date when="1873-10-04">4. desselben Monates</date> ihre 
             <lb/> Visitation abhielt.
             <lb/> Den <date when="1873-10-10">10. Okt.</date> gefiel es dem lieben Gott, die <rs type="person" ref="#blanka">Schw. Blanka</rs>,
