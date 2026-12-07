@@ -44,7 +44,7 @@
                <msIdentifier>
                   <settlement>Notre Dame, IN</settlement>
                   <repository>University of Notre Dame Archives</repository>
-                  <idno>CHJC_100-15, p. 11, Year 1922</idno>
+                  <idno>CHJC_100-15, p. 269, Year 1922</idno>
                </msIdentifier>
                <head>
                   <title type="entry">Chronicle Entry for the Year 1922</title>
@@ -100,7 +100,7 @@
             <lb/>segensreich wirkte, nahm der liebe Gott am <date when="1922-12-21"> 21 Dec.</date> zu sich, wo, wie wir 
             <lb/> hoffen, sie das hochheilige Weihnachtsfest feiern darf, zum ersten Mal im 
             <lb/> schönen Himmel.
-            <lb/>Am 28 April fand im <rs type="place" ref="@St_Joseph_Hospital">St. Joseph’s Hospital</rs> wieder Graduation Feier statt.
+            <lb/>Am 28 April fand im <rs type="place" ref="#St_Joseph_Hospital">St. Joseph’s Hospital</rs> wieder Graduation Feier statt.
             <lb/> Vier Krankenwärterinnen sind fertig und 3 Schwestern von hier und 3 Schwestern
             <lb/> von Mishawaka und noch 4 Schwestern von Illinois waren zum Nurses Examen
             <lb/> nach Indianapolis gereist, welches am 9, 10 und 11 Mai stand fand.
@@ -117,7 +117,7 @@
             
             <lb/>Am 1 Aug. begannen die hl. Exerzitien für die Schwestern,
             <lb/> welche die ewigen Gelübde ablegten. Diesmal hielt der hochwürdige 
-            <lb/> Pater Rudolph		ein Mitglied der Salvatorien Paters die Vorträge.
+            <lb/> <rs type="Place" ref = "#Pater_Rudolph">Pater Rudolph</rs>		ein Mitglied der Salvatorien Paters die Vorträge.
             <lb/>Es fiel ihm ziemlich schwer, da derselbe in der englischen Sprache noch nicht
             <lb/>sehr bewandert ist. Aber Sr. Hochwürden hat sich ehrlich geplagt und wollen
             <lb/> hoffen, daß der liebe Gott seine Bemühungen segnen wolle.
@@ -158,6 +158,46 @@
             <lb/>Retreat “St. Amalia seine Aufmerksamkeit in vollem Maße schenkte, will nämlich 
             <lb/> nach seiner Heimat, Wiedenbrück, Westfalen, in Deutschland reisen, und er 
             <lb/>will auch gerne das Passions drama, welches in diesem Jahre wieder 
+            
+            </p>
+         <pb n="275"/>
+         <p> <date when="1922">1922</date>
+            gezeigt wird, sehen. Er verließ unser und ihm so teuer gewordenes Mutter=
+            haus am 24 Mai um nach New York zu reisen. Wir hoffen, daß Sr. Hochwürden
+            die Seereise glücklich überstehen wird und das er dann auch bald wieder seine
+            frühere Gesundheit erhalten wird, denn er leidet mit sehr hohen Blutdruck.
+            In einigen Monaten so hoffen wir, wird er wieder gestärkt an Leib und Seele
+            zurück kehren, und noch viele Jahre in dem neuen Priesterhause froh und
+            glücklich leben, welches auf seiner Veranlassung gebaut wurde.
+            Denn nach dem canonischen Kirchengesetze soll der geistliche Führer nicht im
+            selben Hause mit den Schwestern wohnen. Unsere Dankgebete zur Aner=
+            kennung für alles was Sr. Hochwürden für uns getan, sollen ihn begleiten;
+            und wollen wir hoffen, daß er die lieben Angehörigen in Deutschland,
+            wohl antreffen wird, und auch unser liebes teures Mutterhaus besuchen
+            und die liebe, Ehrwürdige <rs type="person" ref="#Mutter_Firmata">Mutter Firmata</rs> zu sprechen bekommt. Gewiß wird
+            Sr. Hochwürden viel zu erzählen wissen, bei seiner Rückkehr.
+            
+            ```
+            Der hochwürdige <rs type="person" ref="Michael_Mueller">Pater Michael Mueller</rs>, welcher ein Mitglied
+            der Genossenschaft von Priestern, oder des Ordens des hl. Camillus von
+            Lellis ist, versorgt während seiner Abwesenheit die Stelle, feiert den Gottes=
+            dienst und ist auch als Beichtvater für die Schwestern bestimmt.
+            Die liebe, Ehrw. <rs type = "person" ref="#Catharina">Schwester Catharina</rs> u. <rs type="Person" ref="#Symphorosa">Schwester Symphorosa</rs> kamen am
+            27 Mai mit Sr. Hochwürden hier an.
+            
+            ```
+            Viele Leute und Priester kommen um diesen schönen Platz
+            zu sehen, und verwundern sich, wie unsere Genossenschaft zu dieser herrlichen
+            Lage gekommen sind. Dann können wir nur sagen, das war wohl nur
+            der Wille Gottes, denn zu der Zeit wo dieser Platz zu verkaufen war, dachten
+            wir gar nicht daran Land oder Eigentum zu kaufen. Wer hätte das
+            geglaubt, das unsere Provinz in America in 4 Jahre ein großes,
+            mächtiges Mutterhaus mit einer prachtvollen Kapelle besitzen würde.
+            
+            ```
+            Die Schulschwestern vom Süden, Ill. wollen so gerne im neuen Mutterhause
+            putzen helfen, somit reisten am 7 Aug. 6 Schwestern zu diesem Zwecke dorthin
+            vor ihrer Heimkehr.
             
          </p>
       </body>
