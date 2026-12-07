@@ -137,40 +137,40 @@
             <pb n="3"/>
          </p>
          <p>
-            <lb/>Am 16 Feb. kam die gute Schwester Catharina ganz unerwartet
+            <lb/>Am <date when="1918-02-16">16 Feb.</date> kam die gute Schwester <rs type="person" ref="#catharina">Catharina</rs> ganz unerwartet
             <lb/>früh morgens hier an, und zwar mit einer sehr angenehmen u. überraschenden
             <lb/>Neuigkeit. Es galt nämlich einen schönen Platz mit allem was drum und dran
             <lb/>sei, zu einem sehr gemäßigten Preise zu kaufen. Zuerst würde es ihr abgeschlagen
-            <lb/>aber ehe sie nach Chicago zurückkehrte, wurde beschlossen, daß die lieben Ehrw.
-            <lb/>Schwester Tabitha, Schwester Seraphia, Schwester Catharina u. Schw. Casilda am
-            <lb/>Montag den 18 Feb. mal dahin zu reisen, um sich zu überzeugen, wie die
+            <lb/>aber ehe sie nach <rs type="place" ref="#chicago">Chicago</rs> zurückkehrte, wurde beschlossen, daß die lieben Ehrw.
+            <lb/>Schwester <rs type="person" ref="#tabitha">Tabitha</rs>, Schwester <rs type="person" ref="#seraphia">Seraphia</rs>, Schwester <rs type="person" ref="#catharina">Catharina</rs> u. Schw. <rs type="person" ref="#casilda">Casilda</rs> am
+            <lb/>Montag den <date when="1918-02-18">18 Feb.</date> mal dahin zu reisen, um sich zu überzeugen, wie die
             <lb/>Sache sich verhalte. Dieselben waren alle erstaunt, was dieses ein günstiges
-            <lb/>Angebot sei. Beschlossen also dasselbe zu nehmen für den Preis von $33000.00
-            <lb/>Der Eigenthümer desselben Mr. Louis Glunz will auch noch manches
+            <lb/>Angebot sei. Beschlossen also dasselbe zu nehmen für den Preis von <measure type="currency" unit="USD" quantity="33000.00">$33000.00</measure>
+            <lb/>Der Eigenthümer desselben <rs type="person" ref="#glunz_louis">Mr. Louis Glunz</rs> will auch noch manches
             <lb/>vorher anfertigen lassen, wofür wir sehr froh und ihm recht dankbar sind.
-            <lb/>Es soll ungefähr 73 Acker Land, ein Haus von 43 Zimmer mit Möbeln, Geschirr
+            <lb/>Es soll ungefähr <measure unit="acre" quantity="73">73 Acker</measure> Land, ein Haus von 43 Zimmer mit Möbeln, Geschirr
             <lb/>u. fast alles was zum Hause gehört, zwei Piano's, 2 Automobiles, Pferde,
             <lb/>Kühe, ein paar hundert Hühner u. alle die Acker Geräthe u. s. w.
             <lb/>Die Hauptsache war aber die Kapelle, die auch nahe beim Hause ist.
-            <lb/>Auch ist ein großes Wasser dort 88 Acker, und gemessen wurde es, waren
-            <lb/>aber noch nicht auf den Grund gekommen, 90 Fuß tief. Es wären viele
-            <lb/>Fische drin. Bisher hat es geheißen, Lake Gilbraith Hotel, Donaldson, Ind.
-            <lb/>Jetzt heißt es, Retreat, St. Amalia zur Erinnerung an unserer seligen
-            <lb/>Ehrw. Mutter Amalia. Wenn etwas daraus werden soll, wird unsere
-            <lb/>liebe, selige Ehrw. Mutter Amalia ihre Macht zeigen.
+            <lb/>Auch ist ein großes Wasser dort <measure unit="acre" quantity="88">88 Acker</measure>, und gemessen wurde es, waren
+            <lb/>aber noch nicht auf den Grund gekommen, <measure unit="foot" quantity="90">90 Fuß</measure> tief. Es wären viele
+            <lb/>Fische drin. Bisher hat es geheißen, <rs type="place" ref="#st_amalia">Lake Gilbraith Hotel</rs>, <rs type="place" ref="#donaldson">Donaldson, Ind.</rs>
+            <lb/>Jetzt heißt es, <rs type="place" ref="#st_amalia">Retreat, St. Amalia</rs> zur Erinnerung an unserer seligen
+            <lb/>Ehrw. <rs type="person" ref="#amalia">Mutter Amalia</rs>. Wenn etwas daraus werden soll, wird unsere
+            <lb/>liebe, selige Ehrw. <rs type="person" ref="#amalia">Mutter Amalia</rs> ihre Macht zeigen.
             <lb/>Hoffentlich auch bald.
          </p>
          <p>
-            <lb/>Am 19. Juni waren der hochw. Pater Paulinus und die liebe Ehrw. Schwester
-            <lb/>Tabitha u. Schwester Peregrina dorthin gereist, während nun die Schwestern die
-            <lb/>Kapelle und den Altar herrichteten, hat der hochw. Pater Paulinus den Platz
-            <lb/>ausgesegnet und am folgenden Morgen die hl. Messe in der Kapelle gelesen.
-            <lb/>Am 26 Juni erhielten wir vom hochwürdigsten Bischof den Altarstein.
-            <lb/>Der hochwürdigste Herr ist anfangs Juli auch von Gary durch Donaldson
+            <lb/>Am <date when="1918-06-19">19. Juni</date> waren der hochw. Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs> und die liebe Ehrw. Schwester
+            <lb/><rs type="person" ref="#tabitha">Tabitha</rs> u. Schwester <rs type="person" ref="#peregrina">Peregrina</rs> dorthin gereist, während nun die Schwestern die
+            <lb/>Kapelle und den Altar herrichteten, hat der hochw. Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs> den Platz
+            <lb/>ausgesegnet und am <date when="1918-06-20">folgenden Morgen</date> die hl. Messe in der Kapelle gelesen.
+            <lb/>Am <date when="1918-06-26">26 Juni</date> erhielten wir vom hochwürdigsten Bischof den Altarstein.
+            <lb/>Der hochwürdigste Herr ist <date when="1918-07">anfangs Juli</date> auch von <rs type="place" ref="#gary">Gary</rs> durch <rs type="place" ref="#donaldson">Donaldson</rs>
             <lb/>gereist, freute sich sehr über den herrlichen Platz und äußerte sogar nach seiner
-            <lb/>Heimkehr unserer Ehrw. Provinzial=Oberin Schwester Tabitha, daß dieses ein
-            <lb/>passender u. geeigneter Platz sei um das Mutterhaus der armen Dienstmägde
-            <lb/>Jesu Christi zu verlegen. Diese Äußerung wurde mit großer Aufmerksamkeit
+            <lb/>Heimkehr unserer Ehrw. Provinzial=Oberin Schwester <rs type="person" ref="#tabitha">Tabitha</rs>, daß dieses ein
+            <lb/>passender u. geeigneter Platz sei um das Mutterhaus der <rs type="org" ref="#phjc">armen Dienstmägde
+            <lb/>Jesu Christi</rs> zu verlegen. Diese Äußerung wurde mit großer Aufmerksamkeit
             <lb/>aufgenommen und beherzigt. Der liebe Gott wolle Seinen Segen dazu geben.
             <pb n="4"/>
          </p>   
@@ -181,91 +181,91 @@
             <lb/>Schnee's.
          </p>   
          <p>
-            <lb/>Am 15 Feb. abends fingen die 10 tägigen geistlichen Übungen an, und
-            <lb/>am 26 Feb. morgens Schluß. 78 Schwestern u. 10 Postulantinnen nahmen
-            <lb/>an den letzten 5 Tagen teil. Der hochw. Pater August Seiffert C.P.P.S.
+            <lb/>Am <date when="1918-02-15">15 Feb.</date> abends fingen die 10 tägigen geistlichen Übungen an, und
+            <lb/>am <date when="1918-02-26">26 Feb.</date> morgens Schluß. 78 Schwestern u. 10 Postulantinnen nahmen
+            <lb/>an den letzten 5 Tagen teil. Der hochw. Pater <rs type="person" ref="#seiffert_august">August Seiffert</rs> <rs type="org" ref="#cpps">C.P.P.S.</rs>
             <lb/>leitete dieselben, hoffentlich mit gutem Erfolge.
-            <lb/>Von den Schwestern, welche dieselben mitmachten, legten am 26 Feb. 8 die
+            <lb/>Von den Schwestern, welche dieselben mitmachten, legten am <date when="1918-02-26">26 Feb.</date> 8 die
             <lb/>hl. Gelübde ab 16 erneuerten dieselben und 10 weihten sich durch Ablegung
             <lb/>der ewigen Gelübde auf immer dem lieben Gott. Außerdem empfingen
             <lb/>10 Postulantinnen das hl. Ordenskleid
-            <lb/>Der hochwürdigste Bischof, Hermann Joseph Alerding celebrierte und
+            <lb/>Der hochwürdigste Bischof, <rs type="person" ref="#alerding_hermann_joseph">Hermann Joseph Alerding</rs> celebrierte und
             <lb/>hielt auch die Festpredigt.
          </p>   
          <p>
             <lb/>
-            <lb/>Vom 9 April bis zum 14 wurden an der Nordseite, Chicago
-            <lb/>geistl. Übungen gehalten, geleitet von einem Redemptoristen Pater. 69 Schwestern
+            <lb/>Vom <date from="1918-04-09" to="1918-04-14">9 April bis zum 14</date> wurden an der Nordseite, <rs type="place" ref="#chicago">Chicago</rs>
+            <lb/>geistl. Übungen gehalten, geleitet von einem <rs type="org" ref="#redemptorists">Redemptoristen</rs> Pater. 69 Schwestern
             <lb/>nahmen daran teil.
          </p>   
          <p>
             <lb/>
-            <lb/>Dann wieder vom 23 bis zum 28 April woran sich 72 Schw. beteiligten.
+            <lb/>Dann wieder vom <date from="1918-04-23" to="1918-04-28">23 bis zum 28 April</date> woran sich 72 Schw. beteiligten.
             <lb/>Derselbe Pater, welcher die ersten gehalten, leitete auch die zweiten.
-            <lb/>Zu den ersten war unsere liebe, Ehrw. Schwester Tabitha, hin gereist,
-            <lb/>und zu den zweiten, die liebe, Ehrw. Schwester Bartholomaea, dieselbe nahm die
-            <lb/>liebe, Ehrw. Schwester Amanda und noch einige ältere Schwestern mit.
-            <lb/>Die gute Schwester Amanda feiert am 29 April ihren 50 Gelübdeablegungstag.
-            <lb/>Dasselbe wird aber bis auf den 1 Mai verlegt, und wird die Festlichkeit im
-            <lb/>Chicago Waisenhaus begangen, weil die liebe Ehrw. Schwester Athanasia, welche
+            <lb/>Zu den ersten war unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs>, hin gereist,
+            <lb/>und zu den zweiten, die liebe, Ehrw. Schwester <rs type="person" ref="#bartholomaea">Bartholomaea</rs>, dieselbe nahm die
+            <lb/>liebe, Ehrw. Schwester <rs type="person" ref="#amanda">Amanda</rs> und noch einige ältere Schwestern mit.
+            <lb/>Die gute Schwester <rs type="person" ref="#amanda">Amanda</rs> feiert am <date when="1918-04-29">29 April</date> ihren 50 Gelübdeablegungstag.
+            <lb/>Dasselbe wird aber bis auf den <date when="1918-05-01">1 Mai</date> verlegt, und wird die Festlichkeit im
+            <lb/><rs type="org" ref="#chicago_waisenhaus">Chicago Waisenhaus</rs> begangen, weil die liebe Ehrw. Schwester <rs type="person" ref="#athanasia">Athanasia</rs>, welche
             <lb/>daselbst stationiert ist, auch ihr goldenes Jubiläum am selben Tage feiert.
-            <lb/>Der hochw. Pater Paulinus, C.P.P.S. und unsere liebe, Ehrw. Schwester Tabitha sind am
-            <lb/>29 April hingereist um den Ehrw. Jubilarinnen ihre Wünsche persönlich zu entbieten.
+            <lb/>Der hochw. Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs>, <rs type="org" ref="#cpps">C.P.P.S.</rs> und unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs> sind am
+            <lb/><date when="1918-04-29">29 April</date> hingereist um den Ehrw. Jubilarinnen ihre Wünsche persönlich zu entbieten.
             <lb/>Auch will Sr. Hochwürden die Festpredigt halten. Bei ihrer Rückkehr erzählten sie
             <lb/>welch eine erhabene u. schöne Feier es gewesen, worüber wir uns alle sehr freuten.
             <pb n="5"/>
          </p>
          <p>
-            <lb/>Von Chicago kamen Sr. Hochwürden Rev. Paulinus Trost C.PP.S.
-            <lb/>mit der guten Schwester Amanda u. Schwester Secundilla u. einer Postulantin
-            <lb/>am 2 Mai wieder zurück, und freuten sich, daß sie wieder heim waren. 
-            <lb/>Unsere lieben Ehrw. Schwester Tabitha, Schwester Bartholomaea u. Schwester 
-            <lb/>Symphorosa nahmen einen Abstecher in Donaldson um auch den 
-            <lb/>neuen Platz, Retreat, St. Amalia zu besichtigen. Dieselben waren 
+            <lb/>Von <rs type="place" ref="#chicago">Chicago</rs> kamen Sr. Hochwürden <rs type="person" ref="#trost_paulinus">Rev. Paulinus Trost</rs> <rs type="org" ref="#cpps">C.PP.S.</rs>
+            <lb/>mit der guten Schwester <rs type="person" ref="#amanda">Amanda</rs> u. Schwester <rs type="person" ref="#secundilla">Secundilla</rs> u. einer Postulantin
+            <lb/>am <date when="1918-05-02">2 Mai</date> wieder zurück, und freuten sich, daß sie wieder heim waren. 
+            <lb/>Unsere lieben Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs>, Schwester <rs type="person" ref="#bartholomaea">Bartholomaea</rs> u. Schwester 
+            <lb/><rs type="person" ref="#symphorosa">Symphorosa</rs> nahmen einen Abstecher in <rs type="place" ref="#donaldson">Donaldson</rs> um auch den 
+            <lb/>neuen Platz, <rs type="place" ref="#st_amalia">Retreat, St. Amalia</rs> zu besichtigen. Dieselben waren 
             <lb/>sehr zufrieden und hoch erfreut über den schönen Platz. Die Schwestern 
             <lb/>freuen sich alle über die große Gunst, die uns der liebe Gott erzeigt 
             <lb/>uns einen solch schönen Platz zu verschaffen. Der liebe Gott hält sich immer 
-            <lb/>am fügen. Es scheint wirklich sonderbar, jetzt wo alles so teuer ist und 
+            <lb/><lb/>am fügen. Es scheint wirklich sonderbar, jetzt wo alles so teuer ist und 
             <lb/>gar kein Gedanke war, Land oder sonst etwas zu kaufen, so unverhofft ein 
             <lb/>solches Angebot zu erhalten, und auch noch so nahe beim Provinzial Mutterhause. 
             <lb/>Jetzt werden auch bald Schwestern dorthin stationiert werden. Da heißt es 
             <lb/>dann, noch viel Arbeit, ein Hotel in ein Kloster zu machen. 
             <lb/>Es scheint wir müssen mit Hotel's anfangen, auch unser hiesiges Kloster und 
-            <lb/>Hospital, hieß früher Rockhill Hotel. 
+            <lb/>Hospital, hieß früher <rs type="place" ref="#rockhill_hotel">Rockhill Hotel</rs>. 
          </p>
          <p>
-            <lb/>Am 14 Mai war unsere liebe, Ehrw. Schwester Tabitha mit vier Schwestern 
-            <lb/>nach dem Retreat, St. Amalia gereist um zu sehen was noch alles her zu 
-            <lb/>richten sei. Die blieben eine Nacht dort und kehrten am folgenden Abend zurück. 
+            <lb/>Am <date when="1918-05-14">14 Mai</date> war unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs> mit vier Schwestern 
+            <lb/>nach dem <rs type="place" ref="#st_amalia">Retreat, St. Amalia</rs> gereist um zu sehen was noch alles her zu 
+            <lb/>richten sei. Die blieben eine Nacht dort und kehrten am <date when="1918-05-15">folgenden Abend</date> zurück. 
             <lb/>Schwestern sagen alle, der Platz sei herrlich 
-            <lb/>Nun reiste am 28 Mai unsere liebe, Ehrw. Schwester Tabitha in Begleitung 
-            <lb/>von der l. Ehrw. Schwester Seraphia und der lieben, Ehrw. Schwester Germana, 
+            <lb/>Nun reiste am <date when="1918-05-28">28 Mai</date> unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs> in Begleitung 
+            <lb/>von der l. Ehrw. Schwester <rs type="person" ref="#seraphia">Seraphia</rs> und der lieben, Ehrw. Schwester <rs type="person" ref="#germana">Germana</rs>, 
             <lb/>letztere ist als Oberin dorthin bestimmt, nach dem schönen Platz, kamen am selben 
-            <lb/>Abend wieder zurück. Am folgenden Tage nun reiste Schw. Germana für gut hin 
-            <lb/>und nahm mit sich Schw. Monica und eine Postulantin. 
-            <lb/>Am 4ten Juli errichtete der hochw. Pater Paulinus den Kreuzweg in der 
-            <lb/>Kapelle, bei dieser Gelegenheit erhielt die Kapelle auch den Namen, St. Rosa's 
-            <lb/>Chapel zum Andenken daran, daß die ersten Schwestern am Feste der hl. Rosa 
-            <lb/>den 30 August in America ihre Wirksamkeit begannen, welches dieses Jahr 
+            <lb/>Abend wieder zurück. Am <date when="1918-05-29">folgenden Tage</date> nun reiste Schw. <rs type="person" ref="#germana">Germana</rs> für gut hin 
+            <lb/>und nahm mit sich Schw. <rs type="person" ref="#monica">Monica</rs> und eine Postulantin. 
+            <lb/>Am <date when="1918-07-04">4ten Juli</date> errichtete der hochw. Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs> den Kreuzweg in der 
+            <lb/>Kapelle, bei dieser Gelegenheit erhielt die Kapelle auch den Namen, <rs type="place" ref="#st_rosas_chapel">St. Rosa's 
+            <lb/>Chapel</rs> zum Andenken daran, daß die ersten Schwestern am <date when="1868-08-30">Feste der <rs type="person" ref="#rosa">hl. Rosa</rs> 
+            <lb/>den 30 August</date> in <rs type="place" ref="#america">America</rs> ihre Wirksamkeit begannen, welches dieses Jahr 
             <lb/>50 Jahre sein werden 
-            <lb/>Der hochwürdigste Bischof schenkte uns am 26 Juni den Altarstein für St. Amalia's
+            <lb/>Der hochwürdigste Bischof schenkte uns am <date when="1918-06-26">26 Juni</date> den Altarstein für <rs type="place" ref="#st_amalia">St. Amalia's</rs>
             <pb n="6"/>
          </p>
          <p>
-            <lb/>Neben dem St. Rochus Hospital wird ein zweistöckiges Haus gebaut,
+            <lb/>Neben dem <rs type="org" ref="#st_rochus">St. Rochus Hospital</rs> wird ein zweistöckiges Haus gebaut,
             <lb/>Esszimmer u. Schlafräume für die Arbeiter, weil dieselben ihre Ruhe bisher
             <lb/>in kleine Zimmer über dem Stall nehmen mußten. Es auch deshalb schwer war,
-            <lb/>Arbeiter dort zu behalten. Der Kosten Anschlag beläuft sich auf $ 2250.00
-            <lb/>Mr. Chas. Rodenbeck übernimmt den Bau und will ihn in kurzer Zeit
+            <lb/>Arbeiter dort zu behalten. Der Kosten Anschlag beläuft sich auf <measure type="currency" unit="USD" quantity="2250.00">$ 2250.00</measure>
+            <lb/><rs type="person" ref="#rodenbeck_charles">Mr. Chas. Rodenbeck</rs> übernimmt den Bau und will ihn in kurzer Zeit
             <lb/>fertig haben. Es werden auch noch sonst Reparaturen daselbst gemacht, neue
             <lb/>Heitzung für das alte und neue Gebäude, elektrisches Licht, Bäume wurden
-            <lb/>geputzt und mit extra Flüssigkeit besprengt. Diese Unkosten werden wohl $1000.00
+            <lb/>geputzt und mit extra Flüssigkeit besprengt. Diese Unkosten werden wohl <measure type="currency" unit="USD" quantity="1000.00">$1000.00</measure>
             <lb/>kosten. Hoffentlich wird dann alles in guter Ordnung sein, und den Schwestern
             <lb/>dortselbst einige Erleichterung gemacht sein.
          </p>
          <p>
             <lb/>
-            <lb/>Dieses Jahr haben wir am ersten und dritten Tage der Bittwoche
+            <lb/>Dieses Jahr haben wir am ersten und dritten Tage der <date>Bittwoche</date>
             <lb/>die Allerheiligen Litanei in Prozession durch unsern Hof gesungen, am
             <lb/>zweiten regnete es. Dieses sah eine methodistische Patientin und sagte
             <lb/>zu einer Krankenwärterin, das wäre doch schade, daß wir so weit von
@@ -276,9 +276,9 @@
          </p>
          <p>
             <lb/>
-            <lb/>Am 2 Juni wurde dieses Jahr Fronleichnam gefeiert,
+            <lb/>Am <date when="1918-06-02">2 Juni</date> wurde dieses Jahr <date when="1918-06-02">Fronleichnam</date> gefeiert,
             <lb/>anstatt auf Donnerstag, am Sonntag. Samstag Nachmittag wurden Baumzweige
-            <lb/>von St. Rochus im Automobile hierhin gebracht. Da wurde unser Hof decoriert
+            <lb/>von <rs type="org" ref="#st_rochus">St. Rochus</rs> im Automobile hierhin gebracht. Da wurde unser Hof decoriert
             <lb/>wie er noch geziert war. Es galt nämlich für (die) Fronleichnams Prozession.
             <lb/>Ein Altar wurde aufgestellt und schön geziert, und es wurden Pflanzen und
             <lb/>Blumen herbei gebracht von allen Theilen des Hauses. Sonntag Morgen kamen
@@ -290,13 +290,13 @@
             <pb n="7"/>
          </p>
          <p>
-            <lb/>Die ehrwürdige Schwester Tabitha hatte vor zu den Exercitien
-            <lb/>nach Germantown zu reisen und dann einige Filiale zu besuchen.
+            <lb/>Die ehrwürdige Schwester <rs type="person" ref="#tabitha">Tabitha</rs> hatte vor zu den Exercitien
+            <lb/>nach <rs type="place" ref="#germantown">Germantown</rs> zu reisen und dann einige Filiale zu besuchen.
             <lb/>Weil aber das Reisen dieses Jahr gefährlich scheint, für solche Personen,
-            <lb/>welche von Deutschland hier sind, wurde ihr geraten nicht zu gehen. Das
+            <lb/>welche von <rs type="place" ref="#deutschland">Deutschland</rs> hier sind, wurde ihr geraten nicht zu gehen. Das
             <lb/>deutsche Frauengeschlecht muß sich ja als amerikanische Bürgerinnen
-            <lb/>registrieren lassen, somit blieben auch die Schwestern, die von Deutschland
-            <lb/>sind, nicht verschont. Am 24 Juni kamen zwei Officiere nahmen die
+            <lb/>registrieren lassen, somit blieben auch die Schwestern, die von <rs type="place" ref="#deutschland">Deutschland</rs>
+            <lb/>sind, nicht verschont. Am <date when="1918-06-24">24 Juni</date> kamen zwei Officiere nahmen die
             <lb/>Finger=Abdrücke und auch die Photographi, worauf die Schwestern ihre
             <lb/>Namen bezeichnen mußten. Jede Schwester hatte drei Papiere zu unterschreiben
             <lb/>und auch so oft die Finger=Abdrücke.
@@ -307,94 +307,94 @@
          </p>
          <p>
             <lb/>
-            <lb/>Schwester Nolaska welche am 26 Februar die hl. Gelübde
+            <lb/>Schwester <rs type="person" ref="#nolaska">Nolaska</rs> welche am <date when="1918-02-26">26 Februar</date> die hl. Gelübde
             <lb/>ablegte, schien nach derselben so sonderbar in ihrem Benehmen. Weil ein
-            <lb/>Wechsel für gut gehalten, wurde sie nach St. Rochus geschickt, um da so
+            <lb/>Wechsel für gut gehalten, wurde sie nach <rs type="org" ref="#st_rochus">St. Rochus</rs> geschickt, um da so
             <lb/>viel wie möglich beschäftigt gehalten. Nun war sie eines morgens ver=
             <lb/>schwunden, gleich nach dem Frühstück. Die Schwestern suchten sie sobald sie
             <lb/>dieselbe vermißten, auch die Arbeitsleute und Nachbarn halfen suchen.
             <lb/>Als es aber dunkel wurde und noch keine Spur von ihr vorhanden, riefen wir
             <lb/>die Polizei zur Hilfe. Das war ein angstvoller Tag. Erst nach dem Abendgebet
-            <lb/>kam einer der Arbeiter mit ihr an, hätte sie auf den Lindenwood Kirchhof
+            <lb/>kam einer der Arbeiter mit ihr an, hätte sie auf den <rs type="place" ref="#lindenwood">Lindenwood Kirchhof</rs>
             <lb/>sitzen gefunden. Sie verlangte gleich was zu essen, worauf sie dann zur
             <lb/>Ruhe ging. Am folgenden Tage wurde sie hierhin geholt, und weil ihr Zustand
             <lb/>sich nicht besserte, wurde uns vom Arzte geraten, sie nach einer Anstalt zu
-            <lb/>bringen. Am 15 Juni brachte die gute Schwester Theonilla sie nach, St. Joseph’s Retreat
-            <lb/>Dearborn Michigan. Wir hoffen, daß sie dort bald besser wird.
+            <lb/>bringen. Am <date when="1918-06-15">15 Juni</date> brachte die gute Schwester <rs type="person" ref="#theonilla">Theonilla</rs> sie nach, <rs type="org" ref="#st_josephs_retreat">St. Joseph’s Retreat</rs>
+            <lb/><rs type="place" ref="#dearborn">Dearborn</rs> <rs type="place" ref="#michigan">Michigan</rs>. Wir hoffen, daß sie dort bald besser wird.
          </p>
          <p>
-            <lb/>Am 16 Feb. 1920 konnte sie wieder zu unseren Schwestern kommen, 
+            <lb/>Am <date when="1920-02-16">16 Feb. 1920</date> konnte sie wieder zu unseren Schwestern kommen, 
             <pb n="8"/>
          </p>
          <p>
-            <lb/>Da der Aufenthalt der lieben, Ehrw. Schw. Gonzaga in Washington
-            <lb/>nicht mehr günstig war, weil sie ja auch von Deutschland ist, so sah sie sich 
-            <lb/>um, in der Nähe von Washington ein Zimmer zu mieten, wo sie ihre Studien 
-            <lb/>weiter fortsetzen könnte. Unsere liebe, Ehrwürdige Schwester Tabitha und auch 
+            <lb/>Da der Aufenthalt der lieben, Ehrw. Schw. <rs type="person" ref="#gonzaga">Gonzaga</rs> in <rs type="place" ref="#washington">Washington</rs>
+            <lb/>nicht mehr günstig war, weil sie ja auch von <rs type="place" ref="#deutschland">Deutschland</rs> ist, so sah sie sich 
+            <lb/>um, in der Nähe von <rs type="place" ref="#washington">Washington</rs> ein Zimmer zu mieten, wo sie ihre Studien 
+            <lb/>weiter fortsetzen könnte. Unsere liebe, Ehrwürdige Schwester <rs type="person" ref="#tabitha">Tabitha</rs> und auch 
             <lb/>die Schwestern waren froh, daß sie bei so liebe Schwestern sein konnte. 
-            <lb/>Sie kam demnach nach Convent of Perpetual Adoration, West Falls Church, Virginia. 
+            <lb/>Sie kam demnach nach <rs type="org" ref="#perpetual_adoration">Convent of Perpetual Adoration</rs>, <rs type="place" ref="#west_falls_church">West Falls Church</rs>, <rs type="place" ref="#virginia">Virginia</rs>. 
             <lb/>Die guten Schwestern sind ihr recht gut und die Professoren von der Universität 
             <lb/>auch. Sie freut sich, weil es dort so still ist und sie ungestört studieren kann. 
-            <lb/>Die lieben Schwestern Symphoria und Johannetta freuten sich, daß sie heim 
+            <lb/>Die lieben Schwestern <rs type="person" ref="#symphoria">Symphoria</rs> und <rs type="person" ref="#johannetta">Johannetta</rs> freuten sich, daß sie heim 
             <lb/>kommen durften.
          </p>
          <p>
             <lb/>
             <lb/>
             <lb/>
-            <lb/>Mr. Lawrence Bauer unser Notar bemerkte, daß Mr. Louis Glunz
-            <lb/>eine Hypotheke, (Mortgage) auf dem Retreat “St. Amalia” hatte, und verlangte 
+            <lb/><rs type="person" ref="#bauer_lawrence">Mr. Lawrence Bauer</rs> unser Notar bemerkte, daß <rs type="person" ref="#glunz_louis">Mr. Louis Glunz</rs>
+            <lb/>eine Hypotheke, (<foreign xml:lang="en">Mortgage</foreign>) auf dem <rs type="place" ref="#st_amalia">Retreat “St. Amalia”</rs> hatte, und verlangte 
             <lb/>deshalb, daß alles erst in's Reine gebracht würde ehe die volle Summe 
-            <lb/>bezahlt würde. $18000.00 sind schon abgetragen, das übrige wird in kurzer Zeit 
-            <lb/>besorgt. Am 26 Juni erhielten wir die Mortgage Release, somit kann jetzt 
-            <lb/>alles abgefertigt werden. Bis zum 21 Sept. war Retreat “St. Amalia” bezahlt.
+            <lb/>bezahlt würde. <measure type="currency" unit="USD" quantity="18000.00">$18000.00</measure> sind schon abgetragen, das übrige wird in kurzer Zeit 
+            <lb/>besorgt. Am <date when="1918-06-26">26 Juni</date> erhielten wir die <foreign xml:lang="en">Mortgage Release</foreign>, somit kann jetzt 
+            <lb/>alles abgefertigt werden. Bis zum <date when="1918-09-21">21 Sept.</date> war <rs type="place" ref="#st_amalia">Retreat “St. Amalia”</rs> bezahlt.
          </p>
          <p>
             <lb/>
             <lb/>
             <lb/>
             <lb/>
-            <lb/>Vom 15 bis zum 20 Juli wurden in Retreat “St. Amalia”, zum ersten
+            <lb/>Vom <date from="1918-07-15" to="1918-07-20">15 bis zum 20 Juli</date> wurden in <rs type="place" ref="#st_amalia">Retreat “St. Amalia”</rs>, zum ersten
             <lb/>Male geistliche Übungen gehalten, für die ältesten Schulschwestern, damit dieselben, 
             <lb/>welche so viele Jahre für die Genossenschaft gearbeitet, auch einmal Gelegenheit 
-            <lb/>hätten, sich an Leib und Seele gut zu erholen. Der hochwürdige Paulinus Trost 
-            <lb/>unser Spiritual hielt die ersten Exercitien dort, nach denselben hatten die Schwestern 
+            <lb/>hätten, sich an Leib und Seele gut zu erholen. Der hochwürdige <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs> 
+            <lb/>unser <foreign xml:lang="en">Spiritual</foreign> hielt die ersten Exercitien dort, nach denselben hatten die Schwestern 
             <lb/>noch einige Tage Institute. Sie haben sich auch gut erholt, einige Schwestern 
             <lb/>machten die Bemerkung, daß sie zehn Jahre jünger fühlten. 
             <lb/>31 Schwestern machten hier die hl. Exercitien.
             <pb n="9"/>
          </p>
          <p>
-            <lb/>Die Corporations Mitglieder versammelten sich am 12 Juli und 
+            <lb/>Die Corporations Mitglieder versammelten sich am <date when="1918-07-12">12 Juli</date> und 
             <lb/>zwar wegen einer besonderen Angelegenheit. Um Schwierigkeiten zu 
-            <lb/>vermeiden fand die liebe. Ehrw. Schwester Tabitha am besten, das Amt als
-            <lb/>Presidentin an die liebe. Ehrw. Schwester Catharina abzutreten, weil letztere Amerikanerin ist und an der Stelle von der Vice Presidentin Schw. Bartholomaea 
-            <lb/>wurde Schw. Lydia, die Stelle der Secretärin Schw. Seraphia nahm Schw. Symphorosa ein. Schw. Matrona wurde als fünftes Mitglied ernannt. 
-            <lb/>Die liebe. Ehrwürdige Schwester Tabitha bleibt Provinzial Oberin und 
-            <lb/>die liebe. Ehrw. Schw. Seraphia Vorsteherin der Schulen
+            <lb/>vermeiden fand die liebe. Ehrw. Schwester <rs type="person" ref="#tabitha">Tabitha</rs> am besten, das Amt als
+            <lb/>Presidentin an die liebe. Ehrw. Schwester <rs type="person" ref="#catharina">Catharina</rs> abzutreten, weil letztere Amerikanerin ist und an der Stelle von der Vice Presidentin Schw. <rs type="person" ref="#bartholomaea">Bartholomaea</rs> 
+            <lb/>wurde Schw. <rs type="person" ref="#lydia">Lydia</rs>, die Stelle der Secretärin Schw. <rs type="person" ref="#seraphia">Seraphia</rs> nahm Schw. <rs type="person" ref="#symphorosa">Symphorosa</rs> ein. Schw. <rs type="person" ref="#matrona">Matrona</rs> wurde als fünftes Mitglied ernannt. 
+            <lb/>Die liebe. Ehrwürdige Schwester <rs type="person" ref="#tabitha">Tabitha</rs> bleibt Provinzial Oberin und 
+            <lb/>die liebe. Ehrw. Schw. <rs type="person" ref="#seraphia">Seraphia</rs> Vorsteherin der Schulen
          </p>
          <p>
             <lb/>
             <lb/>
             <lb/>
-            <lb/>Am 7 August nahm Doctor Maurice Rosenthal, welcher 25 Jahre 
+            <lb/>Am <date when="1918-08-07">7 August</date> nahm Doctor <rs type="person" ref="#rosenthal_maurice">Maurice Rosenthal</rs>, welcher 25 Jahre 
             <lb/>unserm Hospital als Hausarzt diente, Abschied, um sich für den Kriegs-
             <lb/>dienst auszubilden. Es that uns sehr leid, besonders um diese Zeit, weil 
-            <lb/>wir hier im Hospital eine Training Schule anfangen wollen. Wir 
+            <lb/>wir hier im Hospital eine <foreign xml:lang="en">Training</foreign> Schule anfangen wollen. Wir 
             <lb/>haben uns lange geweigert, doch zuletzt mußte nachgegeben werden. 
-            <lb/>Am 10 September kam die Superintendant, Miss. Rosanna Mc Donnell 
-            <lb/>und am 18 Sept. wurden die ersten Schülerinnen aufgenommen, bis zum 
-            <lb/>18 October hatten wir zwölf. Nun herrscht schon einige Wochen eine schlimme Krankheit in America, welche Spanische Influenza oder auch kurz "Flu" 
+            <lb/>Am <date when="1918-09-10">10 September</date> kam die Superintendant, <rs type="person" ref="#mcdonnell_rosanna">Miss. Rosanna Mc Donnell</rs> 
+            <lb/>und am <date when="1918-09-18">18 Sept.</date> wurden die ersten Schülerinnen aufgenommen, bis zum 
+            <lb/><date when="1918-10-18">18 October</date> hatten wir zwölf. Nun herrscht schon einige Wochen eine schlimme Krankheit in <rs type="place" ref="#america">America</rs>, welche Spanische Influenza oder auch kurz <foreign xml:lang="en">"Flu"</foreign> 
             <lb/>genannt wird, viele sterben daran. Es wurden fast alle Krankenwärterinnen, 
-            <lb/>die nur zu haben sind, für die Soldaten Camps geholt, wo Tausende krank 
-            <lb/>darnieder liegen. 4 von unsern Schwestern reisten anfangs Oct. auch nach 
-            <lb/>Gary, zur Aushilfe, wegen der Influenza Epidemic. Es nahm nicht lange 
-            <lb/>so wurden auch wir von der "Flu" heimgesucht. Unsere liebe. Ehrw. Schwester 
-            <lb/>Tabitha legte sich am 1 Nov. ihr folgten bald mehrere Schwestern, bis zum 
-            <lb/>8 Nov. lagen schon 30 Schwestern, wovon mehrere schlimm krank waren. 
+            <lb/>die nur zu haben sind, für die Soldaten <foreign xml:lang="en">Camps</foreign> geholt, wo Tausende krank 
+            <lb/>darnieder liegen. 4 von unsern Schwestern reisten <date when="1918-10">anfangs Oct.</date> auch nach 
+            <lb/><rs type="place" ref="#gary">Gary</rs>, zur Aushilfe, wegen der <foreign xml:lang="en">Influenza Epidemic</foreign>. Es nahm nicht lange 
+            <lb/>so wurden auch wir von der <foreign xml:lang="en">"Flu"</foreign> heimgesucht. Unsere liebe. Ehrw. Schwester 
+            <lb/><rs type="person" ref="#tabitha">Tabitha</rs> legte sich am <date when="1918-11-01">1 Nov.</date> ihr folgten bald mehrere Schwestern, bis zum 
+            <lb/><date when="1918-11-08">8 Nov.</date> lagen schon 30 Schwestern, wovon mehrere schlimm krank waren. 
             <lb/>9 Schwestern wurden mit den hl. Sterbesakramente versehen. 4 Schw. starben 
-            <lb/>Schw. M. Verona, Schw. Antonelta, Schw. Viola u. Schw. Esther die 3 letztern waren Novizinnen. Es war ein harter Schlag, doch der Mensch denkt u. der liebe Gott lenkt. Auch Mr. Anton Naumann unser guter treuer Schuhflicker, seit 18 Jahren starb 
-            <lb/>am 15 Nov. Er hatte schlimes Krebs leiden am ganzen Körper.
+            <lb/>Schw. <rs type="person" ref="#verona">M. Verona</rs>, Schw. <rs type="person" ref="#antonelta">Antonelta</rs>, Schw. <rs type="person" ref="#viola">Viola</rs> u. Schw. <rs type="person" ref="#esther">Esther</rs> die 3 letztern waren Novizinnen. Es war ein harter Schlag, doch der Mensch denkt u. der liebe Gott lenkt. Auch <rs type="person" ref="#naumann_anton">Mr. Anton Naumann</rs> unser guter treuer Schuhflicker, seit 18 Jahren starb 
+            <lb/>am <date when="1918-11-15">15 Nov.</date> Er hatte schlimes Krebs leiden am ganzen Körper.
             <pb n="10"/>
          </p>
       </body>
