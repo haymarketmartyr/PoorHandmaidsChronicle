@@ -66,10 +66,10 @@
    <text>
       <body>
          <pb n="25" />   
-         <p><date when="1873">1873</date>/date></p>      
+         <p><date when="1873">1873</date></p>      
          <lb/>
-         <p><pb n="1"/><date when="1873-01-13">
-            <lb/> Den 13. Januar</date> reiste <rs> type="person" ref="#prudentia" Mutter Prudentia</rs> nach <rs> type="place" ref="#havelock" Havelock</rs>, 
+         <p>
+            <lb/> <date when="1873-01-13">Den 13. Januar</date> reiste <rs type="person" ref="#prudentia">Mutter Prudentia</rs> nach <rs> type="place" ref="#havelock" Havelock</rs>, 
             <lb/> wo dieselbe bis zum <date when="1873-01-18">....</date>18. desselben Monates ihre Visitation 
             <lb/> abhielt.
             <lb/> Am <date> when="1873-02-06" 6ten Februar</date> erhielten wir, die der Genossenschaft 
