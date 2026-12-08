@@ -9,13 +9,13 @@
             <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
             <respStmt>
                <resp>Transcribed by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>               
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>               
             </respStmt>
             <respStmt>
                <resp>Translated by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
             <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
             <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
@@ -24,8 +24,8 @@
             <edition>Digital Edition according to TEI</edition>
             <respStmt>
                <resp>TEI coding by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
          </editionStmt>
          <publicationStmt>
@@ -44,7 +44,7 @@
                <msIdentifier>
                   <settlement>Notre Dame, IN</settlement>
                   <repository>University of Notre Dame Archives</repository>
-                  <idno>CHJC_100-14, p. 1, Year 1869</idno>
+                  <idno type="shelfmark">CHJC_100-14, p. 1, Year 1869</idno>
                </msIdentifier>
                <head>
                   <title type="entry">Chronicle Entry for the Year 1869</title>
@@ -53,7 +53,7 @@
                   <textLang mainLang="de">German</textLang>
                </msContents>
                <physDesc>
-                  <objectDesc form="chronicle_entry">
+                  <objectDesc form="codex">
                      <supportDesc material="paper">
                         <extent>5 pages</extent>
                      </supportDesc>
@@ -63,7 +63,10 @@
          </sourceDesc>
       </fileDesc>
 	  <profileDesc>
-		  <abstract>
+		<langUsage>
+              <language ident="de" xml:lang="de"></language>
+            </langUsage>  
+      <abstract>
 					<p>Eight sisters travel from Germany and settle in Indiana.</p>
 		  </abstract>
 	  </profileDesc>
@@ -79,8 +82,8 @@
             <lb/>Amerika, <hi rendition="cursive">Staat Indiana</hi> hat Herr Pfarrer <rs type="person" ref="#koenig" rendition="cursive">Koenig</rs> von
             <lb/>da seit dem Jahre <date when="1866">1866</date> durch seinen Freund Herrn <hi rendition="cursive">Vicar</hi>
             <lb/><rs type="person" ref="#spaller" rendition="cursive">Spaller</rs> in <rs type="place" ref="#gelsenkirchen">Gelsenkirchen</rs> wegen Einführung von Schwes=
-            <lb/>tern aus der <rs type="org" ref="#adjc">Congregation d. a. d. I. Christi</rs> Unterhand=
-            <lb/>lungen mit dem Mutterhause geflogen, welche die
+            <lb break="no"/>tern aus der <rs type="org" ref="#adjc">Congregation d. a. d. I. Christi</rs> Unterhand=
+            <lb break="no"/>lungen mit dem Mutterhause geflogen, welche die
             <lb/>Entschließung der <rs type="org" ref="#adjc">Congregation</rs>, Schwestern nach Amerika
             <lb/>zu entsenden, zum Resultate gehabt haben. Nachdem nun
             <lb/>das Formelle dieser Angelegenheit geordnet und ein
@@ -92,7 +95,7 @@
             <lb/>als Provinzialoberin, Schw. Eudoxia als Stellverterin,
             <lb/>Schw. Hyacinthe als Novizenmeisterin, Schw. Facunda
             <lb/>als Schaffnerin und Schw. Matrona als vierte Assis=
-            <lb/>tentin, Schw. Bella, Schw. Henrika und Schw. Corona
+            <lb break="no"/>tentin, Schw. Bella, Schw. Henrika und Schw. Corona
             <lb/>als Krankenschwestern nach Hâvre und schifften sich
             <lb/>an dem bezeichneten Tage in dieser Seestadt ein.<note place="margin" type="gloss">In the left margin, added by a later hand: "N.B. das Schiff welches unsere ersten 8 Schwestern 1868 nach <hi rendition="cursive">Amerika</hi> brachte, hieß <hi rendition="cursive">"Pereyre"</hi> und fuhr von <hi rendition="cursive">Le Havre</hi> ab. <hi rendition="cursive">Obiges erhalten vom Dernbacher Mutterhause.</hi> Vom Zollhaus wurde das Schiff <hi rendition="cursive">"Pereire"</hi> genannt und sei am <date when="1868-08-25">25 <hi rendition="cursive">August</hi> 1868</date> in <hi rendition="cursive">New York</hi> gelandet.</note>
 			<lb/>In Begleitung der hl. Familie Jesus, Maria, und Joseph
@@ -109,32 +112,32 @@
             <lb/>am 29ten den Hochwürdigsten <rs type="person" ref="#luers_john_henry">Herrn Bischof</rs>, Hochwelcher
             <lb/>uns mit der Liebe eines Oberhirten empfing und
             <lb/>uns erklärte, daß wir in seiner Diözese ganz nach uns=
-            <lb/>rer hl. Regel leben und wirken könnten.
+            <lb break="no"/>rer hl. Regel leben und wirken könnten.
             <lb/>Am 30ten wurden wir durch Herrn Pfarrer <rs type="person" ref="#koenig">Koenig</rs> dessen
             <lb/>Pfarrei und noch am selben Tage jener des Herrn Pfarrers
             <lb/>Woeste zu Hessen=Kassel und zwar durch Priester Heidmann
             <lb/>vorgestellt. - Sämmtliche Schwestern bezogen nun ein
             <lb/>schon früher durch die Franziskanerinnen bewohntes Haus
             <lb/>in Hessenkassel, übernahmen den 10. September die ge=
-            <lb/>mischte Elementarschule, die Pflege der in der Nähe wohnen=
-            <lb/>den Kranken, die Besorgung der Kirchenwasche und 
+            <lb break="no"/>mischte Elementarschule, die Pflege der in der Nähe wohnen=
+            <lb break="no"/>den Kranken, die Besorgung der Kirchenwasche und 
             <lb/>das Reinigen und Zieren der Kirche und Allerheiligen
             <lb/>auch das Spielen des Melodiums.
             <lb/>Doch sollte sich unsere Berufsthätigkeit bald weiter aus=
-            <lb/>dehnen. Schon im Monat Oktober wurden durch
+            <lb break="no"/>dehnen. Schon im Monat Oktober wurden durch
             <lb/>Herrn Generalvikar Fischer von Chicago 3 Schwestern
             <lb/>ins deutsche Waisenhaus zu Havelock verlangt, die in
             <lb/>Begleitung von Schwester Rosa den 9ten November
             <lb/>dahin abreisten und zwar Schw. Hyacinthe als Oberin,
             <lb/>Schw. Bella als Stellvertreterin und Schw. Corona.
             <lb/>Hier liegt es den Schwestern besonders ob die Waisen=
-            <lb/>kinder zu unterrichten, zu erziehen und sie zu allen
+            <lb break="no"/>kinder zu unterrichten, zu erziehen und sie zu allen
             <lb/>häuslichen und weiblichen Arbeiten anzuleiten. -
             <pb n="3"/>
             <lb/>Nach den Absichten Gottes sollte aber die Genossenschaft der 
             <lb/><rs type="org" ref="adjc">a. d. J. Chr.</rs> sich mehr und mehr ausbreiten, weil aber die 
             <lb/>Anzahl der Schwestern noch zu gering war, wurden als= 
-            <lb/>bald Postulantinnen aufgenommen, damit die nöthigen 
+            <lb break="no"/>bald Postulantinnen aufgenommen, damit die nöthigen 
             <lb/>Kräfte hier herangezogen und für den Beruf ausgebildet 
             <lb/>würden. Die erste Aspirantin, eine Irländerin, trat 
             <lb/>schon im November ein, verließ aber den folgenden 
@@ -142,13 +145,13 @@
             <lb/>an Beruf und Festigkeit. – Im Monat Januar 1869 
             <lb/>kaufte der Hochwürdigste Herr Bischof in Fort-Wayne 
             <lb/>ein großes Haus unter dem Namen St. Josephs= 
-            <lb/>hospital, weil gewöhnliche Kranken darin aufge= 
-            <lb/>nommen und verpflegt werden sollen; dessen 
+            <lb break="no"/>hospital, weil gewöhnliche Kranken darin aufge= 
+            <lb break="no"/>nommen und verpflegt werden sollen; dessen 
             <lb/>Hauptzweck aber ist: ein Provinzialmutterhaus in 
             <lb/>dieser Stadt zu errichten, damit für Amerika, 
             <lb/>wie überhaupt für die Genossenschaft Postulan= 
-            <lb/>tinnen u. Novizinnen herangezogen und ausge= 
-            <lb/>bildet würden. – Den 22ten April reiste 
+            <lb break="no"/>tinnen u. Novizinnen herangezogen und ausge= 
+            <lb break="no"/>bildet würden. – Den 22ten April reiste 
             <lb/>Mutter Rosa zur Visitation nach Havelock; sie fand 
             <lb/>die Schwestern wohl, nur mit Arbeit überladen, 
             <lb/>weil eine Lehrkraft fehlte. – Von da zurückgekehrt 
@@ -157,26 +160,26 @@
             <lb/>Mai das St. Josephshospital zu Fort-Wayne. 
             <lb/>Herr Pfarrer Koenig führte uns in das neue Haus 
             <lb/>in welches uns schon in den ersten Tagen ein Wund= 
-            <lb/>kranker, Louis Hittel, gebracht wurde, der aber 
+            <lb break="no"/>kranker, Louis Hittel, gebracht wurde, der aber 
             <lb/>nach 11 Tagen schon starb. 
             <lb/>[von 7 Gliedern] Es bildete sich ein Comite, das für die Bedürfnisse des
             <lb/>Hospitals zu sorgen hat – wovon Herr Generalvikar
             <lb/>Benoit Präsident und Herr König Vicepräsident ist. 
-            <lb/>Das Haus wurde zu 20,000 Thaler gekauft, welche nach und 
+            <lb/>Das Haus wurde zu <measure quantity="20000" unit="thaler" commodity="currency">20,000 Thaler</measure> gekauft, welche nach und 
             <lb/>nach durch Antheile (Shares), die die Gemeinde-Ange= 
-            <lb/>hörigen darannehmen, abgetragen werden sollen. 
+            <lb break="no"/>hörigen darannehmen, abgetragen werden sollen. 
             <lb/>Die Kranken, welche im Hospitale verpflegt zu werden 
             <lb/>wünschen, haben sich bei der Oberin zu melden, die sie 
             <lb/>dann, wenn sie sie aufnehmen kann, ans Comite ver= 
-            <lb/>weist. Wöchentlich haben diese 6 Thlr. zu bezahlen für Kost 
+            <lb break="no"/>weist. Wöchentlich haben diese 6 Thlr. zu bezahlen für Kost 
             <lb/>u. Logie; Arme thun was sie können. Jede Kranke 
             <lb/>stellt sich selbst den Arzt. – Bald meldeten sich Kranke 
             <lb/>und zwar mehr, als wegen Armuth des Hauses aufge= 
-            <lb/>nommen werden konnten. – Father Bischof besuchte uns 
+            <lb break="no"/>nommen werden konnten. – Father Bischof besuchte uns 
             <lb/>am 8ten Juni mit seinem hohen Besuche; versprach 
             <lb/>uns das Allerheiligste, sowie auch daß er selbst uns 
             <lb/>öfter hl. Messe lesen wolle. Father Koenig wurde vor= 
-            <lb/>erst als gewöhnlicher Beichtvater bestellt – während der 
+            <lb break="no"/>erst als gewöhnlicher Beichtvater bestellt – während der 
             <lb/>Hochwürdigste Herr Bischof unser Extra-ordinarius sein wird, – 
             <lb/>in einigen Monaten aber soll Father Bramer der 
             <lb/>gewöhnliche u. Father Koenig der außergewöhnliche 
@@ -189,7 +192,7 @@
             <pb n="4"/>
             <lb/>englischen Sprache noch mehr auszubilden. – 
             <lb/>Den 3ten August beehrte uns Father Bishof mit sei= 
-            <lb/>nem Besuche. – Kath. Beker von hier trat als erste 
+            <lb break="no"/>nem Besuche. – Kath. Beker von hier trat als erste 
             <lb/>Postulantin den 14 August ein u. den 25/9 dann die zweite.
             <lb/>Bald sollte uns auch die Gnade werden, das Allerheiligste 
             <lb/>ins Haus zu bekommen; – den 9ten September hatten 
@@ -200,11 +203,11 @@
             <lb/>Schwester Rosa reiste den 2ten November zur Visitation 
             <lb/>nach Havelock; sie fand die Schwestern wohl u. bemüht 
             <lb/>nach der hl. Regel zu leben u. die Waisenkinder christ= 
-            <lb/>lich zu erziehen. 
+            <lb break="no"/>lich zu erziehen. 
             <lb/>Im Jahre 1869 wurden 20 Kranken im St. Josephshospitale 
             <lb/>und 6 in der Stadt gepflegt und 61 Nachtwachen geleistet. 
             <lb/>Durch die Erkränkung der Frl. Clementine Koenig über= 
-            <lb/>nahm mit Allerheiligen Schw. Athanasia deren große 
+            <lb break="no"/>nahm mit Allerheiligen Schw. Athanasia deren große 
             <lb/>Mädchenschule und Schw. Clarentia die kleine gemischte, 
             <lb/>uns definitiv übertragene Schule.
          </p>
