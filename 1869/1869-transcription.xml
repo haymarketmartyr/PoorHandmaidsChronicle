@@ -285,7 +285,7 @@
             <lb/>und dem Mutterhause zu <rs type="place" ref="#dernbach">Dernbach</rs> abgeschlossen war,
             <lb/>wurde der Tag der Abreise von 8 Schwestern auf den
             <lb/><date when="1868-08-13">13ten August</date> festgesetzt. Unter Begleitung der ehrw.
-            <lb/>Mutter und Schwester <rs type="person" ref="#edmina">Edmina</rs> reisten Schwester <rs type="person" ref="#rosa" rendition="#cursive">Rosa</rs>
+            <lb/>Mutter und Schwester <rs type="person" ref="#edmina">Edmina</rs> reisten Schwester <rs type="person" ref="#blum_rosa" rendition="#cursive">Rosa</rs>
             <lb/>als Provinzialoberin, Schw. <rs type="person" ref="#eudoxia">Eudoxia</rs> als <sic>Stellverterin</sic>,
             <lb/>Schw. <rs type="person" ref="#hyazintha">Hyacinthe</rs> als Novizenmeisterin, Schw. <rs type="person" ref="#facunda" rendition="#cursive">Facunda</rs>
             <lb/>als Schaffnerin und Schw. <rs type="person" ref="#matrona">Matrona</rs> als vierte Assis=
@@ -357,7 +357,7 @@
             <lb break="no"/>kranker, <rs type="person" ref="#hittel_louis" rendition="#cursive">Louis Hittel</rs>, gebracht wurde, der aber
             <pb n="4"/>
             <lb/>nach 11 Tagen schon starb.
-            <lb/>Es bildete sich ein <rs type="org" ref="#hospital_committee">Comite</rs> <add place="margin">[von 7 Gliedern]</add>, das für die Bedürfnisse des
+            <lb/>Es bildete sich ein <rs type="org" ref="#hospital_committee">Comite</rs> <add place="margin">von 7 Gliedern</add>, das für die Bedürfnisse des
             <lb/>Hospitals zu sorgen hat – wovon Herr Generalvikar
             <lb/><rs type="person" ref="#benoit" rendition="#cursive">Benoit</rs> Präsident und Herr <rs type="person" ref="#koenig_henry">König</rs> Vicepräsident ist.
             <lb/>Das Haus wurde zu <measure quantity="20000" unit="thaler" commodity="currency">20,000 Thaler</measure> gekauft, welche nach und
@@ -380,7 +380,7 @@
             <lb/>gewöhnliche u. <hi rendition="#cursive">Father <rs type="person" ref="#koenig_henry">Koenig</rs></hi> der außergewöhnliche
             <lb/>Beichtvater sein. –
             <lb/>Den <date when="1869-07-28">28ten Juli 1869</date> kamen folgende 7 Schwestern
-            <lb/>aus Deutschland zu uns: <del type="overstrike">und zwar</del> Schw. <rs type="person" ref="#lucia" rendition="#cursive">Lucia</rs>, Schw.
+            <lb/>aus Deutschland zu uns: <del rend="overstrike">und zwar</del> Schw. <rs type="person" ref="#lucia" rendition="#cursive">Lucia</rs>, Schw.
             <lb/><rs type="person" ref="#januaria" rendition="#cursive">Januaria</rs>, S. <rs type="person" ref="#eulogia" rendition="#cursive">Eulogia</rs>, S. <rs type="person" ref="#remigia" rendition="#cursive">Remigia</rs>, S. <rs type="person" ref="#apolonia" rendition="#cursive">Apolonia</rs>, S.
             <lb/><rs type="person" ref="#athanasia" rendition="#cursive">Athanasia</rs> u. S. <rs type="person" ref="#clarentia" rendition="#cursive">Clarentia</rs> – welche alle vorläufig
             <lb/>im Mutterhause hier bleiben, um sich in der
@@ -391,7 +391,7 @@
             <lb/>Postulantin den <date when="1869-08-14">14 August</date> ein u. den <date when="1869-09-25">25/9</date> dann die zweite.
             <lb/>Bald sollte uns auch die Gnade werden, das Allerheiligste
             <lb/>ins Haus zu bekommen; – den <date when="1869-09-09">9ten September</date> hatten
-            <lb/>wir die erste hl. Messe im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Josephshospital</rs> <add place="above">[v. F. <rs type="person" ref="#koenig_henry">Koenig</rs>]</add> und blieb
+            <lb/>wir die erste hl. Messe im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Josephshospital</rs> <add place="above">v. F. <rs type="person" ref="#koenig_henry">Koenig</rs></add> und blieb
             <lb/>das Allerheiligste von da an im Haus.
             <lb/>Den <date when="1869-10-05">5. Oktober</date> übernahm Schw. <rs type="person" ref="#athanasia">Athanasia</rs> die gemischte
             <lb/>kleine Schule der <rs type="org" ref="#st_pauls_parish"><hi rendition="#cursive">St. Paulus</hi> Pfarrei</rs>.
