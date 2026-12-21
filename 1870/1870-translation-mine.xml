@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="sub">English translation</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI (English translation)</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued">2026</date>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>English translation of the German transcription of the same chronicle entry (CHJC_100-14, Year 1869). The manuscript is described below.</bibl>
+            <msDesc xml:id="placeholder">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno type="shelfmark">CHJC_100-14, p. 7, Year 1870</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1870</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper">
+                        <extent>3 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote xml:id="hand_main">Main hand of the chronicle.</handNote>
+                  </handDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <segmentation>
+               <p>The translation follows the translator's paragraphing. The line breaks of the manuscript are not reproduced; page breaks (<gi>pb</gi>) correspond to those of the German transcription.</p>
+            </segmentation>
+            <correction>
+               <p>Deletions and additions in the manuscript are retained: <gi>del</gi> marks text struck through in the source, and <gi>add</gi> marks text added in the margin or above the line.</p>
+            </correction>
+            <interpretation>
+               <p>Renderings about which the translator is uncertain are marked <gi>seg</gi> <att>cert</att>="low".</p>
+            </interpretation>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> in ISO 8601 form. Where the source gives no year, it is inferred from context (see the <gi>date</gi> elements for events of August 1868 – November 1868).</p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>St. Joseph's Hospital in Fort Wayne grows; the sisters hold their first retreat in America.</p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="de">German</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="luers_john_henry">
+                  <persName>Johannes Heinrich Luers</persName>
+                  <birth when="1819"/>
+                  <death when="1871"/>
+                  <occupation>Bishop of Fort Wayne (1858–1871)</occupation>
+               </person>
+               <person xml:id="koenig_henry">
+                  <persName>Koenig</persName>
+                  <occupation>Pastor (Pfarrer); vice president of the hospital committee; extraordinary confessor of the sisters</occupation>
+               </person>
+               <person xml:id="koenig_clementine">
+                  <persName>Clementine Koenig</persName>
+               </person>
+               <person xml:id="spaller">
+                  <persName>Spaller</persName>
+                  <occupation>Vicar in Gelsenkirchen</occupation>
+               </person>
+               <person xml:id="bramer">
+                  <persName>Bramer</persName>
+                  <occupation>Priest; ordinary confessor of the sisters (planned)</occupation>
+               </person>
+               <person xml:id="woeste">
+                  <persName>Woeste</persName>
+                  <occupation>Pastor at Hessen-Cassel</occupation>
+               </person>
+               <person xml:id="heidmann">
+                  <persName>Heidmann</persName>
+                  <occupation>Priest</occupation>
+               </person>
+               <person xml:id="fischer">
+                  <persName>Fischer</persName>
+                  <occupation>Vicar general, Chicago</occupation>
+               </person>
+               <person xml:id="benoit">
+                  <persName>Benoit</persName>
+                  <occupation>Vicar general; president of the hospital committee</occupation>
+               </person>
+               <person xml:id="hittel_louis">
+                  <persName>Louis Hittel</persName>
+                  <occupation>Patient (wounded); died after 11 days</occupation>
+               </person>
+               <person xml:id="beker_kath">
+                  <persName>Kath. Beker</persName>
+                  <occupation>Postulant (first, 14 August 1869)</occupation>
+               </person>
+               <person xml:id="rosa">
+                  <persName>Rosa</persName>
+                  <occupation>Provincial superior</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="edmina">
+                  <persName>Edmina</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eudoxia">
+                  <persName>Eudoxia</persName>
+                  <occupation>Deputy provincial superior</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="hyazintha">
+                  <persName>Hyacinthe</persName>
+                  <occupation>Novice mistress; superior at Havelock from November 1868</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="facunda">
+                  <persName>Facunda</persName>
+                  <occupation>Bursar (Schaffnerin)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="matrona">
+                  <persName>Matrona</persName>
+                  <occupation>Fourth assistant</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bella">
+                  <persName>Bella</persName>
+                  <occupation>Nurse; deputy superior at Havelock</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="henrika">
+                  <persName>Henrika</persName>
+                  <occupation>Nurse</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="corona">
+                  <persName>Corona</persName>
+                  <occupation>Nurse</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="lucia">
+                  <persName>Lucia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="januaria">
+                  <persName>Januaria</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eulogia">
+                  <persName>Eulogia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="remigia">
+                  <persName>Remigia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="apolonia">
+                  <persName>Apolonia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="athanasia">
+                  <persName>Athanasia</persName>
+                  <occupation>Teacher</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="clarentia">
+                  <persName>Clarentia</persName>
+                  <occupation>Teacher</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital and provincial motherhouse in Fort Wayne, purchased January 1869</desc>
+               </org>
+               <org xml:id="hospital_committee">
+                  <orgName>Comite</orgName>
+                  <desc>Committee of seven members responsible for the needs of St. Joseph's Hospital</desc>
+               </org>
+               <org xml:id="st_pauls_parish">
+                  <orgName>St. Paulus Pfarrei</orgName>
+               </org>
+               <org xml:id="franciscan_sisters_new_york">
+                  <orgName>Franziskanerinnen (New York)</orgName>
+                  <desc>Franciscan sisters who received the travellers in New York</desc>
+               </org>
+               <org xml:id="franciscan_sisters_hessen_cassel">
+                  <orgName>Franziskanerinnen (Hessen-Cassel)</orgName>
+                  <desc>Franciscan sisters who had earlier lived in the house at Hessen-Cassel</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="fort_wayne">
+                  <placeName>Fort Wayne</placeName>
+               </place>
+               <place xml:id="hessen_cassel">
+                  <placeName>Hessen-Cassel</placeName>
+               </place>
+               <place xml:id="havelock">
+                  <placeName>Havelock</placeName>
+               </place>
+               <place xml:id="gelsenkirchen">
+                  <placeName>Gelsenkirchen</placeName>
+               </place>
+               <place xml:id="dernbach">
+                  <placeName>Dernbach</placeName>
+               </place>
+               <place xml:id="le_havre">
+                  <placeName>Le Havre</placeName>
+               </place>
+               <place xml:id="new_york">
+                  <placeName>New York</placeName>
+               </place>
+               <place xml:id="chicago">
+                  <placeName>Chicago</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-14">Encoding of the English translation completed with AI assistance (Claude): header aligned with the German transcription; entity, date and measure tagging added with the same identifiers; the translator's stray line breaks converted to paragraph breaks; uncertain renderings ("[?]") encoded as seg cert="low"; the type attribute on del corrected to rend; translation of the marginal gloss on p. 1 added by Claude. To be verified by the translator.</change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="https://drive.google.com/file/d/1ZeCdSUqUu2w49gguVuooeJKC1NYqxMQr/view?usp=drive_link"/>
+   </facsimile>
+   <text xml:lang="en">
+      <body>
+         <p><pb n="7"/><date when="1870">1870</date><lb/></p>
+<p>At the beginning of the year 1870, the number of patients in St. Joseph’s Hospital increased. The fee was set at 3 thalers per week for the poor patients coming from the city—as a result, then, more were able to come. In the future, all the poor sick people of the city and surrounding area are to receive their care in St. Joseph’s Hospital and no longer, as before, in the poorhouse. Dr. Mayer is the physician designated for the poor during the year 1870, and he also supplies the medicines. However, the patients are also permitted to choose a doctor of their own, whom they must then pay themselves. — In the month of February, we received a sick priest for care, who celebrated Holy Mass for us daily — and in the month of March, we received a second one in Father Shaefer — who could only celebrate Holy Mass a few times a week; the former traveled back to his parish fairly well healed on April 15. Father Bishop honored us with his esteemed visit on March 27 — on which occasion he strongly advised us not to fast too strictly.</p>
+<p>A general meeting of the committee and other gentlemen took place on April 1, which resulted in the decision that a raffle should be held for St. Joseph’s Hospital. Sister Fakunda came here on April 11 as second assistant (bursar) — and Sister Lucia traveled in her place to Hessen-Cassel on the 9th.</p>
+<p>On May 8, Sister Rosa held a visitation in Hessen-Cassel, and from the 10th to the 13th in Havelock. She found the sisters well and zealous in their vocation — and on May 21, she replaced Sister Bella with Sister Remigia.</p>
+<pb n="8"/>
+<p>The first spiritual retreat held by the sisters in America was directed by the Redemptorist priest Father Kleineidam of Chicago — from June 20 to 27, 1870. It was attended by Sister Rosa, Sister Matrona, Sister Eudoxia, Sister Fakunda, Sister Lucia, Sister Hyacinthe, Sister Bella, Sister Henrika, Sister Apolonia, Sister Athanasia, and Sister Carentia, as well as Kath. Becker and Kath. Welling, postulants.</p>
+<p>Already in the spring of this year, the committee had decided to organize a raffle to pay off the debts of St. Joseph’s Hospital. The bishop encouraged this undertaking. Two plots of land, 2 gold watches, 14 silver watches, a silver centerpiece, a sewing machine, 25 head of cattle, and 150 smaller items were designated as prizes, and for this purpose 5,000 tickets were printed, which the sisters distributed in part in Lafayette, Logansport, Peru, Huntington, and Fort Wayne. The gentlemen of the committee and private individuals sold the rest. The Germans in particular showed quite active zeal.</p>
+<p>Father Shaefer left the hospital on August 8, and from then on we had to go to the parish church again.
+<p>On June 1, the Holy Father issued <add place="above">the papal brief</add>, in which he approved the Congregation of the Poor Handmaids of Jesus Christ and their Constitutions; the sisters in Fort Wayne, indeed throughout America, also celebrated the feast of thanksgiving on August 15, 1870.</p>
+<p>The fair, which was held for the hospital from June 15–24, turned out well; approximately 7,000 thalers were cleared.</p>
+<p>Mother Rosa held her visitation in Havelock and Hessen-Cassel in October; she found the sisters well and active in their vocation.</p>
+<pb n="9"/>
+<p>In the month of October, 5,000 thalers of the house debt were paid off; the remaining 2,000 thalers raised at the fair were used for better house furnishings.</p>
+<p>On October 28, Father Koenig quietly consecrated St. Joseph’s Hospital.</p>
+<p>The sisters at Havelock received the Most Blessed Sacrament in their house chapel on November 24, the feast of St. John of the Cross. Father Michels celebrated the first Holy Mass — and performed the installation, which the Provincial Superior also attended.</p>
+<p>In November, we again received the sick priests we had the previous year, Father Bartoss and Father Schaefer, and had daily Holy Mass in the house chapel.</p>
+<p>Father Bartoss bequeathed 900 thalers to the sisters, celebrates Holy Mass every Sunday and feast day for the sisters and benefactors of the house, and one monthly for the most recently deceased sister. — After his death, the sisters have no other obligation than to have 3 Holy Masses celebrated annually for him, his family, and his benefactors. (The latter obligation was waived by him personally).</p>
+<p>In the year 1870, 147 patients were cared for in the hospital and 16 in the city, and 229 night watches were performed. The girls' school was definitively transferred to us in May following the death of Miss Cle. Koenig, the former teacher.</p>
+<p>(Since the sisters themselves sold tickets worth one thousand thalers, these are the property of the sisters and, in the event of a departure, are to be reclaimed from the gentlemen of the committee).
+</p>
+
+      </body>
+   </text>
+</TEI>
