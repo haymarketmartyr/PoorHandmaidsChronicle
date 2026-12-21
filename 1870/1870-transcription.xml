@@ -129,11 +129,10 @@
                </person>
                <person xml:id="beker_kath">
                   <persName>Kath. Beker</persName>
-                  <persName type="variant">Bath. Becker</persName>
                   <occupation>Postulant</occupation>
                </person>
                <person xml:id="welling">
-                  <persName>Bath. Welling</persName>
+                  <persName>Kath. Welling</persName>
                   <occupation>Postulant</occupation>
                </person>
                <person xml:id="rosa">
@@ -279,7 +278,7 @@
             <lb/>1870</date>. Dieselben wurden gehalten von Schw. <rs type="person" ref="#rosa">Rosa</rs>, Schw.
             <lb/><rs type="person" ref="#matrona">Matrona</rs>, Schw. <rs type="person" ref="#eudoxia">Eudoxia</rs>, Schw. <rs type="person" ref="#facunda">Fakunda</rs>, Schw. <rs type="person" ref="#lucia">Lucia</rs>, Schw.
             <lb/><rs type="person" ref="#hyazintha">Hyacinthe</rs>, Schw. <rs type="person" ref="#bella">Bella</rs>, Schw. <rs type="person" ref="#henrika">Henrika</rs>, Schw. <rs type="person" ref="#apolonia">Apolonia</rs>, Schw.
-            <lb/><rs type="person" ref="#athanasia">Athanasia</rs> u. Schw. <rs type="person" ref="#clarentia">Carentia</rs> u. <rs type="person" ref="#beker_kath">Bath. Becker</rs> u. <rs type="person" ref="#welling">Bath. Welling</rs>,
+            <lb/><rs type="person" ref="#athanasia">Athanasia</rs> u. Schw. <rs type="person" ref="#clarentia">Carentia</rs> u. <rs type="person" ref="#beker_kath">Kath. Becker</rs> u. <rs type="person" ref="#welling">Kath. Welling</rs>,
             <lb/>Postulantinnen.
             <lb/>Schon im <date from="1870-03" to="1870-05">Frühjahr</date> dieses Jahres wurde vom <rs type="org" ref="#hospital_committee">Comitee</rs> be=
             <lb break="no"/>schlossen eine Verloosung zur Abtragung der Schulden des
