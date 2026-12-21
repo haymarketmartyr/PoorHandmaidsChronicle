@@ -3,19 +3,19 @@
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <teiHeader>
+   <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
             <respStmt>
                <resp>Transcribed by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>               
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
             <respStmt>
                <resp>Translated by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
             <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
             <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
@@ -24,27 +24,27 @@
             <edition>Digital Edition according to TEI</edition>
             <respStmt>
                <resp>TEI coding by</resp>
-               <name type="person">CJ Jones</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>CJ Jones</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
          </editionStmt>
          <publicationStmt>
             <publisher>
-               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
                <ptr target="https://archives.nd.edu/"/>
             </publisher>
-            <date when="2026" type="issued"/>
+            <date when="2026" type="issued">2026</date>
             <distributor>University of Notre Dame Archives</distributor>
             <availability status="restricted">
                <licence>Placeholder</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <msDesc xml:id="placeholder" xml:lang="de">
+            <msDesc xml:id="placeholder">
                <msIdentifier>
                   <settlement>Notre Dame, IN</settlement>
                   <repository>University of Notre Dame Archives</repository>
-                  <idno>CHJC_100-14, p. 7, Year 1870</idno>
+                  <idno type="shelfmark">CHJC_100-14, p. 7, Year 1870</idno>
                </msIdentifier>
                <head>
                   <title type="entry">Chronicle Entry for the Year 1870</title>
@@ -53,7 +53,7 @@
                   <textLang mainLang="de">German</textLang>
                </msContents>
                <physDesc>
-                  <objectDesc form="chronicle_entry">
+                  <objectDesc form="codex">
                      <supportDesc material="paper">
                         <extent>3 pages</extent>
                      </supportDesc>
@@ -62,103 +62,277 @@
             </msDesc>
          </sourceDesc>
       </fileDesc>
-  </teiHeader>
-  <facsimile>
-   <graphic url="https://drive.google.com/file/d/1ZeCdSUqUu2w49gguVuooeJKC1NYqxMQr/view?usp=drive_link"/>
-  </facsimile>
-  <text>
+      <encodingDesc>
+         <editorialDecl>
+            <hyphenation eol="all">
+               <p>End-of-line hyphenation is retained as written in the source ("=" or "–"). A word divided across two lines is marked with <gi>lb</gi> <att>break</att>="no" on the second line; a compound whose hyphen is part of the word has a plain <gi>lb</gi>.</p>
+            </hyphenation>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> (or <att>from</att>/<att>to</att>) in ISO 8601 form. Where the source gives no year or month, it is inferred from context.</p>
+            </normalization>
+            <correction>
+               <p>Apparent slips in the source are marked with <gi>sic</gi> and not corrected. Readings that are uncertain are marked with <gi>unclear</gi> <att>cert</att>="low".</p>
+            </correction>
+         </editorialDecl>
+         <tagsDecl>
+            <rendition xml:id="cursive" scheme="css">font-style: italic;</rendition>
+         </tagsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>St. Joseph's Hospital in Fort Wayne grows; the sisters hold their first retreat in America.</p>
+         </abstract>
+         <langUsage>
+            <language ident="de">German</language>
+            <language ident="en">English</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="luers_john_henry">
+                  <persName>Johannes Heinrich Luers</persName>
+                  <birth when="1819"/>
+                  <death when="1871"/>
+                  <occupation>Bishop of Fort Wayne (1858–1871)</occupation>
+               </person>
+               <person xml:id="koenig_henry">
+                  <persName>Koenig</persName>
+                  <occupation>Priest; consecrated St. Joseph's Hospital on 28 October 1870</occupation>
+               </person>
+               <person xml:id="koenig_clementine">
+                  <persName>Cle. Koenig</persName>
+                  <occupation>Teacher of the girls' school</occupation>
+                  <death notAfter="1870-05"/>
+               </person>
+               <person xml:id="mayer">
+                  <persName>Mayer</persName>
+                  <occupation>Doctor; physician for the poor at the hospital in 1870</occupation>
+               </person>
+               <person xml:id="schaefer">
+                  <persName>Shaefer</persName>
+                  <occupation>Sick priest cared for by the sisters (March – 8 August 1870, and again from November 1870)</occupation>
+               </person>
+               <person xml:id="barthos">
+                  <persName>Bartoss</persName>
+                  <occupation>Sick priest cared for by the sisters; bequeathed 900 Thaler to them</occupation>
+               </person>
+               <person xml:id="michels">
+                  <persName>Michels</persName>
+                  <occupation>Priest; celebrated the first Mass in the house chapel at Havelock (24 November 1870)</occupation>
+               </person>
+               <person xml:id="kleineidam">
+                  <persName>Kleineidam</persName>
+                  <occupation>Redemptorist father from Chicago; led the first retreat of the sisters in America (20–27 June 1870)</occupation>
+               </person>
+               <person xml:id="pius_ix">
+                  <persName>Pius IX</persName>
+                  <occupation>Pope</occupation>
+               </person>
+               <person xml:id="beker_kath">
+                  <persName>Kath. Beker</persName>
+                  <persName type="variant">Bath. Becker</persName>
+                  <occupation>Postulant</occupation>
+               </person>
+               <person xml:id="welling">
+                  <persName>Bath. Welling</persName>
+                  <occupation>Postulant</occupation>
+               </person>
+               <person xml:id="rosa">
+                  <persName>Rosa</persName>
+                  <occupation>Provincial superior</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="matrona">
+                  <persName>Matrona</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eudoxia">
+                  <persName>Eudoxia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="facunda">
+                  <persName>Facunda</persName>
+                  <persName type="variant">Fakunda</persName>
+                  <occupation>Second assistant (Schaffnerin); arrived in Fort Wayne on 11 April 1870</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="lucia">
+                  <persName>Lucia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="hyazintha">
+                  <persName>Hyacinthe</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bella">
+                  <persName>Bella</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="remigia">
+                  <persName>Remigia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="henrika">
+                  <persName>Henrika</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="apolonia">
+                  <persName>Apolonia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="athanasia">
+                  <persName>Athanasia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="clarentia">
+                  <persName>Clarentia</persName>
+                  <persName type="variant">Carentia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital and provincial motherhouse in Fort Wayne</desc>
+               </org>
+               <org xml:id="hospital_committee">
+                  <orgName>Comite</orgName>
+                  <desc>Committee responsible for the needs of St. Joseph's Hospital; organised the lottery of 1870</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="fort_wayne">
+                  <placeName>Fort Wayne</placeName>
+               </place>
+               <place xml:id="hessen_cassel">
+                  <placeName>Hessen-Cassel</placeName>
+               </place>
+               <place xml:id="havelock">
+                  <placeName>Havelock</placeName>
+               </place>
+               <place xml:id="chicago">
+                  <placeName>Chicago</placeName>
+               </place>
+               <place xml:id="lafayette">
+                  <placeName>Lafayette</placeName>
+               </place>
+               <place xml:id="logansport">
+                  <placeName>Logansport</placeName>
+               </place>
+               <place xml:id="peru">
+                  <placeName>Peru</placeName>
+               </place>
+               <place xml:id="huntington">
+                  <placeName>Huntington</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-21">Header and encoding updated according to the 1869 transcription model, with AI assistance (Claude): header aligned; entity, date and measure tagging added with the identifiers of the 1869 file; end-of-line word divisions marked with lb break="no"; apparent slips marked with sic; the uncertain reading "das Breve??" encoded as unclear. Months for dates given without one, the identity of persons across years, and the Pope's name are inferred. To be verified against the manuscript.</change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="https://drive.google.com/file/d/1ZeCdSUqUu2w49gguVuooeJKC1NYqxMQr/view?usp=drive_link"/>
+   </facsimile>
+   <text xml:lang="de">
       <body>
-         <p><pb n="7"/>1870
-<lb/>Mit dem Beginn des Jahres 1870 nahm die Anzahl der Krank=
-<lb/>en im St. Josephshospitale zu. Es wurde das Kostgeld zu 3 Thlr. p.
-<lb/>Woche gesetzt für die aus der Stadt kommenden armen Krank=
-<lb/>en - wodurch dann mehr kommen konnten. Die armen
-<lb/>Kranken der Stadt und der Umgegend sollen in Zukunft
-<lb/>alle ihre Pflege im Josephshospitale haben und nicht mehr, 
-<lb/>wie bisher, im Armenhause. Dr. Mayer ist der für die
-<lb/>Armen bestimmte Arzt während des Jahres 1870, welcher
-<lb/>auch die Arzneien stellt. Es ist jedoch auch den Kranken
-<lb/>gestattet sich einen Arzt zu wählen, den sie aber als dann
-<lb/>selbst honoriren müssen. - Im Monat Februar erhiel=
-<lb/>ten wir einen kranken Priester zur Pflege, welcher uns 
-<lb/>täglich h. Messe las - u. im Monat März erhielten 
-<lb/>wir in Father Shaefer den zweiten - welcher nur eini=
-<lb/>gemal in der Woche hl. Messe lesen konnte; ersterer
-<lb/>reiste ziemlich geheilt den 15. April wieder in seine
-<lb/>Pfarrei. Father Bishof beehrte uns mit seinem ho=
-<lb/>hen Besuche den 27ten März - bei welcher Gelegenheit
-<lb/>er uns sehr empfahl nicht zu strenge zu fasten.
-<lb/>Eine Generalversammlung des Commitees u. anderer Herrn
-<lb/>fand den 1tenApril statt, welche zur Folge hatte, daß
-<lb/>eine Verloosung für’s Josephhospital statt finden solle.
-<lb/>Schw. Fakunda kam den 11ten April hierher als zweite
-<lb/>Assistentin (Schaffnerin) - u. Schw. Lucia reiste den 9ten
-<lb/>an deren Stelle nach Hessen=Kassel.
-<lb/>Den 8ten Mai hielt Schw. Rosa in Hessen=Kassel und
-<lb/>vom 10ten bis 13ten in Havelock Visitation. Sie fand
-<lb/>die Schwestern wohl u. eifrig in ihrem Berufe - und
-<lb/>wechselte den 21/5 Schw. Bella mit Schw. Remigia.
-<pb n="8"/>
-<lb/>Die ersten Exerxitien, welche von den Schwestern in
-<lb/>Amerika gehalten wurden, leitete der Redemptoristen=
-<lb/>pater Kleineidam von Chicago - vom 20ten bis 27 Juni
-<lb/>1870. Dieselben wurden gehalten von Schw. Rosa, Schw.
-<lb/>Matrona, Schw. Eudoxia, Schw. Fakunda, Schw. Lucia, Schw.
-<lb/>Hyacinthe, Schw. Bella, Schw. Henrika, Schw. Apolonia, Schw.
-<lb/>Athanasia u. Schw. Carentia u. Bath. Becker u. Bath. Welling, 
-<lb/>Postulantinnen.
-<lb/>Schon im Frühjahr dieses Jahres wurde vom Comitee be=
-<lb/>schlossen eine Verloosung zur Abtragung der Schulden des
-<lb/>St Josephhospitals zu veranstalten. Herr Bischof gab zu die=
-<lb/>sem Unternehmen Muth. Es wurden 2 Stück Feld, 2 goldene,
-<lb/>14 silberne Uhren, einen silb. Einsatz, eine Nähmaschine und
-<lb/>25 Stück Vieh und 150 kleinere Gegenstände als Gewinne be=
-<lb/>stimmt u. zu deßhalb 5000 Loosen gedruckt, die die Schwestern
-<lb/>theilweise in Lafayette, Logonsport, Peru u. Huntington
-<lb/>u. Fort Wayne unterbrachten. Die übrigen verkauften die
-<lb/>Herrn des Comitees u. Privatleute. Die deutschen besonders
-<lb/>zeigten recht thätigen Eifer.
-<lb/>Father Shaefer verließ den 8. August das hospital u. hatten
-<lb/>wir von da an wieder in die Pfarrkirche zu gehen.
-<lb/>Den 1ten Juni stellte der hl. Vater [das Breve??] aus, in welchem er die
-<lb/>Genossenschaft der a. D. J. Chr. u. ihre Constitutionen guthieß;
-<lb/>auch die Schwestern in Fort-Wayne, überhaupt in Amerika,
-<lb/>feierten das Dankfest den 15. August 1870.
-<lb/>Die Fair, die vom 15-24 Juni für das Hospital gehalten wurde,
-<lb/>fiel gut aus; es wurden ungefähr 7000 Thaler frei gemacht
-<lb/>M. Rosa hielt ihre Visitation zu Havelock u. H. Kassel im
-<lb/>Oktober, sie fand die Schwestern wohl u. thätig im Berufe.
-<pb n="9"/>
-<lb/>Im Monat Oktober wurden 5000 Thaler von der Haus=
-<lb/>schuld abgetragen; die übrigen 2000 Thlr, gewonnen bei der
-<lb/>Fair, wurden zur bessern Hauseinrichtung verwendet.
-<lb/>Den 28ten Oktober weihte F. Koenig das Josephhospital
-<lb/>ganz still ein.
-<lb/>Die Schwestern zu Havelock erhielten in ihrer Hauska=
-<lb/>pelle das Allerheiligste Sakrament den 24ten Novem=
-<lb/>ber, dem Feste des hl. Johannes vom Kreuz. F. Michels
-<lb/>las die erste hl. Messe - u. nahm die Einsetzung vor,
-<lb/>der auch die Provinzialoberin beiwohnte.
-<lb/>Im November erhielten wir wieder, die im vorigen Jahre
-<lb/>gehabten kranken Priester, F. Bartoss u. F. Schaefer,
-<lb/>und hatten täglich hl. Messe in der Hauskapelle.
-<lb/>F. Bartoss vermachte den Schwestern 900 Thalter, liest
-<lb/>jeden Sonntag u. Feiertag die hl. Messe für die Schwes=
-<lb/>tern u. Wohlthäter des Hauses u. monatlich eine für
-<lb/>die zuletzt verstorbene Schwester - Nach seinem Tode
-<lb/>haben die Schwestern keine andere Pflicht als jähr=
-<lb/>lich 3 hl. Messen für ihn, seine Familie u. Wohlthäter
-<lb/>lesen zu lassen. (Letztere Verpflichtung ist von ihm selbst aufgehoben).
-<lb/>Im Jahre 1870 wurden 147 Kranke im Hospitale u.
-<lb/>16 in der Stadt verpflegt und 229 Nachtwachen ge=
-<lb/>leistet. Die Mädchenschule wurde uns im Mai definitiv
-<lb/>übergetragen nach dem Tode der Frl. Cle. Koenig, bisherigen
-<lb/>Lehrerin.
-<lb/>(Da die Schwestern für ein tausend Thaler Loosen selbst ver=
-<lb/>kauften, so sind diese Eigenthum der Schwestern u. bei einem
-<lb/>etwaigen Weggehen von den Herrn des Commitees zurück zu
-<lb/>fordern).
-</p>
+         <p><pb n="7"/><date when="1870">1870</date>
+            <lb/>Mit dem Beginn des Jahres <date when="1870">1870</date> nahm die Anzahl der Krank=
+            <lb break="no"/>en im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Josephshospitale</rs> zu. Es wurde das Kostgeld zu <measure quantity="3" unit="thaler" commodity="currency">3 Thlr.</measure> p.
+            <lb/>Woche gesetzt für die aus der Stadt kommenden armen Krank=
+            <lb break="no"/>en - wodurch dann mehr kommen konnten. Die armen
+            <lb/>Kranken der Stadt und der Umgegend sollen in Zukunft
+            <lb/>alle ihre Pflege im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">Josephhospitale</rs> haben und nicht mehr,
+            <lb/>wie bisher, im Armenhause. <hi rendition="#cursive">Dr. <rs type="person" ref="#mayer">Mayer</rs></hi> ist der für die
+            <lb/>Armen bestimmte Arzt während des Jahres <date when="1870">1870</date>, welcher
+            <lb/>auch die Arzneien stellt. Es ist jedoch auch den Kranken
+            <lb/>gestattet sich einen Arzt zu wählen, den sie aber als dann
+            <lb/>selbst honoriren müssen. - Im Monat <date when="1870-02">Februar</date> erhiel=
+            <lb break="no"/>ten wir einen kranken Priester zur Pflege, welcher uns
+            <lb/>täglich h. Messe las - u. im Monat <date when="1870-03">März</date> erhielten
+            <lb/>wir in <hi rendition="#cursive">Father <rs type="person" ref="#schaefer">Shaefer</rs></hi> den zweiten - welcher nur eini=
+            <lb break="no"/>gemal in der Woche hl. Messe lesen konnte; ersterer
+            <lb/>reiste ziemlich geheilt den <date when="1870-04-15">15. April</date> wieder in seine
+            <lb/>Pfarrei. <rs type="person" ref="#luers_john_henry" rendition="#cursive">Father <sic>Bishof</sic></rs> beehrte uns mit seinem ho=
+            <lb break="no"/>hen Besuche den <date when="1870-03-27">27ten März</date> - bei welcher Gelegenheit
+            <lb/>er uns sehr empfahl nicht zu strenge zu fasten.
+            <lb/>Eine Generalversammlung des <rs type="org" ref="#hospital_committee">Commitees</rs> u. anderer Herrn
+            <lb/>fand den <date when="1870-04-01">1tenApril</date> statt, welche zur Folge hatte, daß
+            <lb/>eine Verloosung für’s <rs type="org" ref="#st_josephs_hospital">Josephhospital</rs> statt finden solle.
+            <lb/>Schw. <rs type="person" ref="#facunda">Fakunda</rs> kam den <date when="1870-04-11">11ten April</date> hierher als zweite
+            <lb/>Assistentin (Schaffnerin) - u. Schw. <rs type="person" ref="#lucia">Lucia</rs> reiste den <date when="1870-04-09" cert="low">9ten</date>
+            <lb/>an deren Stelle nach <rs type="place" ref="#hessen_cassel" rendition="#cursive">Hessen=Kassel</rs>.
+            <lb/>Den <date when="1870-05-08">8ten Mai</date> hielt Schw. <rs type="person" ref="#rosa">Rosa</rs> in <rs type="place" ref="#hessen_cassel" rendition="#cursive">Hessen=Kassel</rs> und
+            <lb/>vom <date from="1870-05-10" to="1870-05-13">10ten bis 13ten</date> in <rs type="place" ref="#havelock" rendition="#cursive">Havelock</rs> Visitation. Sie fand
+            <lb/>die Schwestern wohl u. eifrig in ihrem Berufe - und
+            <lb/>wechselte den <date when="1870-05-21">21/5</date> Schw. <rs type="person" ref="#bella">Bella</rs> mit Schw. <rs type="person" ref="#remigia">Remigia</rs>.
+            <pb n="8"/>
+            <lb/>Die ersten <sic>Exerxitien</sic>, welche von den Schwestern in
+            <lb/>Amerika gehalten wurden, leitete der Redemptoristen=
+            <lb break="no"/>pater <rs type="person" ref="#kleineidam">Kleineidam</rs> von <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> - vom <date from="1870-06-20" to="1870-06-27">20ten bis 27 Juni
+            <lb/>1870</date>. Dieselben wurden gehalten von Schw. <rs type="person" ref="#rosa">Rosa</rs>, Schw.
+            <lb/><rs type="person" ref="#matrona">Matrona</rs>, Schw. <rs type="person" ref="#eudoxia">Eudoxia</rs>, Schw. <rs type="person" ref="#facunda">Fakunda</rs>, Schw. <rs type="person" ref="#lucia">Lucia</rs>, Schw.
+            <lb/><rs type="person" ref="#hyazintha">Hyacinthe</rs>, Schw. <rs type="person" ref="#bella">Bella</rs>, Schw. <rs type="person" ref="#henrika">Henrika</rs>, Schw. <rs type="person" ref="#apolonia">Apolonia</rs>, Schw.
+            <lb/><rs type="person" ref="#athanasia">Athanasia</rs> u. Schw. <rs type="person" ref="#clarentia">Carentia</rs> u. <rs type="person" ref="#beker_kath">Bath. Becker</rs> u. <rs type="person" ref="#welling">Bath. Welling</rs>,
+            <lb/>Postulantinnen.
+            <lb/>Schon im <date from="1870-03" to="1870-05">Frühjahr</date> dieses Jahres wurde vom <rs type="org" ref="#hospital_committee">Comitee</rs> be=
+            <lb break="no"/>schlossen eine Verloosung zur Abtragung der Schulden des
+            <lb/><rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St Josephhospitals</rs> zu veranstalten. <rs type="person" ref="#luers_john_henry">Herr Bischof</rs> gab zu die=
+            <lb break="no"/>sem Unternehmen Muth. Es wurden 2 Stück Feld, 2 goldene,
+            <lb/>14 silberne Uhren, einen silb. Einsatz, eine Nähmaschine und
+            <lb/>25 Stück Vieh und 150 kleinere Gegenstände als Gewinne be=
+            <lb break="no"/>stimmt u. zu deßhalb <measure quantity="5000" unit="tickets">5000 Loosen</measure> gedruckt, die die Schwestern
+            <lb/>theilweise in <rs type="place" ref="#lafayette" rendition="#cursive">Lafayette</rs>, <rs type="place" ref="#logansport" rendition="#cursive"><sic>Logonsport</sic></rs>, <rs type="place" ref="#peru" rendition="#cursive">Peru</rs> u. <rs type="place" ref="#huntington" rendition="#cursive">Huntington</rs>
+            <lb/>u. <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs> unterbrachten. Die übrigen verkauften die
+            <lb/>Herrn des <rs type="org" ref="#hospital_committee">Comitees</rs> u. Privatleute. Die deutschen besonders
+            <lb/>zeigten recht thätigen Eifer.
+            <lb/><hi rendition="#cursive">Father <rs type="person" ref="#schaefer">Shaefer</rs></hi> verließ den <date when="1870-08-08">8. August</date> das hospital u. hatten
+            <lb/>wir von da an wieder in die Pfarrkirche zu gehen.
+            <lb/>Den <date when="1870-06-01">1ten Juni</date> stellte der <rs type="person" ref="#pius_ix">hl. Vater</rs> <add place="above">das Breve</add> aus, in welchem er die
+            <lb/>Genossenschaft der <rs type="org" ref="#adjc">a. D. J. Chr.</rs> u. ihre Constitutionen guthieß;
+            <lb/>auch die Schwestern in <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort-Wayne</rs>, überhaupt in Amerika,
+            <lb/>feierten das Dankfest den <date when="1870-08-15">15. August 1870</date>.
+            <lb/>Die <hi rendition="#cursive">Fair</hi>, die vom <date from="1870-06-15" to="1870-06-24">15-24 Juni</date> für das Hospital gehalten wurde,
+            <lb/>fiel gut aus; es wurden ungefähr <measure quantity="7000" unit="thaler" commodity="currency">7000 Thaler</measure> frei gemacht
+            <lb/><hi rendition="#cursive">M. <rs type="person" ref="#rosa">Rosa</rs></hi> hielt ihre Visitation zu <rs type="place" ref="#havelock" rendition="#cursive">Havelock</rs> u. <rs type="place" ref="#hessen_cassel" rendition="#cursive">He. Kassel</rs> im
+            <lb/><date when="1870-10">Oktober</date>, sie fand die Schwestern wohl u. thätig im Berufe.
+            <pb n="9"/>
+            <lb/>Im Monat <date when="1870-10">Oktober</date> wurden <measure quantity="5000" unit="thaler" commodity="currency">5000 Thaler</measure> von der Haus=
+            <lb break="no"/>schuld abgetragen; die übrigen <measure quantity="2000" unit="thaler" commodity="currency">2000 Thlr</measure>, gewonnen bei der
+            <lb/><hi rendition="#cursive">Fair</hi>, wurden zur bessern Hauseinrichtung verwendet.
+            <lb/>Den <date when="1870-10-28">28ten Oktober</date> weihte F. <rs type="person" ref="#koenig_henry" rendition="#cursive">Koenig</rs> das <rs type="org" ref="#st_josephs_hospital">Josephhospital</rs>
+            <lb/>ganz still ein.
+            <lb/>Die Schwestern zu <rs type="place" ref="#havelock" rendition="#cursive">Havelock</rs> erhielten in ihrer Hauska=
+            <lb break="no"/>pelle das Allerheiligste Sakrament den <date when="1870-11-24">24ten Novem=
+            <lb break="no"/>ber</date>, dem Feste des hl. Johannes vom Kreuz. <hi rendition="#cursive">F. <rs type="person" ref="#michels">Michels</rs></hi>
+            <lb/>las die erste hl. Messe - u. nahm die Einsetzung vor,
+            <lb/>der auch die Provinzialoberin beiwohnte.
+            <lb/>Im <date when="1870-11">November</date> erhielten wir wieder, die im vorigen Jahre
+            <lb/>gehabten kranken Priester, <hi rendition="#cursive">F. <rs type="person" ref="#barthos">Bartoss</rs></hi> u. <hi rendition="#cursive">F. <rs type="person" ref="#schaefer">Schaefer</rs></hi>,
+            <lb/>und hatten täglich hl. Messe in der Hauskapelle.
+            <lb/><hi rendition="#cursive">F. <rs type="person" ref="#barthos">Bartoss</rs></hi> vermachte den Schwestern <measure quantity="900" unit="thaler" commodity="currency">900 <sic>Thalter</sic></measure>, liest
+            <lb/>jeden Sonntag u. Feiertag die hl. Messe für die Schwes=
+            <lb break="no"/>tern u. Wohlthäter des Hauses u. monatlich eine für
+            <lb/>die zuletzt verstorbene Schwester - Nach seinem Tode
+            <lb/>haben die Schwestern keine andere Pflicht als jähr=
+            <lb break="no"/>lich 3 hl. Messen für ihn, seine Familie u. Wohlthäter
+            <lb/>lesen zu lassen. (Letztere Verpflichtung ist von ihm selbst aufgehoben).
+            <lb/>Im Jahre <date when="1870">1870</date> wurden <measure quantity="147" unit="patients">147 Kranke</measure> im Hospitale u.
+            <lb/><measure quantity="16" unit="patients">16</measure> in der Stadt verpflegt und <measure quantity="229" unit="night_watches">229 Nachtwachen</measure> ge=
+            <lb break="no"/>leistet. Die Mädchenschule wurde uns im <date when="1870-05">Mai</date> definitiv
+            <lb/>übergetragen nach dem Tode der Frl. <rs type="person" ref="#koenig_clementine">Cle. <hi rendition="#cursive">Koenig</hi></rs>, bisherigen
+            <lb/>Lehrerin.
+            <lb/>(Da die Schwestern für <measure quantity="1000" unit="thaler" commodity="currency">ein tausend Thaler</measure> Loosen selbst ver=
+            <lb break="no"/>kauften, so sind diese Eigenthum der Schwestern u. bei einem
+            <lb/>etwaigen Weggehen von den Herrn des <rs type="org" ref="#hospital_committee">Commitees</rs> zurück zu
+            <lb/>fordern).
+         </p>
       </body>
-  </text>
+   </text>
 </TEI>

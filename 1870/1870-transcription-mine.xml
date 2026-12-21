@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>               
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <name type="person">CJ Jones</name>
+               <name type="org">University of Notre Dame</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued"/>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="placeholder" xml:lang="de">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno>CHJC_100-14, p. 7, Year 1870</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1870</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="chronicle_entry">
+                     <supportDesc material="paper">
+                        <extent>3 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <facsimile>
+   <graphic url="https://drive.google.com/file/d/1ZeCdSUqUu2w49gguVuooeJKC1NYqxMQr/view?usp=drive_link"/>
+  </facsimile>
+  <text>
+      <body>
+         <p><pb n="7"/>1870
+<lb/>Mit dem Beginn des Jahres 1870 nahm die Anzahl der Krank=
+<lb/>en im St. Josephshospitale zu. Es wurde das Kostgeld zu 3 Thlr. p.
+<lb/>Woche gesetzt für die aus der Stadt kommenden armen Krank=
+<lb/>en - wodurch dann mehr kommen konnten. Die armen
+<lb/>Kranken der Stadt und der Umgegend sollen in Zukunft
+<lb/>alle ihre Pflege im Josephshospitale haben und nicht mehr, 
+<lb/>wie bisher, im Armenhause. Dr. Mayer ist der für die
+<lb/>Armen bestimmte Arzt während des Jahres 1870, welcher
+<lb/>auch die Arzneien stellt. Es ist jedoch auch den Kranken
+<lb/>gestattet sich einen Arzt zu wählen, den sie aber als dann
+<lb/>selbst honoriren müssen. - Im Monat Februar erhiel=
+<lb/>ten wir einen kranken Priester zur Pflege, welcher uns 
+<lb/>täglich h. Messe las - u. im Monat März erhielten 
+<lb/>wir in Father Shaefer den zweiten - welcher nur eini=
+<lb/>gemal in der Woche hl. Messe lesen konnte; ersterer
+<lb/>reiste ziemlich geheilt den 15. April wieder in seine
+<lb/>Pfarrei. Father Bishof beehrte uns mit seinem ho=
+<lb/>hen Besuche den 27ten März - bei welcher Gelegenheit
+<lb/>er uns sehr empfahl nicht zu strenge zu fasten.
+<lb/>Eine Generalversammlung des Commitees u. anderer Herrn
+<lb/>fand den 1tenApril statt, welche zur Folge hatte, daß
+<lb/>eine Verloosung für’s Josephhospital statt finden solle.
+<lb/>Schw. Fakunda kam den 11ten April hierher als zweite
+<lb/>Assistentin (Schaffnerin) - u. Schw. Lucia reiste den 9ten
+<lb/>an deren Stelle nach Hessen=Kassel.
+<lb/>Den 8ten Mai hielt Schw. Rosa in Hessen=Kassel und
+<lb/>vom 10ten bis 13ten in Havelock Visitation. Sie fand
+<lb/>die Schwestern wohl u. eifrig in ihrem Berufe - und
+<lb/>wechselte den 21/5 Schw. Bella mit Schw. Remigia.
+<pb n="8"/>
+<lb/>Die ersten Exerxitien, welche von den Schwestern in
+<lb/>Amerika gehalten wurden, leitete der Redemptoristen=
+<lb/>pater Kleineidam von Chicago - vom 20ten bis 27 Juni
+<lb/>1870. Dieselben wurden gehalten von Schw. Rosa, Schw.
+<lb/>Matrona, Schw. Eudoxia, Schw. Fakunda, Schw. Lucia, Schw.
+<lb/>Hyacinthe, Schw. Bella, Schw. Henrika, Schw. Apolonia, Schw.
+<lb/>Athanasia u. Schw. Carentia u. Bath. Becker u. Bath. Welling, 
+<lb/>Postulantinnen.
+<lb/>Schon im Frühjahr dieses Jahres wurde vom Comitee be=
+<lb/>schlossen eine Verloosung zur Abtragung der Schulden des
+<lb/>St Josephhospitals zu veranstalten. Herr Bischof gab zu die=
+<lb/>sem Unternehmen Muth. Es wurden 2 Stück Feld, 2 goldene,
+<lb/>14 silberne Uhren, einen silb. Einsatz, eine Nähmaschine und
+<lb/>25 Stück Vieh und 150 kleinere Gegenstände als Gewinne be=
+<lb/>stimmt u. zu deßhalb 5000 Loosen gedruckt, die die Schwestern
+<lb/>theilweise in Lafayette, Logonsport, Peru u. Huntington
+<lb/>u. Fort Wayne unterbrachten. Die übrigen verkauften die
+<lb/>Herrn des Comitees u. Privatleute. Die deutschen besonders
+<lb/>zeigten recht thätigen Eifer.
+<lb/>Father Shaefer verließ den 8. August das hospital u. hatten
+<lb/>wir von da an wieder in die Pfarrkirche zu gehen.
+<lb/>Den 1ten Juni stellte der hl. Vater [das Breve??] aus, in welchem er die
+<lb/>Genossenschaft der a. D. J. Chr. u. ihre Constitutionen guthieß;
+<lb/>auch die Schwestern in Fort-Wayne, überhaupt in Amerika,
+<lb/>feierten das Dankfest den 15. August 1870.
+<lb/>Die Fair, die vom 15-24 Juni für das Hospital gehalten wurde,
+<lb/>fiel gut aus; es wurden ungefähr 7000 Thaler frei gemacht
+<lb/>M. Rosa hielt ihre Visitation zu Havelock u. H. Kassel im
+<lb/>Oktober, sie fand die Schwestern wohl u. thätig im Berufe.
+<pb n="9"/>
+<lb/>Im Monat Oktober wurden 5000 Thaler von der Haus=
+<lb/>schuld abgetragen; die übrigen 2000 Thlr, gewonnen bei der
+<lb/>Fair, wurden zur bessern Hauseinrichtung verwendet.
+<lb/>Den 28ten Oktober weihte F. Koenig das Josephhospital
+<lb/>ganz still ein.
+<lb/>Die Schwestern zu Havelock erhielten in ihrer Hauska=
+<lb/>pelle das Allerheiligste Sakrament den 24ten Novem=
+<lb/>ber, dem Feste des hl. Johannes vom Kreuz. F. Michels
+<lb/>las die erste hl. Messe - u. nahm die Einsetzung vor,
+<lb/>der auch die Provinzialoberin beiwohnte.
+<lb/>Im November erhielten wir wieder, die im vorigen Jahre
+<lb/>gehabten kranken Priester, F. Bartoss u. F. Schaefer,
+<lb/>und hatten täglich hl. Messe in der Hauskapelle.
+<lb/>F. Bartoss vermachte den Schwestern 900 Thalter, liest
+<lb/>jeden Sonntag u. Feiertag die hl. Messe für die Schwes=
+<lb/>tern u. Wohlthäter des Hauses u. monatlich eine für
+<lb/>die zuletzt verstorbene Schwester - Nach seinem Tode
+<lb/>haben die Schwestern keine andere Pflicht als jähr=
+<lb/>lich 3 hl. Messen für ihn, seine Familie u. Wohlthäter
+<lb/>lesen zu lassen. (Letztere Verpflichtung ist von ihm selbst aufgehoben).
+<lb/>Im Jahre 1870 wurden 147 Kranke im Hospitale u.
+<lb/>16 in der Stadt verpflegt und 229 Nachtwachen ge=
+<lb/>leistet. Die Mädchenschule wurde uns im Mai definitiv
+<lb/>übergetragen nach dem Tode der Frl. Cle. Koenig, bisherigen
+<lb/>Lehrerin.
+<lb/>(Da die Schwestern für ein tausend Thaler Loosen selbst ver=
+<lb/>kauften, so sind diese Eigenthum der Schwestern u. bei einem
+<lb/>etwaigen Weggehen von den Herrn des Commitees zurück zu
+<lb/>fordern).
+</p>
+      </body>
+  </text>
+</TEI>
