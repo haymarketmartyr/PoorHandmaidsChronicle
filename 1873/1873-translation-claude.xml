@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="sub">English translation</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <persName>Douglas H. Garrison</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <persName>Douglas H. Garrison</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI (English translation)</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <persName>Douglas H. Garrison</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued">2026</date>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>English translation of the German transcription of the same chronicle entry (CHJC_100-14, Year 1873). The manuscript is described below.</bibl>
+            <msDesc xml:id="placeholder">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno type="shelfmark">CHJC_100-14, p. 25, Year 1873</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1873</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper">
+                        <extent>3 pages</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <segmentation>
+               <p>The translation follows the translator's paragraphing: each line division of the translator's text is a paragraph (<gi>p</gi>). The line breaks of the manuscript are not reproduced; page breaks (<gi>pb</gi>) correspond to those of the German transcription (pages 25–27).</p>
+            </segmentation>
+            <correction>
+               <p>Apparent slips in the German source, marked with <gi>sic</gi> in the transcription, are not reproduced in the translation. The translation is otherwise given as supplied by the translator.</p>
+            </correction>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> (or <att>from</att>/<att>to</att>) in ISO 8601 form. Where the source gives no year or month, it is inferred from context. Relative dates ("the same day", "the following day", "of the same month") are resolved from the preceding date. A date that is only approximate or whose referent is not certain carries <att>cert</att>="medium", as in the transcription. Amounts of money are tagged with <att>unit</att>="dollar".</p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>The sisters take over the care of St. Paul's Church and open a new branch in Avilla.</p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="de">German</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="prudentia">
+                  <persName>Prudentia</persName>
+                  <occupation>Provincial superior (Provinzial-Oberin)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="dwenger_joseph">
+                  <persName>Joseph Dwenger</persName>
+                  <occupation>Bishop of Fort Wayne (1872–1893)</occupation>
+               </person>
+               <person xml:id="koenig_henry">
+                  <persName>Koenig</persName>
+                  <occupation>Priest; gave the sisters a weekly conference from about 13 February 1873; led the retreat of 8–14 June 1873; accompanied the founding party to Avilla</occupation>
+               </person>
+               <person xml:id="barthos">
+                  <persName>Barthos</persName>
+                  <persName type="variant">Bartoss</persName>
+                  <death when="1872-01-28"/>
+                  <occupation>Priest; bequeathed 900 dollars to the congregation</occupation>
+               </person>
+               <person xml:id="geidel_john">
+                  <persName>Giedel</persName>
+                  <death when="1873-05-21"/>
+                  <occupation>Pastor in New heaven; sick priest cared for by the sisters from 18 March 1873; died 21 May 1873</occupation>
+               </person>
+               <person xml:id="borg_theodore">
+                  <persName>Borg</persName>
+                  <occupation>Sick priest received by the sisters on 29 May 1873</occupation>
+               </person>
+               <person xml:id="facunda">
+                  <persName>Facunda</persName>
+                  <persName type="variant">Fakunda</persName>
+                  <occupation>Superior of the new branch at Avilla (from 28 August 1873)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="ermelinde">
+                  <persName>Ermelinde</persName>
+                  <occupation>Nursed Father Giedel from 18 March 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="apolonia">
+                  <persName>Apolonia</persName>
+                  <occupation>Nursed Father Giedel from 18 March 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="leonarda">
+                  <persName>Leonarda</persName>
+                  <occupation>Arrived from Germany on 5 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="regis">
+                  <persName>Regis</persName>
+                  <occupation>Arrived from Germany on 5 June 1873; sent to Hessen-Cassel on 7 July 1873; to Avilla on 28 August 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bertha">
+                  <persName>Bertha</persName>
+                  <occupation>Arrived from Germany on 5 June 1873; sent to Havelock</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="ildephonsa">
+                  <persName>Ildephonsa</persName>
+                  <occupation>Arrived from Germany on 5 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="irene">
+                  <persName>Irene</persName>
+                  <occupation>Arrived from Germany on 5 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="regula">
+                  <persName>Regula</persName>
+                  <occupation>Arrived from Germany on 5 June 1873; sent to Havelock</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="paschalis">
+                  <persName>Paschalis</persName>
+                  <occupation>Arrived from Germany on 5 June 1873; sent to Havelock</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="wenefrida">
+                  <persName>Wenefrida</persName>
+                  <persName type="variant">Winfreda</persName>
+                  <occupation>Arrived from Germany on 5 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="ansbertha">
+                  <persName>Ansbertha</persName>
+                  <occupation>Arrived from Germany on 5 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eulogia">
+                  <persName>Eulogia</persName>
+                  <occupation>Sister from Havelock; superior at Hessen-Cassel from 17 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bella">
+                  <persName>Bella</persName>
+                  <occupation>Sister from Havelock; moved to Hessen-Cassel on 17 June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="joseph">
+                  <persName>Joseph</persName>
+                  <occupation>Sister at Hessen-Cassel; professed vows in June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="mary_aloysia">
+                  <persName>Mary Voelker</persName>
+                  <persName type="religious">M. Aloysia</persName>
+                  <occupation>Postulant; clothed in June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="mary_caecilia">
+                  <persName>Philomene Friedle</persName>
+                  <persName type="variant">Philomene Friedl</persName>
+                  <persName type="religious">M. Caecilia</persName>
+                  <occupation>Postulant; clothed in June 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="clarentia">
+                  <persName>Clarentia</persName>
+                  <persName type="variant">Carentia</persName>
+                  <occupation>Sent to Havelock on 14 June 1873; to Avilla on 28 August 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="lucia">
+                  <persName>Lucia</persName>
+                  <persName type="variant">Luzia</persName>
+                  <occupation>Ill with typhoid fever from 2 August until about 15 September 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="henrika">
+                  <persName>Henrika</persName>
+                  <occupation>Ill with nervous fever from 5 September until about 8 October 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="blanka">
+                  <persName>Blanka</persName>
+                  <death when="1873-10-10"/>
+                  <occupation>Superior of the branch at Havelock; died 10 October 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="hyazintha">
+                  <persName>Hyacinthe</persName>
+                  <persName type="variant">Hyazintha</persName>
+                  <occupation>Superior at Havelock from 10 October 1873</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital and provincial motherhouse in Fort Wayne</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="havelock">
+                  <placeName>Havelock</placeName>
+               </place>
+               <place xml:id="hessen_cassel">
+                  <placeName>Hessen-Cassel</placeName>
+               </place>
+               <place xml:id="avilla">
+                  <placeName>Avilla</placeName>
+               </place>
+               <place xml:id="new_heaven">
+                  <placeName>New heaven</placeName>
+               </place>
+               <place xml:id="germany">
+                  <placeName>Germany</placeName>
+               </place>
+               <place xml:id="st_pauls_church">
+                  <placeName>St. Paulus-Kirche</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-24">Encoding of the English translation completed with AI assistance (Claude): header aligned with the 1873 German transcription (lists of persons, organisations and places; editorial declaration); entity, date and measure tagging added with the identifiers of the transcription; each line division of the translator's text made a paragraph; page breaks numbered 25–27 as in the transcription; one full stop added after "in our chapel". Points where the translation differs from the transcription are flagged with XML comments in the text. To be verified by the translator.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="en">
+      <body>
+         <p><pb n="25"/><date when="1873">1873</date></p>
+         <p>On <date when="1873-01-13">January 13th</date>, Mother <rs type="person" ref="#prudentia">Prudentia</rs> traveled to <rs type="place" ref="#havelock">Havelock</rs>, where she held her visitation until the <date when="1873-01-18">18th of that month</date>.</p>
+         <p>On <date when="1873-02-06">February 6th</date>, we received the sum of <measure quantity="900" unit="dollar" commodity="currency">$900</measure>, which had been bequeathed to the <rs type="org" ref="#adjc">congregation</rs> by the late most reverend Father <rs type="person" ref="#barthos">Barthos</rs>, who died on <date when="1872-01-28">January 28, 1872</date>.</p> 
+            <p>On <date when="1873-03-06">March 6th</date>, Mother <rs type="person" ref="#prudentia">Prudentia</rs> brought Sister <rs type="person" ref="#facunda">Facunda</rs> to <rs type="place" ref="#havelock">Havelock</rs> and returned on the <date when="1873-03-09">9th of that month</date>.</p>
+         <p>Around <date when="1873-02-13" cert="medium">February 13th</date>, the most reverend Father <rs type="person" ref="#koenig_henry">Koenig</rs> tried to hold a weekly conference for us. The most reverend <rs type="person" ref="#dwenger_joseph">Bishop</rs> also honored us with his visit on <date when="1873-03-11">March 11th</date> and on this occasion expressed his satisfaction with everything. Likewise, he offered to hold a weekly address for us whenever possible for him and began doing so already on the <date when="1873-03-18">18th of the same month</date>.</p>
+         <p>On the <date when="1873-03-18">same day</date>, a child around two weeks old was baptized here in the <rs type="org" ref="#st_josephs_hospital">hospital</rs>. Its mother died under the care of the sisters, leaving the child orphaned. Likewise, on <date when="1873-03-25">March 25th</date>, two adult female patients received the holy sacrament of baptism and professed their faith.</p>
+         <p>On the <date when="1873-03-19">19th of that month</date>, this county granted <rs type="org" ref="#st_josephs_hospital">St. Joseph's Hospital</rs> <measure quantity="5" unit="dollar" commodity="currency">5 Drs.</measure> weekly for the care of each poor sick person.</p>
+         <p>From <date when="1873-03-18">March 18th</date> on, Sister <rs type="person" ref="#ermelinde">Ermelinde</rs> and <rs type="person" ref="#apolonia">Apolonia</rs> alternately cared for the most reverend Father <rs type="person" ref="#geidel_john">Giedel</rs>, pastor of <rs type="place" ref="#new_heaven">New Heaven</rs>, who died on <date when="1873-05-21">May 21st</date> as a result of a chest ailment.</p>
+         <pb n="26"/>
+         <p>On <date when="1873-05-29">May 29th</date> we received a second sick priest, by the name of Fath. <rs type="person" ref="#borg_theodore">Borg</rs>.</p>
+         <p>On <date when="1873-06-05">June 5th</date>, 9 sisters arrived from <rs type="place" ref="#germany">Germany</rs>, named Sister <rs type="person" ref="#leonarda">Leonarda</rs>, <rs type="person" ref="#regis">Regis</rs>, <rs type="person" ref="#bertha">Bertha</rs>, <rs type="person" ref="#ildephonsa">Ildephonsa</rs>, <rs type="person" ref="#irene">Irene</rs>, <rs type="person" ref="#regula">Regula</rs>, <rs type="person" ref="#paschalis">Paschalis</rs>, <rs type="person" ref="#wenefrida">Wenefrida</rs> and <rs type="person" ref="#ansbertha">Ansbertha</rs>.</p>
+         <p>From <date from="1873-06-08" to="1873-06-14">June 8th–14th</date>, the most reverend Fath. <rs type="person" ref="#koenig_henry">Koenig</rs> held a retreat in the provincial motherhouse here, in which almost all the sisters who had been working here took part, as well as Srs. <rs type="person" ref="#eulogia">Eulogia</rs> and <rs type="person" ref="#bella">Bella</rs> from <rs type="place" ref="#havelock">Havelock</rs> and Sr. <rs type="person" ref="#joseph">Joseph</rs> from <rs type="place" ref="#hessen_cassel">Hessen-Cassel</rs>. The retreat concluded with the investiture of two postulants and the profession of vows of Sr. <rs type="person" ref="#joseph">Joseph</rs>. The postulant <rs type="person" ref="#mary_aloysia">Mary Voelker</rs> received the name Sr. <rs type="person" ref="#mary_aloysia">M. Aloysia</rs> and <rs type="person" ref="#mary_caecilia">Philomene Friedl</rs> received the name <rs type="person" ref="#mary_caecilia">M. Caecilia</rs>. The most reverend Lord <rs type="person" ref="#dwenger_joseph">Bishop</rs> himself conducted the ceremony.</p>
+         <p>On the <date when="1873-06-14" cert="medium">same day</date>, Srs. <rs type="person" ref="#clarentia">Clarentia</rs>, <rs type="person" ref="#bertha">Bertha</rs>, <rs type="person" ref="#regula">Regula</rs> and <rs type="person" ref="#paschalis">Paschalis</rs> departed for <rs type="place" ref="#havelock">Havelock</rs>.</p>
+         <p>On <date when="1873-06-17">June 17th</date>, the venerable Mother <rs type="person" ref="#prudentia">Prudentia</rs> brought the two sisters <rs type="person" ref="#eulogia">Eulogia</rs> and <rs type="person" ref="#bella">Bella</rs> to <rs type="place" ref="#hessen_cassel">Hessen-Cassel</rs>; the former as superior.</p>
+         <p>From <date from="1873-06-21" to="1873-06-25">June 21st to 25th</date>, she held her visitation in <rs type="place" ref="#havelock">Havelock</rs>.</p>
+         <p>On <date when="1873-07-01">July 1st</date> we took over the care of <rs type="place" ref="#st_pauls_church">St. Paul's Church</rs>.</p>
+         <p>From <date when="1873-07-03">July 3rd</date> on, we held a collection in the surrounding area for the benefit of our house.</p>
+         <p>On <date when="1873-07-07">July 7th</date>, Sister <rs type="person" ref="#regis">Regis</rs> traveled to <rs type="place" ref="#hessen_cassel">Hessen-Cassel</rs> as the third sister. On <date when="1873-07-11">July 11th</date> we received a foundling child, who the <date when="1873-07-12">following day</date> received Holy Baptism in our chapel.</p>
+         <pb n="27"/>
+         <p>On <date when="1873-08-28">August 28</date>, the reverend Provincial Superior Mother <rs type="person" ref="#prudentia">Prudentia</rs>, along with the most reverend Father <rs type="person" ref="#koenig_henry">Koenig</rs>, accompanied Sisters <rs type="person" ref="#facunda">Facunda</rs>, <rs type="person" ref="#regis">Regis</rs>, and <rs type="person" ref="#clarentia">Clarentia</rs> to <rs type="place" ref="#avilla">Avilla</rs>, where a new branch mission was established, with the former serving as Superior. The Sisters took charge of the school there, as well as the care of the church and, as much as possible, the nursing of the sick in the community.</p>
+         <p>On <date when="1873-08-02">August 2</date>, Sister <rs type="person" ref="#lucia">Luzia</rs> fell ill and did not recover from typhoid fever until around <date when="1873-09-15">September 15</date>.</p>
+         <p>Likewise, Sister <rs type="person" ref="#henrika">Henrika</rs> was afflicted with nervous fever on <date when="1873-09-05">September 5</date> and recovered by approximately <date when="1873-10-08">October 8</date>.</p>
+         <p>On <date when="1873-10-01">October 1</date>, the reverend Provincial Superior Mother <rs type="person" ref="#prudentia">Prudentia</rs> traveled to <rs type="place" ref="#havelock">Havelock</rs>, where she conducted her visitation until the <date when="1873-10-04">4th of the same month</date>.</p>
+         <p>On <date when="1873-10-10">October 10</date>, it pleased God to call Sister <rs type="person" ref="#blanka">Blanka</rs>, Superior of the <rs type="place" ref="#havelock">Havelock</rs> branch, to a better life hereafter.</p>
+         <p>That <date when="1873-10-10">same day</date>, Sister <rs type="person" ref="#hyazintha">Hyazintha</rs> set out for <rs type="place" ref="#havelock">Havelock</rs> and assumed the position of Superior there.</p>
+         <p>On <date when="1873-10-19">October 19</date>, the reverend Provincial Superior Mother <rs type="person" ref="#prudentia">Prudentia</rs> conducted her visitation in <rs type="place" ref="#hessen_cassel">Hessen-Cassel</rs>. Likewise on <date when="1873-11-13">November 13</date> in <rs type="place" ref="#avilla">Avilla</rs>.</p>
+         <p>In the course of the year <date when="1873">1873</date>, <measure quantity="9" unit="patients">9 sick individuals</measure> were cared for externally and <measure quantity="265" unit="patients">265</measure> in the hospital. Of these, recovered: <measure type="recovered" quantity="127" unit="patients">127</measure> improved: <measure type="improved" quantity="40" unit="patients">40</measure> uncured: <measure type="unhealed" quantity="17" unit="patients">17</measure> died: <measure type="died" quantity="40" unit="patients">40</measure> and remaining: <measure type="remaining" quantity="41" unit="patients">41</measure> –––– <measure type="total" quantity="265" unit="patients">265</measure></p>
+      </body>
+   </text>
+</TEI>
