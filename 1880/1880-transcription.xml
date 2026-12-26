@@ -77,6 +77,9 @@
             </tagsDecl>
         </encodingDesc>
         <profileDesc>
+            <abstract>
+                <p>Four sisters attempt to found a branch in Erie but fail, while the sisters take over schools in Mishawaka and Quincy.</p>
+            </abstract>
             <creation>
                 <date when="1880">1880</date>
                 <placeName ref="#fort-wayne">Fort Wayne, Indiana</placeName>

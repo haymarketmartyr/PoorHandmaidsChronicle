@@ -62,10 +62,12 @@
             </msDesc>
          </sourceDesc>
       </fileDesc>
+      <profileDesc>
+         <abstract>
+            <p>The sisters move into Retreat St. Amalia in Donaldson, Indiana.</p>
+         </abstract>
+      </profileDesc>
   </teiHeader>
-   <facsimile>
-      <graphic url = "https://drive.google.com/drive/folders/1JPM4bMXkqDQSvC553VSPSwbkG6t1K8dV"/>
-   </facsimile>
   <text>
       <body>
        <p><pb n="269"/><date when="1922">1922</date>

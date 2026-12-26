@@ -77,6 +77,9 @@
             </tagsDecl>
         </encodingDesc>
         <profileDesc>
+            <abstract>
+                <p>The sisters in Fort Wayne deal smallpox outbreaks and found a branch in St. Libory, Illinois; Dernbach's first chaplain, Johann Jakob Wittayer, dies.</p>
+            </abstract>
             <creation>
                 <date when="1881">1881</date>
                 <placeName ref="#fort-wayne">Fort Wayne, Indiana</placeName>
@@ -105,8 +108,9 @@
                     <person xml:id="ancilla">
                         <persName>Sister Ancilla</persName>
                     </person>
-                    <person xml:id="wittayer">
-                        <persName>Wittayer</persName>
+                    <person xml:id="wittayer_johann_jakob">
+                        <persName>Johann Jakob Wittayer</persName>
+                        <note>The first chaplain of Katharina Kasper's community of Poor Handmaids in Dernbach, Germany.</note>
                     </person>
                     <person xml:id="henrika">
                         <persName>Sister Henrika</persName>
@@ -228,7 +232,7 @@
                     <lb/>Den <date when="1881-07-09">9. <hi rendition="#cursive">Juli</hi></date> trat die traurige Nachricht hier ein, von dem
                     <lb/>in <rs type="place" ref="#europa">Europa</rs> bereits am <date when="1881-06-09">9. <hi rendition="#cursive">Juni</hi></date> erfolgten Tode des allgemein
                     <lb/>Hochverehrten H. Geistlichen Rathes u. unseres Bischöflichen Com-
-                    <lb/>missarius <rs type="person" ref="#wittayer" rendition="#cursive">Wittayer</rs><note type="annotation">Wittayer is identified in the chronicle as an ecclesiastical councilor and episcopal commissary of the congregation. An episcopal commissary exercises duties delegated by a bishop.</note>, dessen Verlust von sämmtlichen Schwestern
+                    <lb/>missarius <rs type="person" ref="#wittayer_johann_jakob" rendition="#cursive">Wittayer</rs><note type="annotation">Wittayer is identified in the chronicle as an ecclesiastical councilor and episcopal commissary of the congregation. An episcopal commissary exercises duties delegated by a bishop.</note>, dessen Verlust von sämmtlichen Schwestern
                     <lb/>namentlich von Seiten derer, welche Sr. Hochwürden persönlich
                     <lb/>zu kennen das Glück gehabt, tief betrauert wurde.
                     <lb/>Den <date when="1881-06-28">28. <hi rendition="#cursive">Juni</hi></date> wurde nach hiesigem Gelde noch eine Summe
