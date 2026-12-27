@@ -1,100 +1,251 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-    <teiHeader>
-        <fileDesc>
-            <titleStmt>
-                <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
-                <respStmt>
-                    <resp>Transcribed by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-                <respStmt>
-                    <resp>Translated by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-                <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
-                <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
-            </titleStmt>
-            <editionStmt>
-                <edition>Digital Edition according to TEI</edition>
-                <respStmt>
-                    <resp>TEI coding by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-            </editionStmt>
-            <publicationStmt>
-                <publisher>
-                    <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
-                    <ptr target="https://archives.nd.edu/"/>
-                </publisher>
-                <date when="2026" type="issued"/>
-                <distributor>University of Notre Dame Archives</distributor>
-                <availability status="restricted">
-                    <licence>Placeholder</licence>
-                </availability>
-            </publicationStmt>
-            <sourceDesc>
-                <msDesc xml:id="chjc_100_14_1881" xml:lang="de">
-                    <msIdentifier>
-                        <settlement>Notre Dame, IN</settlement>
-                        <repository>University of Notre Dame Archives</repository>
-                        <idno>CHJC_100-14, pp. 63-67, Year 1881</idno>
-                    </msIdentifier>
-                    <head>
-                        <title type="entry">Chronicle Entry for the Year 1881</title>
-                    </head>
-                    <msContents>
-                        <textLang mainLang="de">German</textLang>
-                    </msContents>
-                    <physDesc>
-                        <objectDesc form="chronicle_entry">
-                            <supportDesc material="paper">
-                                <extent>5 pages, including 1 blank page</extent>
-                            </supportDesc>
-                        </objectDesc>
-                    </physDesc>
-                </msDesc>
-            </sourceDesc>
-        </fileDesc>
-    </teiHeader>
-    <text xml:lang="en">
-        <body>
-            <p><pb n="63"/>1881
-On the 22nd of January, a small child who had been entrusted to our care received Holy Baptism in our chapel.
-On the 11th of February, Sister Elisabeth fell ill with smallpox. The disease quickly took on a critical character and worsened to such an extent that she fell asleep in the Lord as a result on the 24th of the same month.
-Likewise, on the 4th of March, a postulant, and a few days later a novice named Sister Katharina, along with two postulants and three of our patients, were afflicted by this disease. At the same time, the illness was widespread here in the city. Because it was feared that the disease would continue to spread, there was a pressing demand to prepare the existing pest house. Mayor Zollinger handed complete responsibility for its preparation over to us, and he joyfully accepted our offer to nurse those stricken by the disease there.
-The necessary preparations were immediately made. As early as the 15th of March, three of our patients and a Sister who had suffered a mild attack of the illness were moved to the aforementioned house, accompanied by another Sister assigned to care for them. On the 18th of March, a man from the city who had also been stricken with smallpox arrived there as well.
-On the 26th of March, a payment of $1,482.40 in local currency was made toward the principal borrowed in 1876 from the Motherhouse in Dernbach.
-Similarly, on the 6th of May, another sum of $1,360.00 was paid off.
-<pb n="64"/>By the 24th of April, all of our smallpox patients had fully recovered.
-On the 7th of June, Reverend Sister Aurelia arrived here from Europe as a visitatrix, accompanied by Sister Ancilla. She remained here until the 17th of June, when she traveled to Chicago with our Reverend Mother Prudentia to continue her visitation there.
-From the 19th to the 25th of the same month, a retreat was held in Chicago. At its conclusion, four Sisters renewed their holy vows, and three professed their perpetual vows.
-On the 1st of July, our Sisters left the branch mission in Shelbyville, as there was a lack of sufficient apostolic work there.
-On the 9th of July, the sad news arrived here of the death in Europe, which had already occurred on the 9th of June, of the universally revered Reverend Ecclesiastical Councilor and our Episcopal Commissary, Wittayer. His loss was deeply mourned by all the Sisters, especially by those who had the good fortune to know His Reverence personally.
-On the 28th of June, a further sum of $2,150.90 in local currency was paid toward the principal borrowed from the Motherhouse in Dernbach.
-From the 20th to the 26th of July, a retreat took place here in the Provincial Motherhouse. At its conclusion, seven postulants received the habit, five novices professed their holy vows, four Sisters renewed theirs, and five professed their perpetual vows.
-On the 30th of the same month, we took over a <pb n="65"/> new foundation in St. Libory, Diocese of Alton, State of Illinois. The Sisters who departed for this mission were Sister Henrika as Superior, Sisters Irene and Isabella as teaching Sisters, and Sisters Katharina and Lucia as nursing Sisters. The apostolic work of the Sisters there consists of a two-class school, the care of the church and church linens, and private home nursing.
-On the 29th of August, Reverend Sister Aurelia returned from her visitation journey to the Provincial Motherhouse here. Then, on the 11th of September, accompanied by Sister Corona, she began her return journey to Europe.
-During the months of October and November, this city was once again afflicted by smallpox, even more severely than before. As a result, it became necessary to enlarge the existing smallpox hospital. The city authorities once again entrusted us with the complete preparation of this building, and our Sisters were requested to take over the nursing care of the smallpox patients. Since the necessary preparations were completed by the 2nd of December, the aforementioned house was opened on that day, and two of our Sisters, along with a postulant, went there for this purpose. That very same day, four patients were brought in for care. Their numbers steadily increased, so two more Sisters soon had to be sent to assist those already working there. By the 31st of December, the number of patients who had been admitted and cared for in the said house totaled 27, of whom 9 died, 7 recovered, and 11 more <pb n="66"/> remained there for the time being until their complete recovery.
-Toward the end of November, one of our postulants in Chicago, named Margaret Fitzpatrick, fell ill with smallpox and subsequently died there on the 13th of December.
-On the 31st of December, another portion of the principal borrowed from the Motherhouse in Dernbach was paid off, amounting to $2,095.00 in American currency.
-Over the course of the year 1881, 18 operations and 6 amputations were performed in the hospital here.
-Throughout the year, 22 patients were nursed in private homes, 27 in the smallpox house entrusted to us, and 220 in the hospital.
-Of the latter:
-Recovered: 116
-Improved: 31
-Uncured: 25
-Died: 17
-And still remaining: 31
-Total: 220.
-<pb n="67"/>
-            </p>
-        </body>
-    </text>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="sub">English translation</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI (English translation)</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued">2026</date>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>English translation of the German transcription of the same chronicle entry (CHJC_100-14, Year 1881). The manuscript is described below.</bibl>
+            <msDesc xml:id="chjc_100_14_1881">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno type="shelfmark">CHJC_100-14, pp. 63-67, Year 1881</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1881</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper">
+                        <extent>5 pages, including 1 blank page</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <segmentation>
+               <p>The translation follows the translator's paragraphing. The line breaks of the manuscript are not reproduced; page breaks (<gi>pb</gi>) correspond to those of the German transcription (pages 63–66; page 67 is blank).</p>
+            </segmentation>
+            <correction>
+               <p>Apparent slips in the German source, marked with <gi>sic</gi> in the transcription, are not reproduced in the translation. The translation is otherwise given as supplied by the translator.</p>
+            </correction>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> (or <att>from</att>/<att>to</att>) in ISO 8601 form. Where the source gives no year or month, it is inferred from context. Relative dates ("of the same month", "the following day") are resolved from the preceding date. A date that is only approximate carries <att>cert</att>="medium". Amounts of money are tagged with <att>unit</att>="dollar"; counts of patients with <att>unit</att>="patients", and the closing statistics are typed with <att>type</att>, as in the transcription.</p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>The sisters in Fort Wayne deal with smallpox outbreaks and found a branch in St. Libory, Illinois; Wittayer, the first chaplain of the community at Dernbach, dies.</p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="de">German</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="prudentia">
+                  <persName>Prudentia</persName>
+                  <occupation>Provincial superior (Provinzial-Oberin)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="elisabeth">
+                  <persName>Elisabeth</persName>
+                  <death when="1881-02-24"/>
+                  <occupation>Sister; died of smallpox on 24 February 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="katharina">
+                  <persName>Katharina</persName>
+                  <occupation>Novice; fell ill with smallpox in March 1881; sent to St. Libory on 30 July 1881 as a nurse</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="zollinger">
+                  <persName>Zollinger</persName>
+                  <occupation>Mayor of Fort Wayne</occupation>
+               </person>
+               <person xml:id="aurelia_1881">
+                  <persName>Aurelia</persName>
+                  <occupation>Visitatrix from Europe; in Fort Wayne from 7 June to 11 September 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="ancilla">
+                  <persName>Ancilla</persName>
+                  <occupation>Accompanied the visitatrix Aurelia to Fort Wayne</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="wittayer_johann_jakob">
+                  <persName>Wittayer</persName>
+                  <death when="1881-06-09"/>
+                  <occupation>Ecclesiastical councilor (Geistlicher Rath) and episcopal commissary of the congregation; first chaplain of the community at Dernbach; died 9 June 1881</occupation>
+                  <note>The first chaplain of Katharina Kasper's community of Poor Handmaids in Dernbach, Germany.</note>
+               </person>
+               <person xml:id="henrika">
+                  <persName>Henrika</persName>
+                  <occupation>Superior of the new branch at St. Libory from 30 July 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="irene">
+                  <persName>Irene</persName>
+                  <occupation>Teacher at St. Libory from 30 July 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="isabella">
+                  <persName>Isabella</persName>
+                  <occupation>Teacher at St. Libory from 30 July 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="lucia">
+                  <persName>Lucia</persName>
+                  <occupation>Nurse at St. Libory from 30 July 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="corona">
+                  <persName>Corona</persName>
+                  <occupation>Accompanied the visitatrix Aurelia on her return to Europe on 11 September 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="fitzpatrick_maarg">
+                  <persName>Maarg. Fitzpatrick</persName>
+                  <persName type="variant">Margaret Fitzpatrick</persName>
+                  <death when="1881-12-13"/>
+                  <occupation>Postulant in Chicago; died of smallpox on 13 December 1881</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital and provincial motherhouse in Fort Wayne</desc>
+               </org>
+               <org xml:id="diocese_alton">
+                  <orgName>Diözese Alton</orgName>
+                  <desc>Diocese of Alton</desc>
+               </org>
+               <org xml:id="fort_wayne_city_authorities">
+                  <orgName>Stadt-Behörde</orgName>
+                  <desc>Municipal authorities of Fort Wayne</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="fort_wayne">
+                  <placeName>Fort Wayne</placeName>
+               </place>
+               <place xml:id="fort_wayne_motherhouse">
+                  <placeName>Provinzial-Mutterhaus, Fort Wayne</placeName>
+               </place>
+               <place xml:id="chicago">
+                  <placeName>Chicago</placeName>
+               </place>
+               <place xml:id="europe">
+                  <placeName>Europe</placeName>
+               </place>
+               <place xml:id="dernbach">
+                  <placeName>Dernbach</placeName>
+               </place>
+               <place xml:id="dernbach_motherhouse">
+                  <placeName>General-Mutterhaus, Dernbach</placeName>
+               </place>
+               <place xml:id="fort_wayne_pest_house">
+                  <placeName>Blattern-Haus (smallpox isolation hospital), Fort Wayne</placeName>
+               </place>
+               <place xml:id="shelbyville">
+                  <placeName>Shelbyville</placeName>
+               </place>
+               <place xml:id="st_libory">
+                  <placeName>St. Libory, Illinois</placeName>
+               </place>
+               <place xml:id="illinois">
+                  <placeName>Illinois</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-26">Encoding of the English translation completed with AI assistance (Claude): header aligned with the 1881 German transcription (lists of persons, organisations and places; editorial declaration); entity, date and measure tagging added with the identifiers of the transcription; page breaks 63–66 as in the transcription; stray lb elements between paragraphs removed and the translator's statistics lines made paragraphs with typed measures. To be verified by the translator.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="en">
+      <body>
+         <p><pb n="63"/><date when="1881">1881</date></p>
+         <p>On the <date when="1881-01-22">22nd of January</date>, a small child who had been entrusted to our care received Holy Baptism in our chapel.</p>
+         <p>On the <date when="1881-02-11">11th of February</date>, Sister <rs type="person" ref="#elisabeth">Elisabeth</rs> fell ill with smallpox. The disease quickly took on a critical character and worsened to such an extent that, as a result, she fell asleep in the Lord on the <date when="1881-02-24">24th of the same month</date>.</p>
+         <p>Likewise, on the <date when="1881-03-04">4th of March</date>, a postulant, and a few days later a novice named Sister <rs type="person" ref="#katharina">Katharina</rs>, along with two postulants and three of our patients, were afflicted by this disease. At the same time, the illness was widespread here in the <rs type="place" ref="#fort_wayne">city</rs>. Because it was feared that the disease would continue to spread, there was a pressing demand to prepare the existing <rs type="place" ref="#fort_wayne_pest_house">pest house</rs>. Mayor <rs type="person" ref="#zollinger">Zollinger</rs> handed complete responsibility over to us, and he joyfully accepted our offer to nurse those stricken by the disease there.
+The necessary preparations were immediately made, and already on the <date when="1881-03-15">15th of March</date>, three of our patients and a sister who had suffered a mild case of the illness were moved to the <rs type="place" ref="#fort_wayne_pest_house">aforementioned house</rs>, accompanied by another sister assigned to care for them. On the <date when="1881-03-18">18th of March</date>, a man from the <rs type="place" ref="#fort_wayne">city</rs> who had also been stricken with smallpox arrived there as well.</p>
+         <p>On the <date when="1881-03-26">26th of March</date>, a payment of <measure quantity="1482.40" unit="dollar" commodity="currency">$1,482.40</measure> in local currency was made toward the principal borrowed in <date when="1876">1876</date> from the <rs type="place" ref="#dernbach_motherhouse">Motherhouse</rs> in <rs type="place" ref="#dernbach">Dernbach</rs>.</p>
+         <p>Similarly, on the <date when="1881-05-06">6th of May</date>, another sum of <measure quantity="1360.00" unit="dollar" commodity="currency">$1,360.00</measure> was paid off.</p>
+         <pb n="64"/>
+         <p>By the <date when="1881-04-24">24th of April</date>, all of our smallpox patients had fully recovered.</p>
+         <p>On the <date when="1881-06-07">7th of June</date>, the reverend Sister <rs type="person" ref="#aurelia_1881">Aurelia</rs> arrived here from <rs type="place" ref="#europe">Europe</rs> as a visitator, accompanied by Sister <rs type="person" ref="#ancilla">Ancilla</rs>. She remained here until the <date when="1881-06-17">17th of June</date>, when she traveled to <rs type="place" ref="#chicago">Chicago</rs> with our Reverend Mother <rs type="person" ref="#prudentia">Prudentia</rs> to continue her visitation there.</p>
+         <p>From the <date from="1881-06-19" to="1881-06-25">19th to the 25th of the same month</date>, a retreat was held in <rs type="place" ref="#chicago">Chicago</rs>; at its conclusion, four sisters renewed their holy vows, and three professed their perpetual vows.</p>
+         <p>On the <date when="1881-07-01">1st of July</date>, our sisters left the branch mission in <rs type="place" ref="#shelbyville">Shelbyville</rs>, as there was a lack of sufficient work there.</p>
+         <p>On the <date when="1881-07-09">9th of July</date>, the sad news arrived here of the death, which had already occurred in <rs type="place" ref="#europe">Europe</rs> on the <date when="1881-06-09">9th of June</date>, of the universally revered Reverend Ecclesiastical Councilor and our Episcopal Commissary, <rs type="person" ref="#wittayer_johann_jakob">Wittayer</rs>. His loss was deeply mourned by all the sisters, especially by those who had the good fortune to know His Reverence personally.</p>
+         <p>On the <date when="1881-06-28">28th of June</date>, a further sum of <measure quantity="2150.90" unit="dollar" commodity="currency">$2,150.90</measure> in local currency was paid toward the principal borrowed from the <rs type="place" ref="#dernbach_motherhouse">Motherhouse</rs> in <rs type="place" ref="#dernbach">Dernbach</rs>.</p>
+         <p>From the <date from="1881-07-20" to="1881-07-26">20th to the 26th of July</date>, a retreat took place here in the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs>. At its conclusion, seven postulants received the habit, five novices professed their holy vows, four sisters renewed theirs, and five professed their perpetual vows.</p>
+         <p>On the <date when="1881-07-30">30th of the same month</date>, we took over a <pb n="65"/> new foundation in <rs type="place" ref="#st_libory">St. Libory</rs>, <rs type="org" ref="#diocese_alton">Diocese of Alton</rs>, State of <rs type="place" ref="#illinois">Illinois</rs>. The sisters who departed for this mission were Sister <rs type="person" ref="#henrika">Henrika</rs> as Superior, Sisters <rs type="person" ref="#irene">Irene</rs> and <rs type="person" ref="#isabella">Isabella</rs> as teaching sisters, and Sisters <rs type="person" ref="#katharina">Katharina</rs> and <rs type="person" ref="#lucia">Lucia</rs> as nursing sisters. The work of the sisters there consists of a two-class school, the care of the church and church linens, and private home nursing.</p>
+         <p>On the <date when="1881-08-29">29th of August</date>, Reverend Sister <rs type="person" ref="#aurelia_1881">Aurelia</rs> returned to the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs> here from her visitation trip. Then, on the <date when="1881-09-11">11th of September</date>, accompanied by Sister <rs type="person" ref="#corona">Corona</rs>, she began her return journey to <rs type="place" ref="#europe">Europe</rs>.</p>
+         <p>During the months of <date from="1881-10" to="1881-11">October and November</date>, this <rs type="place" ref="#fort_wayne">city</rs> was once again afflicted by smallpox, even more severely than before. As a result, it became necessary to enlarge the existing <rs type="place" ref="#fort_wayne_pest_house">smallpox hospital</rs>. The <rs type="org" ref="#fort_wayne_city_authorities">city authorities</rs> once again entrusted us with the complete preparation of this building, and our sisters were requested to take over the nursing care of the smallpox patients. Since the necessary preparations were completed by the <date when="1881-12-02">2nd of December</date>, the <rs type="place" ref="#fort_wayne_pest_house">aforementioned house</rs> was opened on that day, and two of our sisters, along with a postulant, went there for this purpose. 
+That very same day, four patients were brought in for care. Their numbers steadily increased, so two more sisters soon had to be sent to assist those already working there. By the <date when="1881-12-31">31st of December</date>, the number of patients who had been admitted and cared for in the said house totaled <measure quantity="27" unit="patients">27</measure>, of whom <measure type="died" quantity="9" unit="patients">9</measure> died, <measure type="recovered" quantity="7" unit="patients">7</measure> recovered, and <measure type="remaining" quantity="11" unit="patients">11</measure> more <pb n="66"/> remained there for the time being until their complete recovery.</p>
+         <p>Toward the end of <date when="1881-11" cert="medium">November</date>, one of our postulants in <rs type="place" ref="#chicago">Chicago</rs>, named <rs type="person" ref="#fitzpatrick_maarg">Margaret Fitzpatrick</rs>, fell ill with smallpox and subsequently died there on the <date when="1881-12-13">13th of December</date>.</p>
+         <p>On the <date when="1881-12-31">31st of December</date>, another portion of the principal borrowed from the <rs type="place" ref="#dernbach_motherhouse">Motherhouse</rs> in <rs type="place" ref="#dernbach">Dernbach</rs> was paid off, amounting to <measure quantity="2095.00" unit="dollar" commodity="currency">$2,095.00</measure> in American currency.</p>
+         <p>Over the course of the year <date when="1881">1881</date>, <measure quantity="18" unit="operations">18</measure> operations and <measure quantity="6" unit="amputations">6</measure> amputations were performed in the <rs type="org" ref="#st_josephs_hospital">hospital</rs> here.
+Throughout the year, <measure quantity="22" unit="patients">22</measure> patients were nursed in private homes, <measure quantity="27" unit="patients">27</measure> in the <rs type="place" ref="#fort_wayne_pest_house">smallpox house</rs> entrusted to us, and <measure quantity="220" unit="patients">220</measure> in the <rs type="org" ref="#st_josephs_hospital">hospital</rs>.</p>
+         <p>Of the latter:</p>
+         <p>Recovered: <measure type="recovered" quantity="116" unit="patients">116</measure></p>
+         <p>Improved: <measure type="improved" quantity="31" unit="patients">31</measure></p>
+         <p>Uncured: <measure type="unhealed" quantity="25" unit="patients">25</measure></p>
+         <p>Died: <measure type="died" quantity="17" unit="patients">17</measure></p>
+         <p>And still remaining: <measure type="remaining" quantity="31" unit="patients">31</measure></p>
+         <p>Total: <measure type="total" quantity="220" unit="patients">220</measure>.</p>
+      </body>
+   </text>
 </TEI>
