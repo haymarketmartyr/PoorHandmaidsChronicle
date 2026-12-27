@@ -1,96 +1,262 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-    schematypens="http://purl.oclc.org/dsdl/schematron"?>
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-    <teiHeader>
-        <fileDesc>
-            <titleStmt>
-                <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
-                <respStmt>
-                    <resp>Transcribed by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-                <respStmt>
-                    <resp>Translated by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-                <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
-                <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
-            </titleStmt>
-            <editionStmt>
-                <edition>Digital Edition according to TEI</edition>
-                <respStmt>
-                    <resp>TEI coding by</resp>
-                    <name type="person">William Hannon</name>
-                    <name type="org">University of Notre Dame</name>
-                </respStmt>
-            </editionStmt>
-            <publicationStmt>
-                <publisher>
-                    <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
-                    <ptr target="https://archives.nd.edu/"/>
-                </publisher>
-                <date when="2026" type="issued"/>
-                <distributor>University of Notre Dame Archives</distributor>
-                <availability status="restricted">
-                    <licence>Placeholder</licence>
-                </availability>
-            </publicationStmt>
-            <sourceDesc>
-                <msDesc xml:id="chjc_100_14_1880" xml:lang="de">
-                    <msIdentifier>
-                        <settlement>Notre Dame, IN</settlement>
-                        <repository>University of Notre Dame Archives</repository>
-                        <idno>CHJC_100-14, pp. 58-62, Year 1880</idno>
-                    </msIdentifier>
-                    <head>
-                        <title type="entry">Chronicle Entry for the Year 1880</title>
-                    </head>
-                    <msContents>
-                        <textLang mainLang="de">German</textLang>
-                    </msContents>
-                    <physDesc>
-                        <objectDesc form="chronicle_entry">
-                            <supportDesc material="paper">
-                                <extent>5 pages, including 1 blank page</extent>
-                            </supportDesc>
-                        </objectDesc>
-                    </physDesc>
-                </msDesc>
-            </sourceDesc>
-        </fileDesc>
-    </teiHeader>
-    <text xml:lang="en">
-        <body>
-            <p><pb n="58"/>1880
-Beginning on the 8th of January, the condition of Sister Cölestina, who had been staying here at the Provincial Motherhouse for approximately two months for the alleviation of her suffering, became critical and worsened to such an extent that on the 20th of January, at six o'clock in the morning, she fell asleep quite peacefully and resigned to the Lord.
-The burial took place thereafter on the 22nd of the same month. The blessing of the body was performed in our chapel here, and the Mass for the Dead was likewise celebrated there in the most solemn manner possible.
-After the conclusion of the divine service, in which many inhabitants of Fort Wayne, particularly the gentlemen of the former committee of this house, had participated, the body was taken to the cemetery and buried beside the two fellow Sisters who had died previously.
-On the 2nd of April, our Reverend Provincial Superior, Mother Prudentia, traveled to Chicago to make the necessary arrangements once again for the spiritual exercises, which began on the 3rd of the same month and ended on the 11th of April. The spiritual exercises were again conducted by the Reverend Father Essinger, rector at the time, and 35 Sisters participated in them. At their conclusion, 5 Sisters renewed their holy vows.
-On the 4th of June, Sister Angues, who had received the religious habit here at the Provincial Motherhouse in 1875, left the Congregation again of her own free will, although her vows had not yet expired. The sole reason for her departure was that she had made herself guilty of serious faults offensive to the Congregation <pb n="59"/> and, instead of correcting them after repeated admonitions, preferred to return to the world.
-On the 30th of June, Reverend Father Hibbelen was compelled, due to a lingering physical illness, to undergo a major operation, as a result of which he had to spend several weeks confined to bed. During this time, the Reverend Priests of St. Mary's Parish celebrated Holy Mass in our chapel on Sundays and administered Holy Communion to the Sisters on designated Communion days.
-From the 5th to the 10th of July, a retreat was held in Germantown, in which 17 Sisters participated.
-Likewise, from the 20th to the 26th [of July, a retreat was held] here at the Provincial Motherhouse. At its conclusion, seven postulants received the habit, seven novices professed their holy vows, and three Sisters renewed theirs. The Most Reverend Bishop Dwenger once again officiated the holy ceremony himself.
-At the request of the Reverend Father Agatho, Prior of a Benedictine monastery in Erie, in the diocese of the same name in the State of Pennsylvania, a new foundation was established there effective the 1st of September. For this purpose, four Sisters departed for Erie on the 30th of August, including Sister Leonarda as Superior, along with Sisters Coletta, Johanna, and Aurelia. The Sisters' work in Erie consisted solely of private home nursing care.
-Effective the 1st of September, we also took charge of a two-classroom school in Mishawaka, for which purpose Sister Clarentia, together with <pb n="60"/> a younger Sister, departed for there on the 31st of August; the former was also appointed Superior of this branch house.
-On the 24th of September, the Sisters who had departed for Erie on the 30th of August returned to the Provincial Motherhouse. The Most Reverend Bishop there had demanded that they establish their own motherhouse, postulate, and novitiate within his diocese. Furthermore, he required them to be completely separate and independent from the Provincial Motherhouse here in America, the General Motherhouse in Europe, and the Most Reverend Bishop in whose diocese our Provincial Motherhouse in this country is currently located, so that they would fall under his sole jurisdiction. Since it was impossible to agree to this demand and abandon the established connections within our Congregation between the branch houses, the Motherhouse, and the higher superiors, the aforementioned Most Reverend Bishop consequently forbade our Sisters from ministering in the Diocese of Erie, and they were therefore recalled.
-On the 4th of October, three of our Sisters departed for Quincy, where a new foundation was established in St. John's Parish. The Sisters sent there were Sister Bertha, Sister Coletta, and Sister Alberta; the first served as Superior. For the time being, the Sisters' work there consists of teaching in a two-room school, caring for the church, and, as much as they are able, private nursing.
-On the 11th of November, at the request of the Reverend Pastor of the aforementioned parish, two more Sisters traveled to Quincy <pb n="61"/> so that, due to the large number of children, a third class could be established, and the Sisters could also devote themselves more to private nursing.
-On the 22nd of this month, one of the patients under our care, who had previously been a Protestant, made the Catholic profession of faith at her own request. The following day, she received Holy Communion for the first time with great devotion.
-In the course of the year 1880, 12 operations and 3 amputations were performed in our hospital.
-During the year, 16 patients were nursed outside the hospital and 162 in the house.
-Of these:
-Recovered: 71
-Improved: 28
-Uncured: 19
-Died: 18
-And still remaining: 26
-Total: 162.
-<pb n="62"/>
-            </p>
-        </body>
-    </text>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title type="main">Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="sub">English translation</title>
+            <respStmt>
+               <resp>Transcribed by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <respStmt>
+               <resp>Translated by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+            <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
+            <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
+         </titleStmt>
+         <editionStmt>
+            <edition>Digital Edition according to TEI (English translation)</edition>
+            <respStmt>
+               <resp>TEI coding by</resp>
+               <persName>William Hannon</persName>
+               <orgName>University of Notre Dame</orgName>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <publisher>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
+               <ptr target="https://archives.nd.edu/"/>
+            </publisher>
+            <date when="2026" type="issued">2026</date>
+            <distributor>University of Notre Dame Archives</distributor>
+            <availability status="restricted">
+               <licence>Placeholder</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>English translation of the German transcription of the same chronicle entry (CHJC_100-14, Year 1880). The manuscript is described below.</bibl>
+            <msDesc xml:id="chjc_100_14_1880">
+               <msIdentifier>
+                  <settlement>Notre Dame, IN</settlement>
+                  <repository>University of Notre Dame Archives</repository>
+                  <idno type="shelfmark">CHJC_100-14, pp. 58-62, Year 1880</idno>
+               </msIdentifier>
+               <head>
+                  <title type="entry">Chronicle Entry for the Year 1880</title>
+               </head>
+               <msContents>
+                  <textLang mainLang="de">German</textLang>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper">
+                        <extent>5 pages, including 1 blank page</extent>
+                     </supportDesc>
+                  </objectDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <segmentation>
+               <p>The translation follows the translator's paragraphing. The line breaks of the manuscript are not reproduced; page breaks (<gi>pb</gi>) correspond to those of the German transcription (pages 58–61; page 62 is blank).</p>
+            </segmentation>
+            <correction>
+               <p>Apparent slips in the German source, marked with <gi>sic</gi> in the transcription, are not reproduced in the translation. The translation is otherwise given as supplied by the translator.</p>
+            </correction>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> (or <att>from</att>/<att>to</att>) in ISO 8601 form. Where the source gives no year or month, it is inferred from context. Relative dates ("of the same month", "the following day") are resolved from the preceding date. Counts of patients are tagged with <att>unit</att>="patients", and the closing statistics are typed with <att>type</att>, as in the transcription.</p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>Four sisters attempt to found a branch in Erie but fail, while the sisters take over schools in Mishawaka and Quincy.</p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="de">German</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="coelestina">
+                  <persName>Coelestina</persName>
+                  <persName type="variant">Cölestina</persName>
+                  <death when="1880-01-20"/>
+                  <occupation>Sister; spent about two months at the provincial motherhouse for relief of her illness; died 20 January 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="prudentia">
+                  <persName>Prudentia</persName>
+                  <occupation>Provincial superior (Provinzial-Oberin)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="essinger">
+                  <persName>Essinger</persName>
+                  <occupation>Priest and rector; led the retreat of 3–11 April 1880</occupation>
+               </person>
+               <person xml:id="agnes">
+                  <persName>Agnes</persName>
+                  <persName type="variant">Angnes</persName>
+                  <occupation>Sister; received the habit in 1875; left the congregation on 4 June 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="hibbelen">
+                  <persName>Hibbelen</persName>
+                  <occupation>Priest; underwent a major operation on 30 June 1880</occupation>
+               </person>
+               <person xml:id="dwenger_joseph">
+                  <persName>Joseph Dwenger</persName>
+                  <occupation>Bishop of Fort Wayne (1872–1893)</occupation>
+               </person>
+               <person xml:id="agatho">
+                  <persName>Agatho</persName>
+                  <occupation>Benedictine prior in Erie, Pennsylvania; asked for a branch of the sisters</occupation>
+               </person>
+               <person xml:id="leonarda">
+                  <persName>Leonarda</persName>
+                  <occupation>Superior of the Erie branch (30 August – 24 September 1880)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="coletta">
+                  <persName>Coletta</persName>
+                  <occupation>Sent to Erie on 30 August 1880 and to Quincy on 4 October 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="johanna">
+                  <persName>Johanna</persName>
+                  <occupation>Sent to Erie on 30 August 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="aurelia_1880">
+                  <persName>Aurelia</persName>
+                  <occupation>Sent to Erie on 30 August 1880</occupation>
+                  <affiliation ref="#adjc"/>
+                  <note>Sister named in connection with the Erie foundation in 1880. Her identification with the visitatrix of the same name in 1881 has not been established.</note>
+               </person>
+               <person xml:id="clarentia">
+                  <persName>Clarentia</persName>
+                  <occupation>Superior of the new branch at Mishawaka from 1 September 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="mullen_tobias">
+                  <persName>Tobias Mullen</persName>
+                  <occupation>Bishop of Erie (1868–1899)</occupation>
+               </person>
+               <person xml:id="bertha">
+                  <persName>Bertha</persName>
+                  <occupation>Superior of the new branch at Quincy from 4 October 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="alberta">
+                  <persName>Alberta</persName>
+                  <occupation>Sent to Quincy on 4 October 1880</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital and provincial motherhouse in Fort Wayne</desc>
+               </org>
+               <org xml:id="hospital_committee">
+                  <orgName>Comite</orgName>
+                  <desc>Committee responsible for the needs of St. Joseph's Hospital</desc>
+               </org>
+               <org xml:id="st_mary_parish">
+                  <orgName>St. Marien-Gemeinde</orgName>
+                  <desc>St. Mary's Parish, Fort Wayne</desc>
+               </org>
+               <org xml:id="st_john_quincy">
+                  <orgName>St. John's-Gemeinde</orgName>
+                  <desc>St. John's Parish, Quincy</desc>
+               </org>
+               <org xml:id="benedictine_monastery_erie">
+                  <orgName>Benedictinen-Kloster</orgName>
+                  <desc>Benedictine monastery in Erie, Pennsylvania</desc>
+               </org>
+               <org xml:id="diocese_erie">
+                  <orgName>Diözese Erie</orgName>
+                  <desc>Diocese of Erie</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="fort_wayne">
+                  <placeName>Fort Wayne</placeName>
+               </place>
+               <place xml:id="fort_wayne_motherhouse">
+                  <placeName>Provinzial-Mutterhaus, Fort Wayne</placeName>
+               </place>
+               <place xml:id="chicago">
+                  <placeName>Chicago</placeName>
+               </place>
+               <place xml:id="germantown">
+                  <placeName>Germantown</placeName>
+               </place>
+               <place xml:id="erie">
+                  <placeName>Erie</placeName>
+               </place>
+               <place xml:id="pennsylvania">
+                  <placeName>Pennsylvania</placeName>
+               </place>
+               <place xml:id="mishawaka">
+                  <placeName>Mishawaka</placeName>
+               </place>
+               <place xml:id="america">
+                  <placeName>America</placeName>
+               </place>
+               <place xml:id="europe">
+                  <placeName>Europe</placeName>
+               </place>
+               <place xml:id="quincy">
+                  <placeName>Quincy</placeName>
+               </place>
+               <place xml:id="dernbach_motherhouse">
+                  <placeName>General-Mutterhaus, Dernbach</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-26">Encoding of the English translation completed with AI assistance (Claude): header aligned with the 1880 German transcription (lists of persons, organisations and places; editorial declaration); entity, date and measure tagging added with the identifiers of the transcription; page breaks 58–61 as in the transcription; the translator's headings for the statistics kept as separate paragraphs with typed measures. To be verified by the translator.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="en">
+      <body>
+         <p><pb n="58"/><date when="1880">1880</date></p>
+         <p>Beginning on the <date when="1880-01-08">8th of January</date>, the condition of Sister <rs type="person" ref="#coelestina">Cölestina</rs>, who had been staying here at the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs> for approximately two months for the alleviation of her suffering, became critical and worsened to such an extent that on the <date when="1880-01-20">20th of January</date>, at six o'clock in the morning, she fell asleep quite peacefully and devoted to the Lord. The burial took place thereafter on the <date when="1880-01-22">22nd of the same month</date>. The blessing of the body was performed in our chapel here, and the Mass for the Dead was likewise celebrated in the same place in the most solemn manner possible. After the conclusion of the service, in which many inhabitants of <rs type="place" ref="#fort_wayne">Fort Wayne</rs> participated, in particular the gentlemen of the former <rs type="org" ref="#hospital_committee">committee</rs> of this house, the body was brought to the cemetery and buried beside the two previously deceased fellow sisters.</p>
+         <p>On the <date when="1880-04-02">2nd of April</date>, our reverend provincial superior, Mother <rs type="person" ref="#prudentia">Prudentia</rs>, traveled to <rs type="place" ref="#chicago">Chicago</rs> to make the necessary arrangements once again for the spiritual exercises, which began on the <date when="1880-04-05">5th of the same month</date> and ended on the <date when="1880-04-11">11th of April</date>. The spiritual exercises were again conducted by the Reverend Father <rs type="person" ref="#essinger">Essinger</rs>, rector at the time, and 35 Sisters participated in them. At their conclusion, 5 Sisters renewed their holy vows.</p>
+         <p>On the <date when="1880-06-04">4th of June</date>, Sister <rs type="person" ref="#agnes">Agnes</rs>, who had received the religious habit here at the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs> in <date when="1875">1875</date>, left the <rs type="org" ref="#adjc">Congregation</rs> again of her own free will, although her vows had not yet expired. The sole reason for her departure was that she had made herself guilty of serious faults offensive to the <rs type="org" ref="#adjc">Congregation</rs> <pb n="59"/> and, instead of correcting them after repeated admonitions, preferred to return to the world.</p>
+         <p>On the <date when="1880-06-30">30th of June</date>, Reverend Father <rs type="person" ref="#hibbelen">Hibbelen</rs> was compelled, due to a lingering physical illness, to undergo a major operation, as a result of which he had to spend several weeks confined to a sickbed. During this time, the Reverend Priests of <rs type="org" ref="#st_mary_parish">St. Mary's Parish</rs> celebrated Holy Mass in our chapel on Sundays and administered Holy Communion to the sisters on the designated communion days.</p>
+         <p>From the <date from="1880-07-05" to="1880-07-10">5th to the 10th of July</date>, a retreat was held in <rs type="place" ref="#germantown">Germantown</rs>, in which 17 Sisters participated; likewise, from the <date from="1880-07-20" to="1880-07-26">20th to the 26th</date> here at the <rs type="place" ref="#fort_wayne_motherhouse">provincial motherhouse</rs>. At its conclusion, seven postulants received the habit, seven novices professed their holy vows, and three sisters renewed theirs. The Most Reverend Bishop <rs type="person" ref="#dwenger_joseph">Dwenger</rs> once again officiated the holy ceremony himself.</p>
+         <p>At the request of the Reverend Father <rs type="person" ref="#agatho">Agatho</rs>, Prior of a <rs type="org" ref="#benedictine_monastery_erie">Benedictine monastery</rs> in <rs type="place" ref="#erie">Erie</rs>, in the diocese of the same name in the state of <rs type="place" ref="#pennsylvania">Pennsylvania</rs>, a new foundation was established there on <date when="1880-09-01">September 1</date>, for which purpose four Sisters departed on the <date when="1880-08-30">30th of August</date>, including Sister <rs type="person" ref="#leonarda">Leonarda</rs> as superior, along with Sisters <rs type="person" ref="#coletta">Coletta</rs>, <rs type="person" ref="#johanna">Johanna</rs>, and <rs type="person" ref="#aurelia_1880">Aurelia</rs>. The sisters' work in <rs type="place" ref="#erie">Erie</rs> consisted solely of private home nursing care.</p>
+         <p>On the <date when="1880-09-01">1st of September</date>, we also took charge of a two-classroom school in <rs type="place" ref="#mishawaka">Mishawaka</rs>, for which purpose Sister <rs type="person" ref="#clarentia">Clarentia</rs>, together with <pb n="60"/> a younger sister, departed for there on <date when="1880-08-31">August 31</date>; the former was also appointed superior of this branch.</p>
+         <p>On the <date when="1880-09-24">24th of September</date>, the sisters who had departed for <rs type="place" ref="#erie">Erie</rs> on the <date when="1880-08-30">30th of August</date> returned to the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs>. The Most Reverend <rs type="person" ref="#mullen_tobias">Bishop</rs> there had demanded that they establish their own motherhouse in his diocese, with a postulate and novitiate, which moreover were to be completely separate and independent from the <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs> here in <rs type="place" ref="#america">America</rs>, as well as from the general <rs type="place" ref="#dernbach_motherhouse">Motherhouse</rs> in <rs type="place" ref="#europe">Europe</rs>, and from the Most Reverend <rs type="person" ref="#dwenger_joseph">Bishop</rs> in whose diocese our <rs type="place" ref="#fort_wayne_motherhouse">Provincial Motherhouse</rs> in this country is currently located, so that they would fall under his sole jurisdiction. Since it was impossible to agree to this demand and abandon the established connections within our <rs type="org" ref="#adjc">Congregation</rs> between the branch houses, the Motherhouse, and the higher superiors, the aforementioned Most Reverend <rs type="person" ref="#mullen_tobias">Bishop</rs> consequently forbade our sisters from ministering in the <rs type="org" ref="#diocese_erie">Diocese of Erie</rs>, and they were therefore recalled.</p>
+         <p>On the <date when="1880-10-04">4th of October</date>, three of our sisters departed for <rs type="place" ref="#quincy">Quincy</rs>, where a new foundation was established in <rs type="org" ref="#st_john_quincy">St. John's Parish</rs>. The sisters sent there were Sister <rs type="person" ref="#bertha">Bertha</rs>, Sister <rs type="person" ref="#coletta">Coletta</rs>, and Sister <rs type="person" ref="#alberta">Alberta</rs>; the first as superior. For the time being, the sisters' work there consists of a two-room school, caring for the church, and, as much as they are able, private nursing.</p>
+         <p>On the <date when="1880-11-11">11th of November</date>, at the request of the Reverend Pastor of the aforementioned parish, two more sisters traveled to <rs type="place" ref="#quincy">Quincy</rs> <pb n="61"/> so that, due to the large number of children, a third class could be established, and the sisters could also devote themselves more to private nursing.</p>
+         <p>On the <date when="1880-11-22">22nd of this month</date>, one of the patients under our care, who had previously been a Protestant, made the Catholic profession of faith at her own request. The <date when="1880-11-23">following day</date>, she received Holy Communion for the first time with great devotion.</p>
+         <p>In the course of the year <date when="1880">1880</date>, <measure quantity="12" unit="operations">12</measure> operations and <measure quantity="3" unit="amputations">3</measure> amputations were performed in our <rs type="org" ref="#st_josephs_hospital">hospital</rs>. During the year, <measure quantity="16" unit="patients">16</measure> patients were nursed outside the hospital and <measure quantity="162" unit="patients">162</measure> in the house.</p>
+         <p>Of these:</p>
+         <p>Recovered: <measure type="recovered" quantity="71" unit="patients">71</measure></p>
+         <p>Improved: <measure type="improved" quantity="28" unit="patients">28</measure></p>
+         <p>Uncured: <measure type="unhealed" quantity="19" unit="patients">19</measure></p>
+         <p>Died: <measure type="died" quantity="18" unit="patients">18</measure></p>
+         <p>And still remaining: <measure type="remaining" quantity="26" unit="patients">26</measure></p>
+         <p>Total: <measure type="total" quantity="162" unit="patients">162</measure>.</p>
+      </body>
+   </text>
 </TEI>
