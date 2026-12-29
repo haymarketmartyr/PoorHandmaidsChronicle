@@ -100,7 +100,7 @@
                </person>
                <person xml:id="trost_paulinus">
                   <persName>Paulinus Trost</persName>
-                  <occupation>Priest (C.PP.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
+                  <occupation>Priest (C.P.P.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
                   <affiliation ref="#cpps"/>
                </person>
                <person xml:id="hogan_h">
@@ -272,7 +272,7 @@
                   <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
                </org>
                <org xml:id="cpps">
-                  <orgName>C.PP.S.</orgName>
+                  <orgName>C.P.P.S.</orgName>
                   <desc>Congregation of the Missionaries of the Precious Blood</desc>
                </org>
                <org xml:id="redemptorists">
@@ -386,7 +386,7 @@
          </p>
          <p>
             <lb/>Als nun der Advokat kam, da wurde er wieder ganz aufgeregt, beschimpfte
-            <lb/><rs type="org" ref="adjc">die Genossenschaft</rs>, das die Schwestern solch schöne Mädchen fortstehlen u.s.w.
+            <lb/><rs type="org" ref="#adjc">die Genossenschaft</rs>, das die Schwestern solch schöne Mädchen fortstehlen u.s.w.
             <lb/><rs type="person" ref="#liederer_clara" rendition="#cursive">Clara</rs> sagte ihm, er hätte doch nichts dagegen gehabt, als ihre 16 jährige Schwester 
             <lb/>geheiratet sei, da sagte er, daß hätte er auch nicht, er gebe auch jetzt nichts um sie,
             <lb/>aber sie müsse mit heim, lebendig oder tot. Nun sagte der Advokat zum Vater,
@@ -463,7 +463,7 @@
             <lb/><rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> u. Schwester <rs type="person" ref="#peregrina" rendition="#cursive">Peregrina</rs> dorthin gereist, während nun die Schwestern die
             <lb/>Kapelle und den Altar herrichteten, hat der hochw. <hi rendition="#cursive">Pater <rs type="person" ref="#trost_paulinus" rendition="#cursive">Paulinus</rs></hi> den Platz
             <lb/>ausgesegnet und am <date when="1918-06-20">folgenden Morgen</date> die hl. Messe in der Kapelle gelesen.
-            <lb/>Am <date when="1918-06-26" rendition="#cursive">26 Juni</date> erhielten wir vom hochwürdigsten <rs type="person" ref="#alerding_herman_joseph">Bischof</rs> den Altarstein.
+            <lb/>Am <date when="1918-06-26" rendition="#cursive">26 Juni</date> erhielten wir vom hochwürdigsten <rs type="person" ref="#alerding_hermann_joseph">Bischof</rs> den Altarstein.
             <lb/>Der hochwürdigste Herr ist <date when="1918-07" cert="medium">anfangs Juli</date> auch von <rs type="place" ref="#gary" rendition="#cursive">Gary</rs> durch <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs>
             <lb/>gereist, freute sich sehr über den herrlichen Platz und äußerte sogar nach seiner
             <lb/>Heimkehr unserer Ehrw. Provinzial=Oberin Schwester <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs>, daß dieses ein
@@ -516,7 +516,7 @@
             <pb n="214"/>
          </p>
          <p>
-            <lb/>Von <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> kamen Sr. Hochwürden <hi rendition="#cursive">Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs></hi> <rs type="org" ref="#cpps" rendition="#cursive">C.PP.S.</rs>
+            <lb/>Von <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> kamen Sr. Hochwürden <hi rendition="#cursive">Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs></hi> <rs type="org" ref="#cpps" rendition="#cursive">C.P.P.S.</rs>
             <lb/>mit der guten Schwester <rs type="person" ref="#amanda" rendition="#cursive">Amanda</rs> u. Schwester <rs type="person" ref="#secundilla" rendition="#cursive">Secundilla</rs> u. einer Postulantin
             <lb/>am <date when="1918-05-02">2 <hi rendition="#cursive">Mai</hi></date> wieder zurück, und freuten sich, daß sie wieder heim waren. 
             <lb/>Unsere lieben Ehrw. Schwester <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs>, Schwester <rs type="person" ref="#bartholomaea" rendition="#cursive">Bartholomaea</rs> u. Schwester 
@@ -556,7 +556,7 @@
             <lb/>50 Jahre sein werden.
             </p>
             <p>
-            <add><lb/>Der hochwürdigste Bischof schenkte uns am <date when="1918-06-26" rendition="#cursive">26 Juni</date> den Altarstein für <rs type="place" ref="#retreat_st_amalia" rendition="#cursive">St. Amalia's</rs></add>
+            <add><lb/><rs type="person" ref="alerding_hermann_joseph">Der hochwürdigste Bischof</rs> schenkte uns am <date when="1918-06-26" rendition="#cursive">26 Juni</date> den Altarstein für <rs type="place" ref="#retreat_st_amalia" rendition="#cursive">St. Amalia's</rs></add>
             <pb n="215"/>
          </p>
          <p>
