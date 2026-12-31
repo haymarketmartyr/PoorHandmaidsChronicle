@@ -101,7 +101,7 @@
                </person>
                <person xml:id="trost_paulinus">
                   <persName>Paulinus Trost</persName>
-                  <occupation>Priest (C.P.P.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
+                  <occupation>Priest (C.PP.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
                   <affiliation ref="#cpps"/>
                </person>
                <person xml:id="hogan_h">
@@ -144,7 +144,7 @@
                </person>
                <person xml:id="seiffert_august">
                   <persName>August Seiffert</persName>
-                  <occupation>Priest (C.P.P.S.); led the retreat of 15–26 February 1918</occupation>
+                  <occupation>Priest (C.PP.S.); led the retreat of 15–26 February 1918</occupation>
                   <affiliation ref="#cpps"/>
                </person>
                <person xml:id="alerding_hermann_joseph">
@@ -273,7 +273,7 @@
                   <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
                </org>
                <org xml:id="cpps">
-                  <orgName>C.P.P.S.</orgName>
+                  <orgName>C.PP.S.</orgName>
                   <desc>Congregation of the Missionaries of the Precious Blood</desc>
                </org>
                <org xml:id="redemptorists">
@@ -398,7 +398,7 @@
             The holy retreat began later this year; it was fortunate, for if it had been as early as in previous years, almost none of the sisters could have come because of the bitter cold and the deep snow.
          </p>
          <p>
-            On the evening of <date when="1918-02-15">February 15</date>, the ten-day spiritual exercises began, and they concluded on the morning of <date when="1918-02-26">February 26</date>. 78 Sisters and 10 postulants took part during the last five days. The Rev. Father <rs type="person" ref="#seiffert_august">August Seiffert</rs>, <rs type="org" ref="#cpps">C.P.P.S.</rs>, directed them, hopefully with good results.
+            On the evening of <date when="1918-02-15">February 15</date>, the ten-day spiritual exercises began, and they concluded on the morning of <date when="1918-02-26">February 26</date>. 78 Sisters and 10 postulants took part during the last five days. The Rev. Father <rs type="person" ref="#seiffert_august">August Seiffert</rs>, <rs type="org" ref="#cpps">C.PP.S.</rs>, directed them, hopefully with good results.
          </p>
          <p>
             Of the Sisters who took part in them, on <date when="1918-02-26">February 26</date>, 8 made their holy vows, 16 renewed them, and 10 consecrated themselves forever to the dear God by making their perpetual vows. In addition, 10 postulants received the holy religious habit.
@@ -410,10 +410,10 @@
             From <date from="1918-04-09" to="1918-04-14">April 9 to April 14</date>, spiritual exercises were held on the North Side of <rs type="place" ref="#chicago">Chicago</rs>, directed by a <rs type="org" ref="#redemptorists">Redemptorist</rs> Father. 69 Sisters took part in them.
          </p>
          <p>
-            Then again from <date from="1918-04-23" to="1918-04-28">April 23 to April 28</date>, in which 72 Sisters participated. The same Father who had conducted the first also directed the second. For the first, our dear, Reverend Sister <rs type="person" ref="#tabitha">Tabitha</rs> had traveled there, and for the second, the dear Reverend Sister <rs type="person" ref="#bartholomaea">Bartholomaea</rs>, who took the dear Reverend Sister <rs type="person" ref="#amanda">Amanda</rs> and several other older sisters along. The good Sister <rs type="person" ref="#amanda">Amanda</rs> celebrates the 50th anniversary of her profession on <date when="1918-04-29">April 29</date>, but this will be postponed until <date when="1918-05-01">May 1</date>, and the celebration will be held at the <rs type="org" ref="#chicago_waisenhaus">Chicago orphanage</rs>, because the dear Reverend Sister <rs type="person" ref="#athanasia">Athanasia</rs>, who is stationed there, is also celebrating her golden jubilee on the same day. The Rev. Father <rs type="person" ref="#trost_paulinus">Paulinus</rs>, <rs type="org" ref="#cpps">C.P.P.S.</rs>, and our dear, Reverend Sister <rs type="person" ref="#tabitha">Tabitha</rs> traveled there on <date when="1918-04-29">April 29</date> in order to convey their good wishes personally to the two jubilarian sisters. His Reverence also intends to give the festive sermon. Upon their return, they related what an exalted and beautiful celebration it had been, about which we were all very happy.
+            Then again from <date from="1918-04-23" to="1918-04-28">April 23 to April 28</date>, in which 72 Sisters participated. The same Father who had conducted the first also directed the second. For the first, our dear, Reverend Sister <rs type="person" ref="#tabitha">Tabitha</rs> had traveled there, and for the second, the dear Reverend Sister <rs type="person" ref="#bartholomaea">Bartholomaea</rs>, who took the dear Reverend Sister <rs type="person" ref="#amanda">Amanda</rs> and several other older sisters along. The good Sister <rs type="person" ref="#amanda">Amanda</rs> celebrates the 50th anniversary of her profession on <date when="1918-04-29">April 29</date>, but this will be postponed until <date when="1918-05-01">May 1</date>, and the celebration will be held at the <rs type="org" ref="#chicago_waisenhaus">Chicago orphanage</rs>, because the dear Reverend Sister <rs type="person" ref="#athanasia">Athanasia</rs>, who is stationed there, is also celebrating her golden jubilee on the same day. The Rev. Father <rs type="person" ref="#trost_paulinus">Paulinus</rs>, <rs type="org" ref="#cpps">C.PP.S.</rs>, and our dear, Reverend Sister <rs type="person" ref="#tabitha">Tabitha</rs> traveled there on <date when="1918-04-29">April 29</date> in order to convey their good wishes personally to the two jubilarian sisters. His Reverence also intends to give the festive sermon. Upon their return, they related what an exalted and beautiful celebration it had been, about which we were all very happy.
             <pb n="214"/></p>
          <p>
-            His Reverence Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs> <rs type="org" ref="#cpps">C.P.P.S.</rs> returned from <rs type="place" ref="#chicago">Chicago</rs> on <date when="1918-05-02">May 2</date> with the good Sister <rs type="person" ref="#amanda">Amanda</rs> and Sister <rs type="person" ref="#secundilla">Secundilla</rs> and a postulant, and they were glad to be home again. Our dear venerable Sister <rs type="person" ref="#tabitha">Tabitha</rs>, Sister <rs type="person" ref="#bartholomaea">Bartholomaea</rs>, and Sister <rs type="person" ref="#symphorosa">Symphorosa</rs> took a detour to <rs type="place" ref="#donaldson">Donaldson</rs> to visit the new place, the <rs type="place" ref="#retreat_st_amalia">Retreat, St. Amalia</rs>. They were very satisfied and highly delighted with the beautiful place. All the sisters rejoice at the great goodness the dear Lord has shown us in providing such a beautiful place. The dear Lord is always arranging things. 
+            His Reverence Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs> <rs type="org" ref="#cpps">C.PP.S.</rs> returned from <rs type="place" ref="#chicago">Chicago</rs> on <date when="1918-05-02">May 2</date> with the good Sister <rs type="person" ref="#amanda">Amanda</rs> and Sister <rs type="person" ref="#secundilla">Secundilla</rs> and a postulant, and they were glad to be home again. Our dear venerable Sister <rs type="person" ref="#tabitha">Tabitha</rs>, Sister <rs type="person" ref="#bartholomaea">Bartholomaea</rs>, and Sister <rs type="person" ref="#symphorosa">Symphorosa</rs> took a detour to <rs type="place" ref="#donaldson">Donaldson</rs> to visit the new place, the <rs type="place" ref="#retreat_st_amalia">Retreat, St. Amalia</rs>. They were very satisfied and highly delighted with the beautiful place. All the sisters rejoice at the great goodness the dear Lord has shown us in providing such a beautiful place. The dear Lord is always arranging things. 
             It seems truly remarkable, now when everything is so expensive and there was absolutely no thought of buying land or anything else, to unexpectedly receive such an offer, and so close to the Provincial Motherhouse at that. Soon, sisters will be stationed there as well. That means there will be a lot of work ahead to turn a hotel into a convent. 
          </p>
          <p>

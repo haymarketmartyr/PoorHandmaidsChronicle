@@ -100,7 +100,7 @@
                </person>
                <person xml:id="trost_paulinus">
                   <persName>Paulinus Trost</persName>
-                  <occupation>Priest (C.P.P.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
+                  <occupation>Priest (C.PP.S.); chaplain and spiritual director (Spiritual) of the sisters in Fort Wayne</occupation>
                   <affiliation ref="#cpps"/>
                </person>
                <person xml:id="hogan_h">
@@ -143,7 +143,7 @@
                </person>
                <person xml:id="seiffert_august">
                   <persName>August Seiffert</persName>
-                  <occupation>Priest (C.P.P.S.); led the retreat of 15–26 February 1918</occupation>
+                  <occupation>Priest (C.PP.S.); led the retreat of 15–26 February 1918</occupation>
                   <affiliation ref="#cpps"/>
                </person>
                <person xml:id="alerding_hermann_joseph">
@@ -272,7 +272,7 @@
                   <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
                </org>
                <org xml:id="cpps">
-                  <orgName>C.P.P.S.</orgName>
+                  <orgName>C.PP.S.</orgName>
                   <desc>Congregation of the Missionaries of the Precious Blood</desc>
                </org>
                <org xml:id="redemptorists">
@@ -481,7 +481,7 @@
          <p>
             <lb/>Am <date when="1918-02-15" rendition="#cursive">15 Feb.</date> abends fingen die 10 tägigen geistlichen Übungen an, und
             <lb/>am <date when="1918-02-26" rendition="#cursive">26 Feb.</date> morgens Schluß. 78 Schwestern u. 10 Postulantinnen nahmen
-            <lb/>an den letzten 5 Tagen teil. Der hochw. <hi rendition="#cursive">Pater <rs type="person" ref="#seiffert_august">August Seiffert</rs> <rs type="org" ref="#cpps">C.P.P.S.</rs></hi>
+            <lb/>an den letzten 5 Tagen teil. Der hochw. <hi rendition="#cursive">Pater <rs type="person" ref="#seiffert_august">August Seiffert</rs> <rs type="org" ref="#cpps">C.PP.S.</rs></hi>
             <lb/>leitete dieselben, hoffentlich mit gutem Erfolge.
          </p>
          <p>
@@ -509,14 +509,14 @@
             <lb/>Dasselbe wird aber bis auf den <date when="1918-05-01">1 <hi rendition="#cursive">Mai</hi></date> verlegt, und wird die Festlichkeit im
             <lb/><rs type="org" ref="#chicago_waisenhaus"><hi rendition="#cursive">Chicago</hi> Waisenhaus</rs> begangen, weil die liebe Ehrw. Schwester <rs type="person" ref="#athanasia" rendition="#cursive">Athanasia</rs>, welche
             <lb/>daselbst stationiert ist, auch ihr goldenes Jubiläum am selben Tage feiert.
-            <lb/>Der hochw. <hi rendition="#cursive">Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs>, <rs type="org" ref="#cpps" rendition="#cursive">C.P.P.S.</rs></hi> und unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> sind am
+            <lb/>Der hochw. <hi rendition="#cursive">Pater <rs type="person" ref="#trost_paulinus">Paulinus</rs>, <rs type="org" ref="#cpps" rendition="#cursive">C.PP.S.</rs></hi> und unsere liebe, Ehrw. Schwester <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> sind am
             <lb/><date when="1918-04-29">29 <hi rendition="#cursive">April</hi></date> hingereist um den Ehrw. Jubilarinnen ihre Wünsche persönlich zu entbieten.
             <lb/>Auch will Sr. Hochwürden die Festpredigt halten. Bei ihrer Rückkehr erzählten sie
             <lb/>welch eine erhabene u. schöne Feier es gewesen, worüber wir uns alle sehr freuten.
             <pb n="214"/>
          </p>
          <p>
-            <lb/>Von <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> kamen Sr. Hochwürden <hi rendition="#cursive">Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs></hi> <rs type="org" ref="#cpps" rendition="#cursive">C.P.P.S.</rs>
+            <lb/>Von <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> kamen Sr. Hochwürden <hi rendition="#cursive">Rev. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs></hi> <rs type="org" ref="#cpps" rendition="#cursive">C.PP.S.</rs>
             <lb/>mit der guten Schwester <rs type="person" ref="#amanda" rendition="#cursive">Amanda</rs> u. Schwester <rs type="person" ref="#secundilla" rendition="#cursive">Secundilla</rs> u. einer Postulantin
             <lb/>am <date when="1918-05-02">2 <hi rendition="#cursive">Mai</hi></date> wieder zurück, und freuten sich, daß sie wieder heim waren. 
             <lb/>Unsere lieben Ehrw. Schwester <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs>, Schwester <rs type="person" ref="#bartholomaea" rendition="#cursive">Bartholomaea</rs> u. Schwester 
