@@ -77,6 +77,9 @@
                <p>Titles of persons (Mutter, Schwester, Pater, Mr.) stand outside the <gi>rs</gi> element; only the name is tagged. Persons identified only by office (the bishop) are tagged on the title and identified from the date.</p>
             </interpretation>
          </editorialDecl>
+         <tagsDecl>
+            <rendition xml:id="cursive" scheme="css">font-style: italic;</rendition>
+         </tagsDecl>
       </encodingDesc>
       <profileDesc>
          <abstract>
@@ -162,6 +165,37 @@
                <person xml:id="dominski_joseph">
                   <persName>Joseph Dominski</persName>
                   <occupation>Met the arriving sisters in Donaldson on 30 August 1922</occupation>
+               </person>
+               <person xml:id="fritz">
+                  <persName>Fritz</persName>
+               </person>
+               <person xml:id="joe">
+                  <persName>Joe</persName>
+               </person>
+               <person xml:id="cordula">
+                  <persName>Cordula</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="seraphia">
+                  <persName>Seraphia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bertha">
+                  <persName>Bertha</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eulogia">
+                  <persName>Eulogia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="rosa_of_lima">
+                  <persName>Rosa of Lima</persName>
+                  <occupation>Saint; her feast day, 30 August, is the anniversary of the first sisters' work in America</occupation>
+               </person>
+               <person xml:id="amalia">
+                  <persName>Amalia</persName>
+                  <occupation>Late Reverend Mother (selige Ehrw. Mutter); Retreat St. Amalia is named in her memory</occupation>
+                  <affiliation ref="#adjc"/>
                </person>
             </listPerson>
             <listOrg>
@@ -261,7 +295,7 @@
    </teiHeader>
    <text xml:lang="de">
       <body>
-       <p><pb n="269"/><date when="1922">1922</date>
+       <p><pb n="269"/>
             <lb/>Die liebe, Ehrwürdige Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> und Schwester  <rs type="person" ref="#catharina" rendition="#cursive">Catharina</rs> reisen 
             <lb/>dieses Jahr öfter  nach <rs type="place" ref="#retreat_st_amalia" rendition="#cursive">Retreat "St. Amalia"</rs>, um den Fortschritt des Baues 
             <lb/>zu sehen und auch verschiedene Anordnungen zu treffen; auch nach <rs type="place" ref="#east_chicago" rendition="#cursive">East Chicago</rs> 
@@ -272,8 +306,8 @@
             <lb/>gebaut werden, weil alles Geld für dieses Gebäude geliehen werden muß. 
             <lb/>Es wurde demnach von den Mitgliedern der Corporation beschlossen, nur 
             <lb/>halb so groß zu bauen. Schw. <rs type="person" ref="#gonzaga" rendition="#cursive">Gonzaga</rs> hätte gerne gesehen, daß das Gebäude 
-            <lb/>bis <hi rendition="#cursive">September</hi> <add place="above">fertig</add> wäre, doch wegen Mangel an Fracht=<foreign xml:lang="eng" rendition="#cursive">Transportation</foreign> ging es nicht. 
-            <lb/>Somit errichtete der <foreign xml:lang="eng" rendition="#cursive">Contractor</foreign> für den Winter eine kleine Halle, worin Schule 
+            <lb/>bis <hi rendition="#cursive">September</hi> <add place="above">fertig</add> wäre, doch wegen Mangel an Fracht=<foreign xml:lang="en" rendition="#cursive">Transportation</foreign> ging es nicht. 
+            <lb/>Somit errichtete der <foreign xml:lang="en" rendition="#cursive">Contractor</foreign> für den Winter eine kleine Halle, worin Schule 
             <lb/>gehalten wird, er hofft, das das neue Gebäude gegen Ende des Jahres unter 
             <lb/>Dach zu haben. 
          </p>
@@ -284,26 +318,26 @@
             <lb/>Ostergrüße entrichteten,  gab Sr. <rs type="person" ref="#alerding_hermann_joseph">Bischöflichen Gnaden</rs> denselben zwei Altarsteine 
             <lb/>für unsere neue <rs type="place" ref="#mutterhaus_kapelle">Mutterhaus=Kapelle</rs>.
          </p>
-         <p>[Text has been skipped from pages 270-272.]</p>
+         <p><lb/><note type="editorial" xml:lang="en">[Text has been skipped from pages 270-272.]</note></p>
         <pb n="273"/>
-         <p> <date when="1922">1922</date>
-            Wiederum bedauern wir den Heimgang eine unserer lieben Schwestern. 
+         <p>
+            <lb/>Wiederum bedauern wir den Heimgang eine unserer lieben Schwestern. 
             <lb/>Schwester <rs type="person" ref="#annunciata" rendition="#cursive">Annunciata</rs>, welche im <rs type="org" ref="#loretta_hospital" rendition="#cursive">Loretta Hospital</rs>, <rs type="place" ref="#new_ulm" rendition="#cursive">New Ulm, Minn.</rs> so 
             <lb/>segensreich wirkte, nahm der liebe Gott am <date when="1922-12-21" rendition="#cursive">21 Dec.</date> zu sich, wo, wie wir 
             <lb/>hoffen, sie das hochheilige Weihnachtsfest feiern darf, zum ersten Mal im 
             <lb/>schönen Himmel.
          </p>
          <p>
-            <lb/>Am <date when="1922-04-28" rendition="#cursive">28 April</date> fand im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Joseph's Hospital</rs> wieder <foreign xml:lang="eng" rendition="#cursive">Graduation</foreign> Feier statt.
+            <lb/>Am <date when="1922-04-28" rendition="#cursive">28 April</date> fand im <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Joseph's Hospital</rs> wieder <foreign xml:lang="en" rendition="#cursive">Graduation</foreign> Feier statt.
             <lb/>Vier Krankenwärterinnen sind fertig und 3 Schwestern von hier und 3 Schwestern
-            <lb/>von <rs type="place" ref="#mishawaka" rendition="#cursive">Mishawaka</rs> und noch 4 Schwestern von <rs type="place" ref="#illinois" rendition="#cursive">Illinois</rs> waren zum <foreign xml:lang="eng" rendition="#cursive">Nurses Examen</foreign>
+            <lb/>von <rs type="place" ref="#mishawaka" rendition="#cursive">Mishawaka</rs> und noch 4 Schwestern von <rs type="place" ref="#illinois" rendition="#cursive">Illinois</rs> waren zum <foreign xml:lang="en" rendition="#cursive">Nurses Examen</foreign>
             <lb/>nach <rs type="place" ref="#indianapolis" rendition="#cursive">Indianapolis</rs> gereist, welches am <date from="1922-05-09" to="1922-05-11">9, 10 und 11 <hi rendition="#cursive">Mai</hi></date> <sic>stand</sic> fand.
-            <lb/>Am <date when="1922-05-12" rendition="#cursive">12 Mai</date> war <foreign xml:lang="eng" rendition="#cursive">Hospital Day</foreign>, bei dieser Gelegenheit erhielten die
+            <lb/>Am <date when="1922-05-12" rendition="#cursive">12 Mai</date> war <foreign xml:lang="en" rendition="#cursive">Hospital Day</foreign>, bei dieser Gelegenheit erhielten die
             <lb/>Besucher Knöpfe zum anstecken, als Andenken an diesem Tage. 
          </p>
          <p>
             <lb/>Schwestern sind beschäftigt mit einpacken für unser neues Mutterhaus.
-            <lb/>Einige <foreign xml:lang="eng" rendition="#cursive">trucks</foreign> haben <rs type="person" ref="#fritz" rendition="#cursive">Fritz</rs> und <rs type="person" ref="#joe" rendition="#cursive">Joe</rs> schon fortgefahren.
+            <lb/>Einige <foreign xml:lang="en" rendition="#cursive">trucks</foreign> haben <rs type="person" ref="#fritz" rendition="#cursive">Fritz</rs> und <rs type="person" ref="#joe" rendition="#cursive">Joe</rs> schon fortgefahren.
             <lb/>Schulschwestern haben auch dieses Jahr im <date when="1922-08" rendition="#cursive">August</date>, hier ihr <hi rendition="#cursive">Examen</hi>
             <lb/>für <rs type="org" ref="#washington_university" rendition="#cursive">Washington University</rs> gemacht, und mehrere haben in <rs type="place" ref="#chicago" rendition="#cursive">Chicago</rs> ihren <hi rendition="#cursive">Cursus</hi>
             <lb/>vollendet, worüber sie sich sehr freuen und wir auch. Wollen beten
@@ -313,7 +347,7 @@
          <p>
             <lb/>Am <date when="1922-08-01" rendition="#cursive">1 Aug.</date> begannen die hl. Exercitien für die Schwestern,
             <lb/>welche die ewigen Gelübde ablegten. Diesmal hielt der hochwürdige 
-            <lb/>Pater <rs type="person" ref="#rudolph" rendition="#cursive">Rudolph</rs>	[gap left in ms]	ein Mitglied der <rs type="org" ref="#salvatorians" rendition="#cursive">Salvatorien</rs> Paters die Vorträge.
+            <lb/>Pater <rs type="person" ref="#rudolph" rendition="#cursive">Rudolph</rs>	[gap left in ms] <space/>ein Mitglied der <rs type="org" ref="#salvatorians" rendition="#cursive">Salvatorien</rs> Paters die Vorträge.
             <lb/>Es fiel ihm ziemlich schwer, da derselbe in der englischen Sprache noch nicht
             <lb/>sehr bewandert ist. Aber Sr. Hochwürden hat sich ehrlich geplagt und wollen
             <lb/>hoffen, daß der liebe Gott seine Bemühungen segnen wolle.
@@ -321,10 +355,9 @@
             <lb/>der hochw. Pater <rs type="person" ref="#trost_paulinus" rendition="#cursive">Paulinus Trost</rs> unser Kaplan die Ablegung der ew. Gelübde
             <lb/>entgegen. 14 Schwestern legten die ewigen Gelübde ab und 12 Schwestern
        <pb  n="274"/>
-         <date when="1922">1922</date>
             <lb/>erneuerten dieselben. Von nun an wird diese Feierlichkeit wohl 
             <lb/>immer im neuen Mutterhause, <rs type="place" ref="#ancilla_domini">Kloster <hi rendition="#cursive">"Ancilla Domini"</hi></rs> stattfinden. 
-            <lb/>Am <date when="1922-08-17">selben nachmittag</date> kam ein großer <foreign xml:lang="eng" rendition="#cursive">Auto Truck</foreign>, welcher mit Betten 
+            <lb/>Am <date when="1922-08-17">selben nachmittag</date> kam ein großer <foreign xml:lang="en" rendition="#cursive">Auto Truck</foreign>, welcher mit Betten 
             <lb/>und allerlei Gepäcks beladen wurde. Derselbe ist so groß, daß der 
             <lb/>Herr <rs type="person" ref="#pranger" rendition="#cursive">Pranger</rs>, dem derselbe gehört, sagte, sie könnten soviel hineinladen 
             <lb/>als ein Haus von 5 Zimmer Möbeln enthält. Er schien wie so ein kleines 
@@ -332,22 +365,22 @@
             <lb/><rs type="place" ref="#retreat_st_amalia" rendition="#cursive">Retreat "St. Amalia</rs> zu fahren. Dafür verlangt er <measure quantity="35.00" unit="dollar" commodity="currency">$35.00</measure> für eine Fahrt hin 
             <lb/>und her mit 2 <sic>Fuhrmänner</sic>. Wir stehen uns gut dabei, denn wenn man
             <lb/>die Sachen per Fracht schicken müßten, würde alles erst in Kisten oder 
-            <lb/>Bretter verpackt werden, dann vom Haus im <foreign xml:lang="eng" rendition="#cursive">Auto</foreign> einladen, vom <foreign xml:lang="eng" rendition="#cursive">Auto</foreign>
-            <lb/>im Frachtwagen in <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs>, nach <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs>, vom <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs> Fracht <foreign xml:lang="eng" rendition="#cursive">Depot</foreign>
-            <lb/>wieder im <foreign xml:lang="eng" rendition="#cursive">Auto truck</foreign>, nach dem lieben Mutterhause und dann nochmal 
+            <lb/>Bretter verpackt werden, dann vom Haus im <foreign xml:lang="en" rendition="#cursive">Auto</foreign> einladen, vom <foreign xml:lang="en" rendition="#cursive">Auto</foreign>
+            <lb/>im Frachtwagen in <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs>, nach <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs>, vom <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs> Fracht <foreign xml:lang="en" rendition="#cursive">Depot</foreign>
+            <lb/>wieder im <foreign xml:lang="en" rendition="#cursive">Auto truck</foreign>, nach dem lieben Mutterhause und dann nochmal 
             <lb/>auspacken. Wie manches wäre vielleicht ganz zerbrochen und beschädigt 
-            <lb/>angekommen, und mit dem <foreign xml:lang="eng" rendition="#cursive">Auto truck</foreign> kam alles so schön an, das wir 
+            <lb/>angekommen, und mit dem <foreign xml:lang="en" rendition="#cursive">Auto truck</foreign> kam alles so schön an, das wir 
             <lb/>dem lieben Gott und den guten Leuten vielen Dank schuldig sind. 
-            <lb/>27 <foreign xml:lang="eng" rendition="#cursive">Auto'</foreign> Fracht ladungen wurden von Herrn <rs type="person" ref="#pranger" rendition="#cursive">Pranger</rs> hierher transportiert.
+            <lb/>27 <foreign xml:lang="en" rendition="#cursive">Auto'</foreign> Fracht ladungen wurden von Herrn <rs type="person" ref="#pranger" rendition="#cursive">Pranger</rs> hierher transportiert.
          </p>
          <p>           
             <lb/>Am <date when="1922-07-20" rendition="#cursive">20 Juli</date> wurde der große Schrank für das Nähzimmer und die 
             <lb/>Gefächer für die Schulkabinets bestellt. 
          </p>
          <p>
-            <lb/>Am <date when="1922-05-02" rendition="#cursive">2 Mai</date> war das Fundament vom neuen <rs type="place" ref="#priesterhaus">Priesterhaus</rs> fertig <foreign xml:lang="eng" rendition="#cursive">cemented</foreign>  
+            <lb/>Am <date when="1922-05-02" rendition="#cursive">2 Mai</date> war das Fundament vom neuen <rs type="place" ref="#priesterhaus">Priesterhaus</rs> fertig <foreign xml:lang="en" rendition="#cursive">cemented</foreign>  
             <lb/>und fingen die Arbeiter am <date when="1922-05-03" rendition="#cursive">3 Mai</date> an das Fundament zu legen für 
-            <lb/>die neue <rs type="place" ref="#waldkapelle">Wald-Kapelle</rs>, welche die <foreign xml:lang="eng" rendition="#cursive">Contractors</foreign> bauen und der <rs type="org" ref="#adjc">Genossenschaft</rs> 
+            <lb/>die neue <rs type="place" ref="#waldkapelle">Wald-Kapelle</rs>, welche die <foreign xml:lang="en" rendition="#cursive">Contractors</foreign> bauen und der <rs type="org" ref="#adjc">Genossenschaft</rs> 
             <lb/>schenken wollen. Am <date when="1922-07-31" rendition="#cursive">31 Juli</date> war das <rs type="place" ref="#priesterhaus">Priesterhaus</rs> u. die <rs type="place" ref="#waldkapelle">Waldkapelle</rs> unter Dach. 
          </p>
          <p>            
@@ -358,7 +391,6 @@
             <lb/>nach seiner Heimat, <rs type="place" ref="#wiedenbrueck" rendition="#cursive">Wiedenbrück</rs>, <rs type="place" ref="#westphalia" rendition="#cursive">Westfalen</rs>, in <rs type="place" ref="#germany">Deutschland</rs> reisen, und er 
             <lb/>will auch gerne das Passions drama, welches in diesem Jahre wieder
          <pb n="275"/>
-      <date when="1922">1922</date>
             <lb/>gezeigt wird, sehen. Er verließ unser und ihm so teuer gewordenes Mutter=
             <lb break="no"/>haus am <date when="1922-05-24" rendition="#cursive">24 Mai</date> um nach <rs type="place" ref="#new_york" rendition="#cursive">New York</rs> zu reisen. Wir hoffen, daß Sr. Hochwürden
             <lb/>die Seereise glücklich überstehen wird und das er dann auch bald wieder seine
@@ -397,8 +429,8 @@
             <lb/>vor ihrer Heimkehr.
          </p>
          <pb n="276"/>
-         <p><date when="1922">1922</date>
-            <lb/>Umyug in das neue Mutterhaus <hi rendition="#cursive">"Kloster "Ancilla Domini."</hi>
+         <p>
+            <lb/>Umzug in das neue Mutterhaus <hi rendition="#cursive">"Kloster "Ancilla Domini."</hi>
          </p>
          <p>
             <lb/>Mit dem Umzuge unseres Mutterhauses und Noviziates von <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs>,
@@ -420,99 +452,107 @@
             <lb/><hi rendition="#cursive">O Maria</hi> sei Gegrüßet u. s. w.
             </p>
             <p>
-            <lb/>Nun fingen die Novizinnen an ihre Bündel Bettzeug nach dem großen <foreign xml:lang="eng" rendition="#cursive">Truck</foreign>
-            <lb/>zu bringen, welcher in der <foreign xml:lang="eng" rendition="#cursive">Alley</foreign> darauf wartete, diese sollten nämlich noch
+            <lb/>Nun fingen die Novizinnen an ihre Bündel Bettzeug nach dem großen <foreign xml:lang="en" rendition="#cursive">Truck</foreign>
+            <lb/>zu bringen, welcher in der <foreign xml:lang="en" rendition="#cursive">Alley</foreign> darauf wartete, diese sollten nämlich noch
             <lb/>zeitig im neuen Mutterhause ankommen, damit sie ihre Betten abends noch
             <lb/>herrichten könnten; was auch geschah.
             </p>
             <p>
             <lb/>Um zwölf Uhr reiste dann die Novizen-Meisterin, die liebe, Ehrw. Schwester
             <lb/><rs type="person" ref="#symphorosa" rendition="#cursive">Symphorosa</rs> mit 21 Novizinnen und 2 Postulantinnen in einer extra
-            <lb/>(<foreign xml:lang="eng" rendition="#cursive">Coach</foreign>) oder Eisenbahn-Wagen ab. Vom <hi rendition="#cursive">Hospital</hi> wurden dieselben mit
-            <lb/><foreign xml:lang="eng" rendition="#cursive">Auto's</foreign> abgeholt, die liebe, Ehrw. Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> und noch eine Schwester fuhren
+            <lb/>(<foreign xml:lang="en" rendition="#cursive">Coach</foreign>) oder Eisenbahn-Wagen ab. Vom <hi rendition="#cursive">Hospital</hi> wurden dieselben mit
+            <lb/><foreign xml:lang="en" rendition="#cursive">Auto's</foreign> abgeholt, die liebe, Ehrw. Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> und noch eine Schwester fuhren
             <lb/>mit an die Bahn. Gegen 3 Uhr erreichten sie <rs type="place" ref="#retreat_st_amalia" rendition="#cursive">Retreat "St. Amalia"</rs>, wo auch
-            <lb/>schon der <foreign xml:lang="eng" rendition="#cursive">Truck</foreign> mit ihrem Bettzeug auf sie wartete. Abends um 5 Uhr
+            <lb/>schon der <foreign xml:lang="en" rendition="#cursive">Truck</foreign> mit ihrem Bettzeug auf sie wartete. Abends um 5 Uhr
             <lb/>reiste die Provinzial-Oberin, die liebe, Ehrw. Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> mit 12
-            <lb/>Profeßschwestern hin <sic>und und</sic> kamen gegen 7 Uhr dort an.
+            <lb/>Profeßschwestern hin <choice><sic>und und</sic><corr>und</corr></choice> kamen gegen 7 Uhr dort an.
             </p>
             <p>
             <lb/>Der Empfang dortselbst war ein recht herzlicher. Wie in <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs> der
             <lb/>Abschied ganz ruhig und still gemacht wurde, so war auch die Ankunft am Bahnhof
             <lb/>in <rs type="place" ref="#donaldson" rendition="#cursive">Donaldson</rs> eine recht stille und sinnige. Hier wartete die liebe, ehrw. Schwester
-            <lb/><rs type="person" ref="#germana" rendition="#cursive">Germana</rs> und <rs type="person" ref="#dominski_joseph" rendition="#cursive">Joseph Dominski</rs> um uns im <foreign xml:lang="eng" rendition="#cursive">Auto-Bus</foreign> nach unserm lieben
-            <lb/>Mutterhause zu fahren. Als die <foreign xml:lang="eng" rendition="#cursive">Bus</foreign> sichtbar wurde, und wir unserem
+            <lb/><rs type="person" ref="#germana" rendition="#cursive">Germana</rs> und <rs type="person" ref="#dominski_joseph" rendition="#cursive">Joseph Dominski</rs> um uns im <foreign xml:lang="en" rendition="#cursive">Auto-Bus</foreign> nach unserm lieben
+            <lb/>Mutterhause zu fahren. Als die <foreign xml:lang="en" rendition="#cursive">Bus</foreign> sichtbar wurde, und wir unserem
          </p>
          <pb n="277"/>
          <p>
-            Bestimmungsorte nahten, hörten wir die drei schönen Glocken läuten
+           <lb/>Bestimmungsorte nahten, hörten wir die drei schönen Glocken läuten
             <lb/>die jungen Profeßschwestern strecken ihre Köpfe und wurden auf dieser
             <lb/>Fahrt recht lebhaft. Es war ja das erste Mal, daß sie hierher kamen. Als wir
-            <lb/>in den Eingang oder durch das große Tor fuhren, standen in einiger Ent-
-fernung Profeß Schwestern und die vorausgegangenen Novizinnen und
-bildeten Spalier. Als wir ausstiegen hieß es, wir gehen gleich in die neu
-eingerichtete und gesegnete Kapelle. Nachdem wir uns dort versammelt,
-erschien der hochwürdige Pater Mueller und hielt zuerst eine kurze Anrede
-in englisch, und zwar deutete er hin, wie die hl. Martha ihrer Schwester
-Maria zurief; "der Meister ist da und ruft dich," so hätte der liebe Meister auch
-uns jetzt, am heutigen Tage, dem Feste der hl. Rosa in dieses schöne, liebe
-Mutterhaus gerufen und hieß uns daher herzlich willkommen. In einigen
-deutschen Worten lenkte er hin auf die Begebenheit, wie der liebe Heiland
-an dem Baum vorbei ging, wo der kleine Zachäus Ihn zu sehen wünschte, und
-rief ihm zu. Zachäus steige eilends herab, denn heute muß ich in deinem
-Hause einkehren. So wäre auch der liebe Heiland in der hl. Messe, welche am
-30 Aug. dem Feste der hl. Rosa zum ersten Male hier in diesem Hause gefeiert
-wurde, eingekehrt. Dann sagte er auch, wie schön, daß diese Feier gerade
-am heutigen Tage, der ersten amerikanischen Heiligen und zugleich der
-Gedächtnißtag, daß unsere ersten Schwestern in America vor 54 Jahren ihren
-Wirkungskreis begonnen hätten. Dann hieß Sr. Hochwürden uns alle, zu Ehren
-der hl. Rosa 3 Vater unser beten, damit sie auch nebst der lieben Mutter Gottes
-und allen übrigen Heiligen als Fürsprecher am Throne Gottes für uns bitten möge.
-Wir wollen hoffen, daß wir hier eine große Anzahl Postulantinnen als treue
-Dienstmägde Jesu Christi aufnehmen und recht viel von den armen Dienstmägden
-Jesu Christi in America zur Ehre Gottes gezogen werden möge. Dann erteilte er
-uns den hl Segen.
-Im Refektor und am Eingang der Retreat "St. Amalia" hieß es "Willkommen"
-und war so schön geziert für den Einzug. Wir mußten uns wundern, wie die
-lieben, wenigen Schwestern alles so schön hergerichtet hatten. Nachdem wir in
-etwa genug bewundert, begaben wir uns an’s Abendessen. Profeßschwestern
-Novizinnen und Postulantinnen alle in einem Zimmer. Endlich sind wir hier.
-
+            <lb/>in den Eingang oder durch das große Tor fuhren, standen in einiger Ent=
+<lb/>fernung Profeß Schwestern und die vorausgegangen Novizinnen und
+<lb/>bildeten Spalier. Als wir ausstiegen hieß es, wir gehen gleich in die neu
+<lb/>eingerichtete und gesegnete Kapelle. Nachdem wir uns dort versammelt,
+<lb/>erschien der hochwürdige Pater <rs type="person" ref="#mueller_michael" rendition="#cursive">Mueller</rs> und hielt zuerst eine kurze Anrede
+<lb/>in englisch, und zwar deutete er hin, wie die hl. <hi rendition="#cursive">Martha</hi> ihrer Schwester
+<lb/><hi rendition="#cursive">Maria</hi> zurief; "der Meister ist da und ruft dich," so hätte der liebe Meister auch
+<lb/>uns jetzt, am <date when="1922-08-30">heutigen Tage, dem Feste der hl. <rs type="person" ref="#rosa_of_lima">Rosa</rs></date> in dieses schöne, liebe
+<lb/>Mutterhaus gerufen und hieß uns daher herzlich willkommen. In einigen
+<lb/>deutschen Worten lenkte er hin auf die Begebenheit, wie der liebe Heiland
+<lb/>an dem Baum vorbei ging, wo der kleine Zachäus Ihn zu sehen wünschte, und
+<lb/>rief ihm zu. Zachäus steige eilends herab, denn heute muß ich in deinem
+<lb/>Hause einkehren. So wäre auch der liebe Heiland in der hl. Messe, welche am
+<lb/><date when="1922-08-30" rendition="#cursive">30 Aug. dem Feste der hl. <rs type="person" ref="#rosa_of_lima">Rosa</rs></date> zum ersten Male hier in diesem Hause gefeiert
+<lb/>wurde, eingekehrt. Dann sagte er auch, wie schön, daß diese Feier gerade
+<lb/>am heutigen Tage, der ersten amerikanischen Heiligen und zugleich der
+<lb/>Gedächtnißtag, daß unsere ersten Schwestern in <rs type="place" ref="#america" rendition="#cursive">America</rs> vor 54 Jahren ihren
+<lb/>Wirkungskreis begonnen hätten. Dann hieß <rs type="person" ref="#mueller_michael">Sr. Hochwürden</rs> uns alle, zu Ehren
+<lb/>der hl. <rs type="person" ref="#rosa_of_lima">Rosa</rs> 3 Vater unser beten, damit sie auch nebst der lieben Mutter Gottes
+<lb/>und allen übrigen Heiligen als Fürsprecher am Throne Gottes für uns bitten möge.
+<lb/>Wir wollen hoffen, daß wir hier eine große Anzahl Postulantinnen als treue
+<lb/>Dienstmägde <hi rendition="#cursive">Jesu Christi</hi> aufnehmen und recht viel von den <rs type="org" ref="#adjc">armen Dienstmägden
+<lb/><hi rendition="#cursive">Jesu Christi</hi></rs> in <rs type="place" ref="#america"  rendition="#cursive">America</rs> zur Ehre Gottes gethan werden möge. Dann erteilte er
+<lb/>uns den hl Segen.
+</p>
+         <p>
+            <lb/>Im Refektor und am Eingang der <rs type="place" ref="#retreat_st_amalia"  rendition="#cursive">Retreat "St. Amalia"</rs> hieß es "Willkommen"
+            <lb/>und war so schön geziert für den Einzug. Wir mußten uns wundern, wie die
+            <lb/>lieben, wenigen Schwestern alles so schön hergerichtet hatten. Nachdem wir in
+            <lb/>etwa genug bewundert, begaben wir uns an's Abendessen. Profeßschwestern
+            <lb/>Novizinnen und Postulantinnen alle in einem Zimmer. Endlich sind wir hier.
          </p>
          <pb n="278"/>
          <p>
-            Kaum hatte sich die liebe, Ehrw. Mutter Tabitha nach dem Essen, welches
-allen sehr gut geschmeckt, in ihr Schlafzimmer begeben, um einiges auszu=
-packen, hieß es, Mutter Tabitha, Schwester Cordula und 2 Schwestern sind
-da mit hohen Besuch. Etwas ungehalten antwortete die Mutter! Nicht einmal
-den ersten Abend kann man für sich haben, das beetet aber doch alles.
-Alles Widerstreben half nichts, sie mußte doch wenigstens kommen den hohen
-Besuch zu begrüßen. Als sie ins Refektor kam, o welch Erstaunen und
-welche Freude. Da standen 3 große Oelgemälde. Unsere selige Stifterin
-die liebe, Ehrwürdige Mutter Maria im stehenden Lebensgröße Bilde
-u. schaute nach allen Richtungen, die liebe, selige, Ehrwürdige Mutter Maria
-Amalia und die jetzige liebe, Ehrwürdige Mutter Firmata waren zum
-Einzug gekommen. Wie schön war dieses.
-Nachdem wir uns von dieser überraschten Freude erholt, verrichteten wir
-unser Abendgebet und begaben uns zur Ruhe. Die Novizinnen hatten schon
-ihre Betten im neuen Gebäude hergerichtet und nahmen daher am 30 August
-ihre Nachtruhe zum ersten Male im neuen Noviziats=Gebäude. Die Profeßschwestern
-schliefen im alten Gebäude, aber am folgenden Tage wurden schon Betten auf=
-geschlagen im neuen Gebäude, somit schliefen am 1 September die liebe, Ehrw.
-Mutter Tabitha, Schwester Seraphia u. Schw. Bertha im neuen Haus, am folgenden Tage
-folgten wieder 3 Schwestern, dann am Samstag Schwester Eulogia und auf Labor Day
-zogen dann die übrigen Schwestern, welche mitgekommen, auch dorthin.
-Am ersten Tag hatten wir Free day u. durften wir schwätzen und alles besehen.
-
-In Fort Wayne fühlten die lieben hinterbliebenen Schwestern den Abschied recht
-sehr. So viele Jahre hatten wir in schwesterlichem Kreise zugebracht und nun
-mußte getrennt werden, wir hätten gerne gesehen, daß alle lieben Schwestern
-mitgekommen wären, doch die lieben Schwestern wußten, daß nicht alle gehen konnten.
-Von beiden Seiten flossen die Thränen des Abschieds.
-St. Joseph's Hospital ist nun eine neue Filiale. Hier war nun die liebe,
-Ehrw. Schwester Catharina von der lieben, Ehrw. Mutter Tabitha als Oberin
-angestellt, (welche aber einige Tage vorher, wegen ihres wehen Beines das
-Bett hüten mußte.) Dieselbe hat sich aber am Mittag zu gemeinschaftlichen
-
+           <lb/>Kaum hatte sich die liebe, Ehrw. Mutter <rs type="person" ref="#tabitha"  rendition="#cursive">Tabitha</rs> nach dem Essen, welches
+            <lb/>allen sehr gut geschmeckt, in ihr Schlafzimmer begeben, um einiges auszu=
+            <lb break="no"/>packen, hieß es, Mutter <rs type="person" ref="#tabitha"  rendition="#cursive">Tabitha</rs>, Schwester <rs type="person" ref="#cordula" rendition="#cursive">Cordula</rs> und 2 Schwestern sind
+            <lb/>da mit <sic>hohen</sic> Besuch. Etwas ungehalten antwortete die Mutter! Nicht einmal
+            <lb/>den ersten Abend kann man für sich haben, das <foreign xml:lang="en" rendition="#cursive">beetet</foreign> aber doch alles.
+            <lb/>Alles Widerstreben half nichts, sie mußte doch wenigstens kommen den hohen
+            <lb/>Besuch zu begrüßen. Als sie ins Refektor kam, o welch Erstaunen und
+            <lb/>welche Freude. Da standen 3 große Oelgemälde. Unsere selige Stifterin
+            <lb/>die liebe, Ehrwürdige Mutter <hi rendition="#cursive">Maria</hi> im stehenden Lebensgröße Bilde
+            <lb/>u. schaute nach allen Richtungen, die liebe, selige, Ehrwürdige Mutter <hi rendition="#cursive">Maria</hi>
+            <lb/><rs type="person" ref="#amalia" rendition="#cursive">Amalia</rs> und die jetzige liebe, Ehrwürdige Mutter <rs type="person" ref="#firmata" rendition="#cursive">Firmata</rs> waren zum
+            <lb/>Einzug gekommen. Wie schön war dieses.
+         </p>
+         <p>
+           <lb/>Nachdem wir uns von dieser überraschten Freude erholt, verrichteten wir
+            <lb/>unser Abendgebet und begaben uns zur Ruhe. Die Novizinnen hatten schon
+            <lb/>ihre Betten im neuen Gebäude hergerichtet und nahmen daher am <date when="1922-08-30" rendition="#cursive">30 August</date>
+            <lb/>ihre Nachtruhe zum ersten Male im neuen Noviziats=Gebäude. Die Profeßschwestern
+            <lb/>schliefen im alten Gebäude, aber am folgenden Tage wurden schon Betten auf=
+            <lb break="no"/>geschlagen im neuen Gebäude, somit schliefen am <date when="1922-09-01" rendition="#cursive">1 September</date> die liebe, Ehrw.
+            <lb/>Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs>, Schwester <rs type="person" ref="#seraphia" rendition="#cursive">Seraphia</rs> u. Schw. <rs type="person" ref="#bertha" rendition="#cursive">Bertha</rs> im neuen Haus, am folgenden Tage
+            <lb/>folgten wieder 3 Schwestern, dann am Samstag Schwester <rs type="person" ref="#eulogia" rendition="#cursive">Eulogia</rs> und auf <date when="1922-09-04" rendition="#cursive">Labor Day</date>
+            <lb/>zogen dann die übrigen Schwestern, welche mitgekommen, auch dorthin.
+            <lb/>Am ersten Tag hatten wir <foreign xml:lang="en" rendition="#cursive">Free day</foreign> u. durften wir schwätzen und alles besehen.
+         </p>
+         <p>
+            In <rs type="place" ref="#fort_wayne" rendition="#cursive">Fort Wayne</rs> fühlten die lieben hinterbliebenen Schwestern den Abschied recht
+            <lb/>sehr. So viele Jahre hatten wir in schwesterlichem Kreise zugebracht und nun
+            <lb/>mußte getrennt werden, wir hätten gerne gesehen, daß alle lieben Schwestern
+            <lb/>mitgekommen wären, doch die lieben Schwestern <add place="above">wußten</add>, daß nicht alle gehen konnten.
+            <lb/>Von beiden Seiten flossen die Thränen des Abschieds.
+         </p>
+         <p>
+            <rs type="place" ref="#st_josephs_hospital" rendition="#cursive">St. Joseph's Hospital</rs> ist nun eine neue Filiale. Hier war nun die liebe,
+            <lb/>Ehrw. Schwester <rs type="person" ref="#catharina" rendition="#cursive">Catharina</rs> von der lieben, Ehrw. Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> als Oberin
+            <lb/>angestellt, (welche aber einige Tage vorher, wegen ihres wehen Beines das
+            <lb/>Bett hüten mußte.) Dieselbe hat sich aber am Mittag zu gemeinschaftlichen
+         </p>
+         <p>
+            <note type="editorial" xml:lang="en">[The rest of 1922 still needs to be transcribed and translated.]</note>
          </p>
       </body>
   </text>
