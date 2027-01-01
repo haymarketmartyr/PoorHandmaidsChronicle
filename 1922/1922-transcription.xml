@@ -55,7 +55,7 @@
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="paper">
-                        <extent>6 pages transcribed (pp. 269–270 and 273–276); the text breaks off at the end of p. 276</extent>
+                        <extent>8 pages transcribed (pp. 269–270 and 273–278); the text breaks off at the end of p. 278</extent>
                      </supportDesc>
                   </objectDesc>
                </physDesc>
@@ -158,8 +158,8 @@
                   <persName>Pranger</persName>
                   <occupation>Owner of the motor truck that carried the sisters' goods to Retreat St. Amalia</occupation>
                </person>
-               <person xml:id="gaul">
-                  <persName>Gaul</persName>
+               <person xml:id="gaul_hermann_j">
+                  <persName>Gaul, Hermann J.</persName>
                   <occupation>Architect (Baumeister) of the buildings at Retreat St. Amalia and East Chicago</occupation>
                </person>
                <person xml:id="dominski_joseph">
@@ -286,6 +286,9 @@
                <place xml:id="germany">
                   <placeName>Germany</placeName>
                </place>
+               <place xml:id="america">
+                  <placeName>America</placeName>
+               </place>
             </listPlace>
          </settingDesc>
       </profileDesc>
@@ -299,7 +302,7 @@
             <lb/>Die liebe, Ehrwürdige Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> und Schwester  <rs type="person" ref="#catharina" rendition="#cursive">Catharina</rs> reisen 
             <lb/>dieses Jahr öfter  nach <rs type="place" ref="#retreat_st_amalia" rendition="#cursive">Retreat "St. Amalia"</rs>, um den Fortschritt des Baues 
             <lb/>zu sehen und auch verschiedene Anordnungen zu treffen; auch nach <rs type="place" ref="#east_chicago" rendition="#cursive">East Chicago</rs> 
-            <lb/>betreffs der Hochschule, welche dort errichtet werden soll. <hi rendition="#cursive">Mr. <rs type="person" ref="#gaul">Gaul</rs></hi> ist auch für 
+            <lb/>betreffs der Hochschule, welche dort errichtet werden soll. <hi rendition="#cursive">Mr. <rs type="person" ref="#gaul_hermann_j">Gaul</rs></hi> ist auch für 
             <lb/>dieses Gebäude der Baumeister. Derselbe hatte einen Plan ausgefertigt wie die 
             <lb/>gute, ehrw. Schwester <rs type="person" ref="#gonzaga" rendition="#cursive">Gonzaga</rs> den Bau gerne aufgerichtet haben wollte, doch wir 
             <lb/>müssen uns hier nach den Finanzen strecken, und kann deshalb nicht so groß 
@@ -546,7 +549,7 @@
             <lb/>Von beiden Seiten flossen die Thränen des Abschieds.
          </p>
          <p>
-            <rs type="place" ref="#st_josephs_hospital" rendition="#cursive">St. Joseph's Hospital</rs> ist nun eine neue Filiale. Hier war nun die liebe,
+            <rs type="org" ref="#st_josephs_hospital" rendition="#cursive">St. Joseph's Hospital</rs> ist nun eine neue Filiale. Hier war nun die liebe,
             <lb/>Ehrw. Schwester <rs type="person" ref="#catharina" rendition="#cursive">Catharina</rs> von der lieben, Ehrw. Mutter <rs type="person" ref="#tabitha" rendition="#cursive">Tabitha</rs> als Oberin
             <lb/>angestellt, (welche aber einige Tage vorher, wegen ihres wehen Beines das
             <lb/>Bett hüten mußte.) Dieselbe hat sich aber am Mittag zu gemeinschaftlichen

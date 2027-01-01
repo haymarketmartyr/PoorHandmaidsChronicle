@@ -6,45 +6,47 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="main">Chronicle of the Motherhouse of the Poor Handmaids of Jesus Christ, US Province</title>
+            <title type="sub">English translation</title>
             <respStmt>
                <resp>Transcribed by</resp>
-               <name type="person">Joseph Leupold</name>
-               <name type="org">University of Notre Dame</name>               
+               <persName>Joseph Leupold</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
             <respStmt>
                <resp>Translated by</resp>
-               <name type="person">Joseph Leupold</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>Joseph Leupold</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
             <funder ref="https://franco.nd.edu">Franco Family Institute for Liberal Arts and the Common Good</funder>
             <funder ref="https://strategicframework.nd.edu/initiatives/global-catholic-research-initiative/">Global Catholic Research Initiative</funder>
          </titleStmt>
          <editionStmt>
-            <edition>Digital Edition according to TEI</edition>
+            <edition>Digital Edition according to TEI (English translation)</edition>
             <respStmt>
                <resp>TEI coding by</resp>
-               <name type="person">Joseph Leupold</name>
-               <name type="org">University of Notre Dame</name>
+               <persName>Joseph Leupold</persName>
+               <orgName>University of Notre Dame</orgName>
             </respStmt>
          </editionStmt>
          <publicationStmt>
             <publisher>
-               <name type="org">University of Notre Dame Archives, Hesburgh Library</name>
+               <orgName>University of Notre Dame Archives, Hesburgh Library</orgName>
                <ptr target="https://archives.nd.edu/"/>
             </publisher>
-            <date when="2026" type="issued"/>
+            <date when="2026" type="issued">2026</date>
             <distributor>University of Notre Dame Archives</distributor>
             <availability status="restricted">
                <licence>Placeholder</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
-            <msDesc xml:id="placeholder" xml:lang="de">
+            <bibl>English translation of the German transcription of the same chronicle entry (CHJC_100-15, Year 1922). The manuscript is described below.</bibl>
+            <msDesc xml:id="chjc_100_15_1922">
                <msIdentifier>
                   <settlement>Notre Dame, IN</settlement>
                   <repository>University of Notre Dame Archives</repository>
-                  <idno>CHJC_100-15, p. 11, Year 1922</idno>
+                  <idno type="shelfmark">CHJC_100-15, p. 269, Year 1922</idno>
                </msIdentifier>
                <head>
                   <title type="entry">Chronicle Entry for the Year 1922</title>
@@ -53,92 +55,338 @@
                   <textLang mainLang="de">German</textLang>
                </msContents>
                <physDesc>
-                  <objectDesc form="chronicle_entry">
+                  <objectDesc form="codex">
                      <supportDesc material="paper">
-                        <extent>4 pages</extent>
+                        <extent>8 pages transcribed (pp. 269–270 and 273–278); the text breaks off on p. 278</extent>
                      </supportDesc>
                   </objectDesc>
                </physDesc>
             </msDesc>
          </sourceDesc>
       </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <segmentation>
+               <p>The translation follows the translator's paragraphing. The line breaks of the manuscript are not reproduced; page breaks (<gi>pb</gi>) correspond to those of the German transcription (pp. 269–270 and 273–278).</p>
+            </segmentation>
+            <correction>
+               <p>Apparent slips in the German source, marked with <gi>sic</gi> or <gi>choice</gi> in the transcription, are not reproduced in the translation. The translation is otherwise given as supplied by the translator.</p>
+            </correction>
+            <normalization>
+               <p>Dates are normalized in <att>when</att> (or <att>from</att>/<att>to</att>) in ISO 8601 form. Where the source gives no year or month, it is inferred from context. Relative dates ("That same afternoon") are resolved from the preceding date. A date that is only approximate or whose referent is not certain carries <att>cert</att>="medium", as in the transcription. Amounts of money are tagged with <att>unit</att>="dollar".</p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <abstract>
+            <p>The sisters move into Retreat St. Amalia in Donaldson, Indiana.</p>
+         </abstract>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="de">German</language>
+         </langUsage>
+         <particDesc>
+            <listPerson>
+               <person xml:id="tabitha">
+                  <persName>Tabitha</persName>
+                  <occupation>Provincial superior (Provinzial-Oberin)</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="catharina">
+                  <persName>Catharina</persName>
+                  <occupation>Sister; with Mother Tabitha supervised the building at Retreat St. Amalia</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="gonzaga">
+                  <persName>Gonzaga</persName>
+                  <occupation>Sister; wished for a larger building at East Chicago</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="annunciata">
+                  <persName>Annunciata</persName>
+                  <death when="1922-12-21"/>
+                  <occupation>Worked at Loretta Hospital, New Ulm, Minnesota; died 21 December 1922</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="symphorosa">
+                  <persName>Symphorosa</persName>
+                  <occupation>Novice mistress (Novizen-Meisterin); travelled with the novices to Retreat St. Amalia on 30 August 1922</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="germana">
+                  <persName>Germana</persName>
+                  <occupation>Sister at Retreat St. Amalia; met the arriving sisters in Donaldson on 30 August 1922</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="firmata">
+                  <persName>Firmata</persName>
+                  <occupation>Reverend Mother at the general motherhouse</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="rudolph">
+                  <persName>Rudolph</persName>
+                  <occupation>Priest; Salvatorian; gave the retreat before the perpetual vows (from 1 August 1922)</occupation>
+                  <affiliation ref="#salvatorians"/>
+               </person>
+               <person xml:id="trost_paulinus">
+                  <persName>Paulinus Trost</persName>
+                  <occupation>Priest (C.PP.S.); chaplain of the sisters; received the perpetual vows on 17 August 1922</occupation>
+                  <affiliation ref="#cpps"/>
+               </person>
+               <person xml:id="hoppmann_eugene">
+                  <persName>Eugene Hoppmann</persName>
+                  <occupation>Priest; chaplain at St. Rochus; celebrated the High Mass on 30 August 1922</occupation>
+               </person>
+               <person xml:id="metzler_joseph_d">
+                  <persName>Joseph D. Metzler</persName>
+                  <occupation>Priest; resident at the motherhouse from August 1918; left for Germany on 24 May 1922</occupation>
+               </person>
+               <person xml:id="mueller_michael">
+                  <persName>Michael Mueller</persName>
+                  <occupation>Priest of the Order of St. Camillus de Lellis; substitute chaplain and confessor of the sisters</occupation>
+                  <affiliation ref="#camillians"/>
+               </person>
+               <person xml:id="alerding_hermann_joseph">
+                  <persName>Hermann Joseph Alerding</persName>
+                  <occupation>Bishop of Fort Wayne (1900–1924)</occupation>
+               </person>
+               <person xml:id="pranger">
+                  <persName>Pranger</persName>
+                  <occupation>Owner of the motor truck that carried the sisters' goods to Retreat St. Amalia</occupation>
+               </person>
+               <person xml:id="gaul_hermann_j">
+                  <persName>Gaul, Hermann J.</persName>
+                  <occupation>Architect (Baumeister) of the buildings at Retreat St. Amalia and East Chicago</occupation>
+               </person>
+               <person xml:id="dominski_joseph">
+                  <persName>Joseph Dominski</persName>
+                  <occupation>Met the arriving sisters in Donaldson on 30 August 1922</occupation>
+               </person>
+               <person xml:id="fritz">
+                  <persName>Fritz</persName>
+               </person>
+               <person xml:id="joe">
+                  <persName>Joe</persName>
+               </person>
+               <person xml:id="cordula">
+                  <persName>Cordula</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="seraphia">
+                  <persName>Seraphia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="bertha">
+                  <persName>Bertha</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="eulogia">
+                  <persName>Eulogia</persName>
+                  <affiliation ref="#adjc"/>
+               </person>
+               <person xml:id="rosa_of_lima">
+                  <persName>Rosa of Lima</persName>
+                  <occupation>Saint; her feast day, 30 August, is the anniversary of the first sisters' work in America</occupation>
+               </person>
+               <person xml:id="amalia">
+                  <persName>Amalia</persName>
+                  <occupation>Late Reverend Mother (selige Ehrw. Mutter); Retreat St. Amalia is named in her memory</occupation>
+                  <affiliation ref="#adjc"/>
+               </person>
+            </listPerson>
+            <listOrg>
+               <org xml:id="adjc">
+                  <orgName>Arme Dienstmägde Jesu Christi</orgName>
+                  <desc>Poor Handmaids of Jesus Christ; motherhouse in Dernbach</desc>
+               </org>
+               <org xml:id="st_josephs_hospital">
+                  <orgName>St. Josephshospital</orgName>
+                  <desc>Hospital in Fort Wayne; became a branch (Filiale) on 30 August 1922</desc>
+               </org>
+               <org xml:id="loretta_hospital">
+                  <orgName>Loretta Hospital</orgName>
+                  <desc>Hospital in New Ulm, Minnesota</desc>
+               </org>
+               <org xml:id="st_rochus">
+                  <orgName>St. Rochus</orgName>
+                  <desc>Institution (St. Rochus Heim) with a chaplain</desc>
+               </org>
+               <org xml:id="cpps">
+                  <orgName>C.PP.S.</orgName>
+                  <desc>Congregation of the Missionaries of the Precious Blood</desc>
+               </org>
+               <org xml:id="salvatorians">
+                  <orgName>Salvatorien</orgName>
+                  <desc>Society of the Divine Savior</desc>
+               </org>
+               <org xml:id="camillians">
+                  <orgName>Orden des hl. Camillus von Lellis</orgName>
+                  <desc>Order of St. Camillus de Lellis</desc>
+               </org>
+               <org xml:id="washington_university">
+                  <orgName>Washington University</orgName>
+                  <desc>University for which the school sisters took their examinations</desc>
+               </org>
+            </listOrg>
+         </particDesc>
+         <settingDesc>
+            <listPlace>
+               <place xml:id="retreat_st_amalia">
+                  <placeName>Retreat St. Amalia</placeName>
+               </place>
+               <place xml:id="ancilla_domini">
+                  <placeName>Kloster Ancilla Domini</placeName>
+                  <placeName type="variant">Ancilla Domini Convent</placeName>
+               </place>
+               <place xml:id="mutterhaus_kapelle">
+                  <placeName>Mutterhaus-Kapelle</placeName>
+                  <placeName type="variant">Motherhouse chapel</placeName>
+               </place>
+               <place xml:id="priesterhaus">
+                  <placeName>Priesterhaus</placeName>
+                  <placeName type="variant">Priest's house</placeName>
+               </place>
+               <place xml:id="waldkapelle">
+                  <placeName>Wald-Kapelle</placeName>
+                  <placeName type="variant">Forest Chapel</placeName>
+               </place>
+               <place xml:id="donaldson">
+                  <placeName>Donaldson, Indiana</placeName>
+               </place>
+               <place xml:id="fort_wayne">
+                  <placeName>Fort Wayne</placeName>
+               </place>
+               <place xml:id="east_chicago">
+                  <placeName>East Chicago</placeName>
+               </place>
+               <place xml:id="chicago">
+                  <placeName>Chicago</placeName>
+               </place>
+               <place xml:id="indianapolis">
+                  <placeName>Indianapolis</placeName>
+               </place>
+               <place xml:id="mishawaka">
+                  <placeName>Mishawaka</placeName>
+               </place>
+               <place xml:id="illinois">
+                  <placeName>Illinois</placeName>
+               </place>
+               <place xml:id="new_ulm">
+                  <placeName>New Ulm, Minnesota</placeName>
+               </place>
+               <place xml:id="new_york">
+                  <placeName>New York</placeName>
+               </place>
+               <place xml:id="wiedenbrueck">
+                  <placeName>Wiedenbrück</placeName>
+               </place>
+               <place xml:id="westphalia">
+                  <placeName>Westphalia</placeName>
+               </place>
+               <place xml:id="germany">
+                  <placeName>Germany</placeName>
+               </place>
+               <place xml:id="america">
+                  <placeName>America</placeName>
+               </place>
+            </listPlace>
+         </settingDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-31">Encoding of the English translation completed with AI assistance (Claude): header aligned with the 1922 German transcription (lists of persons, organisations and places; editorial declaration); entity, date and measure tagging added with the identifiers of the transcription; page breaks 269–278 as in the transcription; line breaks removed; the editorial note on the skipped pages 270–272 added as in the transcription; place "America" added to the list of places (it is referenced in the transcription but was missing from its header); variant names added for places. To be verified by the translator.</change>
+      </revisionDesc>
    </teiHeader>
-  <text>
+   <text xml:lang="en">
       <body>
          
-         <p><pb  n="269"/>1922
-<lb/>The dear and Reverend Mother Tabitha and Sister Catharina are traveling more often this year to the St. Amelia retreat, now to see the progress of the construction and make various arrangements, as well as to East Chicago due to the secondary school that is to be built there. Mr Gaul is the head builder for this building. He drew up a plan reflecting how the good, reverend Sister. Gonzaga wished the building to be erected; however we must adjust our plans to our financial means, and it cannot be built so large, as all the funds for it must be borrowed.  Consequently, the members of the corporation decided to build on a scale only half as large as originally planned. Sister Gonzaga had hoped the building would be finished by September, but a lack of transportation kept that from happening. The contractor therefore erected a small hall for the winter where it is being held.  He hopes to have the new building ready by the end of the year. 
-
-When the dear Reverend Mother Tabitha, accompanied by the dear Reverend Sister Catharina, conveyed Easter greetings to the Most Reverend Bishop, his excellency presented them with two altar stones for our new Motherhouse chapel. 
-
+         <p><pb n="269"/>The dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs> and Sister <rs type="person" ref="#catharina">Catharina</rs> are traveling often this year to the <rs type="place" ref="#retreat_st_amalia">St. Amalia retreat</rs>, to see the progress of the construction and make various arrangements, as well as to <rs type="place" ref="#east_chicago">East Chicago</rs> due to the secondary school that is to be built there. 
+Mr. <rs type="person" ref="#gaul_hermann_j">Gaul</rs> is the head builder for this building also. He drew up a plan reflecting how the good, reverend Sister <rs type="person" ref="#gonzaga">Gonzaga</rs> wished the building to be erected; however we must stretch our finances here, and it therefore cannot be built so large, as all the funds for it must be borrowed. 
+Consequently, the members of the corporation decided to build only half as large. Sister <rs type="person" ref="#gonzaga">Gonzaga</rs> had hoped to see the building finished by September, but a lack of transportation kept that from happening. 
+The contractor therefore erected a small hall for the winter, where school is being held.  He hopes to have the new building ready by the end of the year. 
+</p>
+<p><pb n="270"/>When the dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs>, accompanied by the dear Reverend Sister <rs type="person" ref="#catharina">Catharina</rs>, conveyed Easter greetings to the Most Reverend <rs type="person" ref="#alerding_hermann_joseph">Bishop</rs> on <date when="1922-04-15" cert="medium">Holy Saturday</date>, <rs type="person" ref="#alerding_hermann_joseph">his excellency</rs> presented them with two altar stones for our new <rs type="place" ref="#mutterhaus_kapelle">Motherhouse chapel</rs>. 
          </p>
+         <p><note type="editorial" xml:lang="en">[Text has been skipped from pages 270-272.]</note></p>
          <pb n="273"/>
-         <p>
-            Once again, we mourn the passing of one of our sisters, Sister Annunciata, who worked so graciously in the Loretta Hospital in New Ulm, Minnesota, on December 21st. We hope she is able to celebrate the holiness of Christmas for the first time home in Heaven. 
-	On April 28  a graduation celebration took place in St. Joseph’s hospital. Four nurses completed their training and three from the local area, 3 from Mishawaka and 4 from Illinois traveled to Indianapolis for the Nurse Exam which took place on May 9th, 10th, and the 11th. The 12th of May was Hospital Day, in which visitors received pin-on buttons as a souvenir to remember the occasion of the day. Sisters are busy packing up for our new Motherhouse. Joe and Fritz have already hauled a few trucks away.  
-Schoolsisters also took their exam for Washington in August of this year, and more finished their coursework in Chicago.  They as well as us are very proud of them. We are praying and hoping that the results turn out well. On August 1st, the holy retreat for the sisters who have made their eternal vows began. This time, reverence Father Rudolph, a member of the Salvatorian Fathers, gave the talks. He found it quite difficult to do the talk since he is not fully proficient in English. However the reverence Fr. gave an honest effort and we pray that the loving God blesses his efforts as a result. 
-	On August 17, around 8am, high mass was celebrated and our chaplain, the reverence Fr. Paulinus Trost, professed his final vows. 14 sisters made their perpetual vows as, and 12 sisters ….
+         <p>Once again, we mourn the passing of one of our sisters. On <date when="1922-12-21">December 21</date>, the dear Lord took Sister <rs type="person" ref="#annunciata">Annunciata</rs>, who worked so graciously in the <rs type="org" ref="#loretta_hospital">Loretta Hospital</rs> in <rs type="place" ref="#new_ulm">New Ulm, Minnesota</rs>. We hope she is able to celebrate holy Christmas for the first time in beautiful Heaven. 
          </p>
+         <p>On <date when="1922-04-28">April 28</date>, a graduation celebration took place in <rs type="org" ref="#st_josephs_hospital">St. Joseph's Hospital</rs>. Four nurses completed their training. Three sisters from here, 3 sisters from <rs type="place" ref="#mishawaka">Mishawaka</rs>, and 4 sisters from <rs type="place" ref="#illinois">Illinois</rs> had traveled to <rs type="place" ref="#indianapolis">Indianapolis</rs> for the Nurses' Exam which took place on <date from="1922-05-09" to="1922-05-11">May 9th, 10th, and 11th</date>. The <date when="1922-05-12">12th of May</date> was Hospital Day, for which visitors received pin-on buttons as a souvenir to remember the occasion of the day. 
+         </p>
+         <p>Sisters are busy packing up for our new Motherhouse. <rs type="person" ref="#fritz">Fritz</rs> and <rs type="person" ref="#joe">Joe</rs> have already driven a few trucks away. 
+School sisters also took their exam for <rs type="org" ref="#washington_university">Washington University</rs> in <date when="1922-08">August</date> of this year, and several finished their coursework in <rs type="place" ref="#chicago">Chicago</rs>, about which they are very pleased and us, as well. 
+We are praying and hoping that the results from <rs type="org" ref="#washington_university">Washington University</rs> also turn out well. 
+         </p>
+         <p>On <date when="1922-08-01">August 1st</date>, the holy retreat for the sisters who have made their eternal vows began. This time, the reverend Father <rs type="person" ref="#rudolph">Rudolph</rs>, a member of the <rs type="org" ref="#salvatorians">Salvatorian Fathers</rs>, gave the talks. He found it quite difficult, since he is not yet fully proficient in the English language. However, the reverend father made an honest effort and we hope that the loving God blesses his troubles. 
+On <date when="1922-08-17">August 17</date>, around 8am, high mass was celebrated, and our chaplain, the reverend Fr. <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs>, received the profession of final vows. 14 sisters made their perpetual vows, and 12 sisters
          <pb n="274"/>
-         <p>
-            …renewed them [their vows]. From now on, this solemnity will likely always take place at the new motherhouse, Ancilla Domini Convent. That same afternoon, a large motor truck arrived, loaded with beds and all kinds of baggage. It is so large that Mr. Ranger Zürcher, who owns it, said they could put in as much as the furniture of a five-room house. It seemed like a little house itself. They intend to load it twice a week and drive to Retreat St. Amalia. For this, he charges $35 for a round trip with two drivers. We come out well on this arrangement. If we had to ship everything by rail freight, it would first have to be packed into crates or wooden boxes, loaded onto a motor truck at the house in Fort Wayne, transported in a freight car to Donaldson, reloaded onto a motor truck at the Donaldson freight depot, brought to our dear motherhouse, and then unpacked all over again. How many things might have arrived completely broken or damaged! But with the motor truck, everything arrived in such fine condition that we owe many thanks to dear God and these good people. Twenty-seven truckloads of freight were transported by Mr. Ranger Zürcher.
-
-Around July 20, the large cabinet for the sewing room and the compartments for the schoolrooms were ordered.
-
-Priests' Residence Masonry Completed
-
-On May 2, the foundation was to be laid for the new Forest Chapel, which the contractors are building and wish to present as a gift to the congregation, and on May 3 the workers began construction. By July 31, both the priests' residence and the Forest Chapel were roofed over.
-
-Reverend Father Angenendt, the current chaplain at St. Rochus, arrived on May 21 to take leave of Reverend Father D. Metzler, who since August 1918 had devoted his full attention for several years to Retreat St. Amalia. Father Metzler plans to travel to his hometown of Wiedenbrück, Westphalia, in Germany, and wishes to see the Passion Play, which this year again…
-
-         </p>
+            renewed them. From now on, this solemnity will likely always take place at the new motherhouse, <rs type="place" ref="#ancilla_domini">Ancilla Domini Convent</rs>. <date when="1922-08-17">That same afternoon</date>, a large motor truck arrived, loaded with beds and all kinds of baggage. It is so large that Mr. <rs type="person" ref="#pranger">Pranger</rs>, who owns it, said they could put in as much as the furniture of a five-room house. It seemed like a little house itself. They intend to load it twice a week and drive to <rs type="place" ref="#retreat_st_amalia">Retreat St. Amalia</rs>. 
+            For this, he charges <measure quantity="35.00" unit="dollar" commodity="currency">$35</measure> for a round trip with two drivers. We come out well with this arrangement. If we had to ship everything by rail freight, it would first have to be packed into crates or wooden boxes, loaded from the house into an auto, from the auto into a freight car in <rs type="place" ref="#fort_wayne">Fort Wayne</rs>, then on to <rs type="place" ref="#donaldson">Donaldson</rs>, reloaded onto a motor truck at the <rs type="place" ref="#donaldson">Donaldson</rs> freight depot, brought to our dear motherhouse, and then unpacked all over again. 
+            How many things might have arrived completely broken or damaged! But with the motor truck, everything arrived in such fine condition that we owe many thanks to the dear Lord and to these good people. 
+            Twenty-seven truckloads of freight were transported here by Mr. <rs type="person" ref="#pranger">Pranger</rs>.
+            </p>
+            <p>
+               On <date when="1922-07-20">July 20</date>, the large cabinet for the sewing room and the compartments for the school cabinets were ordered.
+               </p>
+               <p>
+                  On <date when="1922-05-02">May 2</date>, the foundation of the new <rs type="place" ref="#priesterhaus">priest's house</rs> was laid in cement, and on <date when="1922-05-03">May 3</date>, the workers began to lay the foundation for the new <rs type="place" ref="#waldkapelle">Forest Chapel</rs>, which the contractors are building and wish to present as a gift to the <rs type="org" ref="#adjc">congregation</rs>. By <date when="1922-07-31">July 31</date>, both the <rs type="place" ref="#priesterhaus">priest's residence</rs> and the <rs type="place" ref="#waldkapelle">Forest Chapel</rs> were roofed.
+                  </p>
+                  <p>
+                     The reverend Father <rs type="person" ref="#hoppmann_eugene">Eugene Hoppmann</rs>, the current chaplain at <rs type="org" ref="#st_rochus">St. Rochus</rs>, arrived on <date when="1922-05-21">May 21</date> to take leave of the reverend Father <rs type="person" ref="#metzler_joseph_d">Joseph D. Metzler</rs>, who since <date when="1918-08">August 1918</date> had resided here and devoted his full attention to the new construction and all of <rs type="place" ref="#retreat_st_amalia">Retreat St. Amalia</rs>. Father <rs type="person" ref="#metzler_joseph_d">Metzler</rs> plans to travel to his hometown of <rs type="place" ref="#wiedenbrueck">Wiedenbrück</rs>, <rs type="place" ref="#westphalia">Westphalia</rs>, in <rs type="place" ref="#germany">Germany</rs>, and also wishes to see the Passion Play, which this year again
          <pb n="275"/>
-         <p>
-            ...is shown, very much. He left our motherhouse, which had become so dear to him, on May 24 to travel to New York. We hope that His Reverence will have a safe sea voyage and soon regain his former health, for he suffers from very high blood pressure. In a few months, we hope, he will return strengthened in body and soul, and live happily and joyfully for many years to come in the new rectory, which was built at his initiative—for according to canon law, the spiritual director is not to reside in the same house as the Sisters. Our prayers of thanksgiving in gratitude for all that His Reverence has done for us shall accompany him; and we hope that he will find his dear relatives in Germany in good health, visit our dear, beloved motherhouse, and be able to speak with our dear, venerable Mother Firmata. His Reverence will certainly have much to tell upon his return.
-
-The Reverend Father Michael Mueller, a member of the society of priests, or Order of St. Camillus of Lellis, is filling the position during his absence, celebrating Mass, and serving as confessor for the Sisters. Dear, venerable Sister Catharina and Sister Symphorosa arrived here with His Reverence on May 27.
-
-Many people and priests come to see this beautiful site and marvel at how our congregation came to acquire such a magnificent location. To that we can only say that it was surely the will of God, for at the time this property was up for sale, we had no intention of purchasing land or real estate. Who would have believed that in four years our province in America would possess a large, grand motherhouse with a magnificent chapel?
-
-The teaching Sisters from Dixon, Illinois, were so eager to help clean in the new motherhouse; thus, on August 7, six Sisters traveled there for this purpose before returning home.
-
+            will be performed. He left our motherhouse, which had become so dear to him, on <date when="1922-05-24">May 24</date> to travel to <rs type="place" ref="#new_york">New York</rs>. We hope that His Reverence will weather the sea voyage well and will soon regain his former health, for he suffers from very high blood pressure. In a few months, we hope, he will return strengthened in body and soul, and live happily and joyfully for many years to come in the new <rs type="place" ref="#priesterhaus">priest's house</rs>, which was built at his initiative. 
+            Because according to canon law, the spiritual director is not to reside in the same house as the sisters. Our prayers of thanksgiving in gratitude for all that His Reverence has done for us shall accompany him; and we hope that he will find his dear relatives in <rs type="place" ref="#germany">Germany</rs> in good health, and will also visit our dear, beloved motherhouse, and be able to speak with our dear, venerable Mother <rs type="person" ref="#firmata">Firmata</rs>. His Reverence will certainly have much to tell upon his return.
+            </p>
+            <p>
+               The Reverend Father <rs type="person" ref="#mueller_michael">Michael Mueller</rs>, a member of the society of priests, or the <rs type="org" ref="#camillians">Order of St. Camillus of Lellis</rs>, is filling the position during his absence, celebrating Mass, and serving as confessor for the sisters. The dear, venerable Sister <rs type="person" ref="#catharina">Catharina</rs> and Sister <rs type="person" ref="#symphorosa">Symphorosa</rs> arrived here with His Reverence on <date when="1922-05-27">May 27</date>.
+               </p>
+               <p>
+                  Many people and priests come to see this beautiful site and marvel at how our <rs type="org" ref="#adjc">congregation</rs> came to acquire such a magnificent location. To that we can only say that it was surely the will of God, for at the time this property was up for sale, we had no intention of purchasing land or real estate. Who would have believed that in four years our province in <rs type="place" ref="#america">America</rs> would possess a large, grand motherhouse with a magnificent chapel?
+                  </p>
+                  <p>
+                     The teaching sisters from southern <rs type="place" ref="#illinois">Illinois</rs> are so eager to help tidy up in the new motherhouse; thus, on <date when="1922-08-07">August 7</date>, six sisters traveled there for this purpose before returning home.
          </p>
          <pb n="276"/>
          <p>
-            Relocation to the New Motherhouse, "Convent" Ancilla Domini
-
-With the relocation of our motherhouse and novitiate from Fort Wayne to "Retreat" St. Amalia in Donaldson, Indiana, St. Joseph’s Hospital became a new branch house on August 30, 1922.
-
-On the morning of this day, we rose at half past four and offered our prayers and meditation, after which we received Holy Communion, and following thanksgiving, had breakfast.
-
-At seven-thirty, a High Mass was celebrated by the Reverend Eugene Hoffmann of St. Rochus Home, as our former chaplain, the Reverend Father Paulinus Trost, C.PP.S., was away conducting a retreat. This High Mass was offered in thanksgiving for all the tokens of grace and blessings that the dear Lord has bestowed upon us since the establishment of this house on May 4, 1869. Afterward, we sang the beautiful hymn to the Mother of God, "O Mary, We Greet Thee," etc.
-
-Then the novices began carrying their bundles of bedding to the large truck waiting in the alley. These needed to arrive at the new motherhouse early enough so that they could make their beds that evening, which was duly accomplished.
-
-At twelve o'clock, the novice mistress, dear Reverend Sister Symphorosa, departed with 21 novices and 2 postulants in a reserved train car (coach). They were picked up from the hospital by automobiles; dear Reverend Mother Tabitha and another sister accompanied them to the railway station. Around three o'clock, they reached Retreat "St. Amalia," where the truck with their bedding was already waiting for them. At five o'clock in the evening, the provincial superior, dear Reverend Mother Tabitha, set out with 12 professed sisters, arriving there around seven o me.
-
-The reception there was a truly warm one. Just as the departure from Fort Wayne was quiet and peaceful, the arrival at the station in Donaldson was likewise quiet and heartfelt. Here, dear Reverend Sister Germana and Joseph Dominski were waiting to drive us in the motorbus to our beloved motherhouse. When the bus came into view, and we…
-
+            Relocation to the New Motherhouse, Convent "Ancilla Domini"
          </p>
-         <pb n="277"/>
+         <p>With the relocation of our motherhouse and novitiate from <rs type="place" ref="#fort_wayne">Fort Wayne</rs> to <rs type="place" ref="#retreat_st_amalia">Retreat "St. Amalia"</rs> in <rs type="place" ref="#donaldson">Donaldson, Indiana</rs>, <rs type="org" ref="#st_josephs_hospital">St. Joseph's Hospital</rs> became a new branch house on <date when="1922-08-30">August 30, 1922</date>.
+         </p>
          <p>
-            ...approached our destination, we heard the three beautiful bells ringing. The young professed sisters craned their necks and grew quite animated during the ride. After all, it was their first time coming here. As we drove into the entrance or through the main gate, professed sisters and the novices who had gone ahead were standing a short distance away, forming an honor guard. When we stepped out, we were told that we would go straight to the newly furnished and blessed chapel.
-
-After we had assembled there, the Reverend Father Mueller appeared and first delivered a brief address in English. Pointing out how St. Martha had called out to her sister Mary, "The Master is here and is calling for you," he noted that the dear Master had likewise called us on this very day, the Feast of St. Rose, to this beautiful, beloved motherhouse, and he welcomed us warmly. In a few words in German, he directed our attention to the event when the dear Savior passed the tree where little Zacchaeus wished to see Him, calling out to him: "Zacchaeus, hurry down, for today I must stay at your house." So too, he said, had the dear Savior entered among us in the Holy Mass that was celebrated here in this house for the very first time on August 30, the Feast of St. Rose. He also remarked how fitting it was that this celebration fell on this exact day—that of the first American saint [St. Rose of Lima]—which was also the anniversary of the day our first sisters began their ministry in America 54 years ago. Then His Reverence asked us all to pray three Our Fathers in honor of St. Rose, so that she, together with the dear Mother of God and all the other saints, might intercede for us before the throne of God. We hope that we will receive a large number of postulants here as faithful Handmaids of Jesus Christ, and that many souls in America may be drawn to the glory of God through the Poor Handmaids of Jesus Christ. Then he imparted the holy blessing upon us.
-
-In the refectory and at the entrance of Retreat "St. Amalia," signs read "Welcome," and everything was beautifully decorated for our move-in. We marvelled at how wonderfully the few dear sisters had prepared everything. After we had admired it all for a while, we sat down to supper—professed sisters, novices, and postulants, all together in one room. At last, we are here.
-
+            On the morning of this day, we rose at half past four and offered our prayers and meditation, after which we received Holy Communion, and after the prayer of thanksgiving, we had breakfast.
+         </p>
+         <p>
+            At seven-thirty, a High Mass was celebrated by the Reverend <rs type="person" ref="#hoppmann_eugene">Eugene Hoppmann</rs> of <rs type="org" ref="#st_rochus">St. Rochus</rs> Home, since our former chaplain, the Reverend Father <rs type="person" ref="#trost_paulinus">Paulinus Trost</rs>, <rs type="org" ref="#cpps">C.PP.S.</rs>, was away conducting a retreat. This High Mass was offered in thanks for all the tokens of grace and blessings that the dear Lord has bestowed upon us since the establishment of this house on <date when="1869-05-04">May 4, 1869</date>. Afterward, we sang the beautiful hymn to the Mother of God, "O Mary, We Greet Thee," etc.
+         </p>
+         <p>
+            Then the novices began carrying their bundles of bedding to the large truck waiting in the alley. These needed to arrive at the new motherhouse early enough so that they could make their beds that evening, which was done.
+         </p>
+         <p>
+            At twelve o'clock, the novice mistress, dear Reverend Sister <rs type="person" ref="#symphorosa">Symphorosa</rs>, departed with 21 novices and 2 postulants in a reserved train car (coach). They were picked up from the hospital by automobiles; dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs> and another sister accompanied them to the railway station. Around three o'clock, they reached <rs type="place" ref="#retreat_st_amalia">Retreat "St. Amalia"</rs>, where the truck with their bedding was already waiting for them. At five o'clock in the evening, the provincial superior, dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs>, set out with 12 professed sisters, arriving there at around seven o'clock.
+         </p>
+         <p>
+            The reception there was a truly warm one. Just as the departure from <rs type="place" ref="#fort_wayne">Fort Wayne</rs> was quiet and peaceful, the arrival at the train station in <rs type="place" ref="#donaldson">Donaldson</rs> was likewise quiet and heartfelt. Here, dear Reverend Sister <rs type="person" ref="#germana">Germana</rs> and <rs type="person" ref="#dominski_joseph">Joseph Dominski</rs> were waiting to drive us in the motorbus to our beloved motherhouse. When the bus came into view, and we
+                     <pb n="277"/>
+            approached our destination, we heard the three beautiful bells ringing. The young professed sisters craned their necks and grew quite animated during the ride. After all, it was their first time coming here. As we drove into the entrance or through the great gate, professed sisters and the novices who had gone ahead were standing a short distance away, forming an honor guard. When we stepped out, we were told that we would go straight to the newly furnished and blessed chapel. 
+            After we had assembled there, the Reverend Father <rs type="person" ref="#mueller_michael">Mueller</rs> appeared and first delivered a brief address in English. He noted that, just as St. Martha had called out to her sister Mary, "The Master is here and is calling for you," the dear Master had likewise called us on <date when="1922-08-30">this very day, the Feast of St. <rs type="person" ref="#rosa_of_lima">Rose</rs></date>, to this beautiful, dear motherhouse and welcomed us warmly. In a few words in German, he directed our attention to the event when the dear Savior passed the tree where the short Zacchaeus wished to see Him, calling out to him: "Zacchaeus, hurry down, for today I must stay at your house." So too, he said, had the dear Savior entered among us in the Holy Mass that was celebrated here in this house for the very first time on <date when="1922-08-30">August 30, the Feast of St. <rs type="person" ref="#rosa_of_lima">Rose</rs></date>. 
+            He also remarked how fitting it was that this celebration fell on this exact day—that of the first American saint<note type="editorial" xml:lang="en">the Roman Catholic feast day honoring Saint Rose of Lima, celebrated on August 30 in Peru and several Latin American countries.</note>—which was also the anniversary of the day our first sisters began their ministry in <rs type="place" ref="#america">America</rs> 54 years ago. Then <rs type="person" ref="#mueller_michael">His Reverence</rs> asked us all to pray three Our Fathers in honor of St. <rs type="person" ref="#rosa_of_lima">Rose</rs>, so that she, together with the dear Mother of God and all the other saints, might intercede for us before the throne of God. We hope that we will receive a large number of postulants here as faithful Handmaids of Jesus Christ, and that a great deal may be accomplished in <rs type="place" ref="#america">America</rs> for the glory of God through the <rs type="org" ref="#adjc">Poor Handmaids of Jesus Christ</rs>. Then he imparted the holy blessing upon us.
+         </p>
+         <p>
+            In the refectory and at the entrance of <rs type="place" ref="#retreat_st_amalia">Retreat "St. Amalia"</rs>, signs read "Welcome," and everything was beautifully decorated for our move-in. We marvelled at how beautifully the few dear sisters had prepared everything. After we had admired it more or less enough, we sat down to supper—professed sisters, novices, and postulants, all together in one room. At last, we are here.
          </p>
          <pb n="278"/>
          <p>
-Barely had dear Reverend Mother Tabitha retired to her bedroom after dinner—which everyone had enjoyed immensely—to unpack a few things, when word arrived: Mother Tabitha, Sister Cordula, and two other sisters were there with distinguished guests. Somewhat annoyed, Mother replied, "Can one not even have the very first evening to oneself? That really tops everything!" All reluctance was in vain; she had to come down at least to greet the honored guests. When she entered the refectory, oh, what astonishment and what joy! Standing there were three large oil paintings. Our blessed foundress, dear Reverend Mother Maria, depicted in a life-sized standing portrait looking in all directions, along with dear, blessed Reverend Mother Maria Amalia and our current dear Reverend Mother Firmata, had arrived for the move-in. How wonderful this was!
-
-After we had recovered from this joyful surprise, we offered our evening prayers and retired for the night. The novices had already made up their beds in the new building and thus spent their first night in the new novitiate building on August 30. The professed sisters slept in the old building, but the next day beds were already set up in the new building. Thus, on September 1, dear Reverend Mother Tabitha, Sister Seraphia, and Sister Bertha slept in the new house. Three more sisters followed the next day, then Sister Eulogia on Saturday, and on Labor Day the remaining sisters who had come along moved in as well.
-
-On the first day we had a free day, and we were allowed to chat and inspect everything. Back in Fort Wayne, the dear sisters left behind felt the parting very deeply. We had spent so many years together in sisterly fellowship, and now we had to be separated. We would have loved for all the dear sisters to come along, but they understood that not everyone could go. Tears of farewell flowed on both sides. St. Joseph’s Hospital was now a new branch house. Dear Reverend Sister Catharina had been appointed superior here by dear Reverend Mother Tabitha (though she had been confined to bed a few days earlier because of a sore leg). However, at noon she joined us for the communal…
-
+            Barely had the dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs> retired to her bedroom after dinner—which everyone had enjoyed immensely—to unpack a few things, when word arrived: "Mother <rs type="person" ref="#tabitha">Tabitha</rs>, Sister <rs type="person" ref="#cordula">Cordula</rs> and two other sisters are there with distinguished guests." Somewhat annoyed, Mother replied, "One cannot even have the very first evening to oneself. That really beats everything!" All resistance was in vain; she had to come down at least to greet the honored guests. When she entered the refectory, oh, what astonishment and what joy! Standing there were three large oil paintings. Our blessed foundress, dear Reverend Mother Maria, depicted in a life-sized standing portrait, and looking in all directions, along with dear, blessed Reverend Mother Maria <rs type="person" ref="#amalia">Amalia</rs> and our current dear Reverend Mother <rs type="person" ref="#firmata">Firmata</rs>, had arrived for the move-in. How wonderful this was!
+         </p>
+         <p>
+            After we had recovered from this joyful surprise, we offered our evening prayers and retired for the night. The novices had already made up their beds in the new building and thus spent their first night in the new novitiate building on <date when="1922-08-30">August 30</date>. The professed sisters slept in the old building, but the next day beds were already set up in the new building. Thus, on <date when="1922-09-01">September 1</date>, dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs>, Sister <rs type="person" ref="#seraphia">Seraphia</rs>, and Sister <rs type="person" ref="#bertha">Bertha</rs> slept in the new house. Three more sisters followed the next day, then Sister <rs type="person" ref="#eulogia">Eulogia</rs> on Saturday, and on <date when="1922-09-04">Labor Day</date> the remaining sisters who had come along moved in as well. On the first day we had a free day, and we were allowed to chat and inspect everything. 
+         </p>
+         <p>
+            In <rs type="place" ref="#fort_wayne">Fort Wayne</rs>, the dear sisters who we left behind felt the parting very deeply. We had spent so many years together in sisterly fellowship, and now we had to be separated. We would have liked to see all the dear sisters come along, but the dear sisters understood that not everyone could go. Tears of farewell flowed on both sides. 
+         </p>
+         <p>
+            <rs type="org" ref="#st_josephs_hospital">St. Joseph's Hospital</rs> is now a new branch house. Dear Reverend Sister <rs type="person" ref="#catharina">Catharina</rs> had been appointed superior here by dear Reverend Mother <rs type="person" ref="#tabitha">Tabitha</rs> (though she had been confined to bed a few days earlier because of a sore leg). However, at noon she joined us for the communal<note type="editorial" xml:lang="en">The rest of 1922 still has to be transcribed and translated.</note>
          </p>
         
       </body>
-  </text>
+   </text>
 </TEI>
